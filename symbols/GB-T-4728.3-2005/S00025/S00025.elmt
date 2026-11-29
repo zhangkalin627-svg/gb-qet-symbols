@@ -16,18 +16,18 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.5 px；主竖线长 99 单位；三条平行斜线，间距 4 单位；换位折线为上竖线 (-14,36)–(-14,45)、斜线 (-14,45)–(9,80)、下竖线 (9,80)–(9,87)（相对主线）；L1、L3 为静态文字。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为主竖线、三斜线与换位折线，无端口标记；QET 适配在主线两端与换位折线两端各设一端口（n/s/n/s，端口 1/2/3/4），导线由对应方向接入。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="0" y1="-50" x2="0" y2="49" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-50" x2="0" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="9" y1="-46" x2="-9" y2="-34" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="9" y1="-42" x2="-9" y2="-30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="9" y1="-38" x2="-9" y2="-26" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="-14" y1="-14" x2="-14" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-10" y1="-10" x2="-14" y2="-5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-14" y1="-5" x2="9" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="9" y1="30" x2="9" y2="37" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="9" y1="30" x2="10" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <text text="L1" x="-24" y="-6" size="7" />
     <text text="L3" x="15" y="32" size="7" />
     <terminal x="0" y="-50" orientation="n" uuid="{10b5f646-7312-474a-9355-248bf429e920}" name="1" type="Generic" />
-    <terminal x="0" y="49" orientation="s" uuid="{a1509595-aa26-458a-929d-e2dea63d08c6}" name="2" type="Generic" />
-    <terminal x="-14" y="-14" orientation="n" uuid="{86ec2a76-c839-4643-8fcf-00eb16a1424b}" name="3" type="Generic" />
-    <terminal x="9" y="37" orientation="s" uuid="{dd3a8bb2-c5a3-43e7-b8ed-73f8b60a8350}" name="4" type="Generic" />
+    <terminal x="0" y="50" orientation="s" uuid="{a1509595-aa26-458a-929d-e2dea63d08c6}" name="2" type="Generic" />
+    <terminal x="-10" y="-10" orientation="n" uuid="{86ec2a76-c839-4643-8fcf-00eb16a1424b}" name="3" type="Generic" />
+    <terminal x="10" y="40" orientation="s" uuid="{dd3a8bb2-c5a3-43e7-b8ed-73f8b60a8350}" name="4" type="Generic" />
   <dynamic_text x="5" y="-88" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{6ae331be-6ab7-4d2f-95b3-43f9bcd574ef}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular"><text /><info_name>label</info_name></dynamic_text></description>
 </definition>

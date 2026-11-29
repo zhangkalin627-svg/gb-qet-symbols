@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="48" height="18" hotspot_x="24" hotspot_y="9">
+<definition version="0.100.0" type="element" link_type="terminal" width="48" height="19" hotspot_x="24" hotspot_y="9">
     <uuid uuid="{d80ff94b-648e-4fbb-92fd-255d976fce5e}"/>
     <names>
         <name lang="zh">断开的连接片</name>
@@ -21,18 +21,18 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 30.0 px；斜置连接片两端子圆各 Ø0.6 格、中心距约 2.8 格（斜角约 31°），下右另有一端子圆 Ø0.6 格（断开端），引线各长约 1.0 格。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形西侧一根引线（接左下端子圆）、东侧一根引线（接右下端子圆）；QET 适配在两引线外端各设一个端口（w 端口 1，e 端口 2）。斜置连接片上端圆与右下端子圆之间为断开间隙，不设端口。</informations>
     <description>
-        <line x1="-23.5" y1="6" x2="-13" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="-20" y1="10" x2="-13" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <ellipse x="-13" y="3" width="6" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <line x1="-9" y1="8" x2="11" y2="-4" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <line x1="-11.5" y1="4" x2="8.5" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <ellipse x="7" y="-9" width="6" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <ellipse x="8.5" y="2.5" width="6" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-        <line x1="14.5" y1="6" x2="23.5" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="14.5" y1="6" x2="20" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <dynamic_text x="-23" y="-13.5" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{4c65155a-cd16-4a84-9e7a-818c94363f7f}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{f4585be8-d0bf-4cc7-b71f-176745fc9664}" name="1" x="-23.5" y="6" orientation="w" type="Generic"/>
-        <terminal uuid="{980381fe-3caa-4744-bb68-f261f21af073}" name="2" x="23.5" y="6" orientation="e" type="Generic"/>
+        <terminal uuid="{f4585be8-d0bf-4cc7-b71f-176745fc9664}" name="1" x="-20" y="10" orientation="w" type="Generic"/>
+        <terminal uuid="{980381fe-3caa-4744-bb68-f261f21af073}" name="2" x="20" y="10" orientation="e" type="Generic"/>
     </description>
 </definition>

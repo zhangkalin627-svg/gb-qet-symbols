@@ -23,4 +23,4 @@
 
 - 将 S00575.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.4-2005 历史版符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00575.elmt` SHA256：`b0371ba1cc28b876ef84c218f7047966f8207c6d3dba970efcc44c5217b9c896`
+- `S00575.elmt` SHA256：`03851d24f5114e886cdadda7f9c12f8c1bc206df04b7552932548e64a36a0eeb`

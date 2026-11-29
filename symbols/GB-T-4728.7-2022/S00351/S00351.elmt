@@ -23,7 +23,7 @@
 几何比例（实测，300 dpi 渲染）：矩形框外缘 x90–270、y1–299 px，合 60×99 单位；上部 I&gt; 行 y79–99 px：I x150–160、&gt; 折线尖端向右 (209,90) px、臂端 (186,81) 与 (186,99) px；中部 5× 行 y171–191 px：5 x212–225、× x230–247、y173–190（两条交叉斜线）；下部延时线 y232–247：横线 y239.5、x137–328 px、左端竖刻度 x138、y232–247 px、右端竖刻度 x256.5、y232–246 px、斜线 (181.5,224)-(213,253) px。备注：有两路输出。一路在电流大于 5 倍整定值时动作，另一路按反时限特性动作。QET：矩形 (30,10)-(90,109)（x 整体 +20 平移，见端子说明）；文本 I 于 (49.5,35.5)，折线 (69.5,39)-(61.5,36)、(69.5,39)-(61.5,42)；文本 5 于 (70.5,66)，乘号直线 (76.5,67)-(82,72.5)、(82,67)-(76.5,72.5)；直线 (45.5,89)-(109,89)、(45.5,86.5)-(45.5,91.5)、(85,86.5)-(85,91)、(60,84)-(70.5,93.5)；引线 (10,50)-(30,50)、(90,69)-(109,69)；定义框 120×120，热点 (60,60)。
 端口适配：原文图形为矩形框＋框内 I&gt;、5×、延时线，三条引线出框：左输入 1 路、右输出 2 路；QET 适配设 3 个端口（1 西向、2/3 东向），端子位于引线端点；引线端点 QET x 为 -10（左）与 89（右），按库内先例（S00837 等端子落在定义框内侧），全部 x 坐标 +20 平移，定义框 120×120，热点为矩形中心 (60,60)。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <terminal x="-49" y="-9" orientation="w" uuid="{7395a460-f366-451a-b778-dc2ed57d4418}" name="1" type="Generic" />
+    <terminal x="-50" y="-10" orientation="w" uuid="{7395a460-f366-451a-b778-dc2ed57d4418}" name="1" type="Generic" />
     <terminal x="50" y="10" orientation="e" uuid="{3126e873-6089-4f59-af58-b377dcc3ce94}" name="2" type="Generic" />
     <terminal x="50" y="30" orientation="e" uuid="{02c47438-1b76-4cf4-a6cf-a54d6b86f080}" name="3" type="Generic" />
     <rect x="-29" y="-49" width="60" height="99" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
@@ -37,7 +37,7 @@
     <line x1="-13.5" y1="27.5" x2="-13.5" y2="32.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="26" y1="27.5" x2="26" y2="32" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="1" y1="25" x2="11.5" y2="34.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="-49" y1="-9" x2="-29" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-50" y1="-10" x2="-29" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="31" y1="10" x2="50" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <dynamic_text x="6" y="-97" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{0a4ae874-27b1-4a4f-bbdc-58ca9cce3d5c}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />

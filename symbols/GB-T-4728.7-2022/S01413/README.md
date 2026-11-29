@@ -24,4 +24,4 @@
 
 - 将 S01413.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S01413.elmt` SHA256：`28e4994783162722e8b58f2819be74a1439deb9358f60ed3995c0377df6a5be1`
+- `S01413.elmt` SHA256：`db84377160db98d8e1a6dcb0dafebd32fb987a4157744aacf62b76b41e036698`

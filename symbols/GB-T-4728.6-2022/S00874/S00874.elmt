@@ -29,7 +29,7 @@
   <description>
     <circle x="-30" y="-14" diameter="60" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="0" y1="-70" x2="0" y2="-44" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="0" y1="46" x2="0" y2="72" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="46" x2="0" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <arc x="-133.1" y="-63" width="162.2" height="162.2" start="2.3" angle="47.8" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="10" y1="-64" x2="-10" y2="-54" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="10" y1="-59" x2="-10" y2="-49" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
@@ -38,7 +38,7 @@
     <line x1="-40" y1="36" x2="50" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <polygon x1="50" y1="-9" x2="41" y2="-6.5" x3="41" y3="-3" closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
     <terminal x="0" y="-70" orientation="n" uuid="{b9a0a2ba-1c3c-4570-9e30-d96ad52d9f4f}" name="1" type="Generic" />
-    <terminal x="0" y="72" orientation="s" uuid="{97026a2f-c4a2-4b95-b68d-223289dca5c1}" name="2" type="Generic" />
+    <terminal x="0" y="70" orientation="s" uuid="{97026a2f-c4a2-4b95-b68d-223289dca5c1}" name="2" type="Generic" />
     <dynamic_text x="10" y="-112" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{08da7e9d-c800-4cdf-826f-3fa479a7730a}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>

@@ -23,4 +23,4 @@
 
 - 将 S01840.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.6-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S01840.elmt` SHA256：`9cc5fcf6cb9e2393c83565786e1eaefe157203a80a78b4ccdc182a96259c87bc`
+- `S01840.elmt` SHA256：`74a3cc1c4b8b25fbc2b8475bfce4d1438f1eea6c8be23642b4162e22fdbeec2d`

@@ -16,11 +16,11 @@
 几何比例（实测，300 dpi 渲染）：2018 版点阵间距约 59 px，1 单位≈1.743 px（59.25 px/格；4728.3 批既定口径）；横线长 284 单位；中央为两个右指空心五边形嵌套、共用顶点——外 (107,25),(124,25),(136,34),(124,43),(107,43)，内 (122,27),(127,27),(136,34),(127,41),(122,41)，其右紧贴一小空心圆 Ø20（圆心 (145,34)）。QET 比例：1 网格距 = 34 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为单横线加中央箭头形与小圆点，无端口标记；QET 适配在横线两端各设一端口（端口 1 朝西、2 朝东）。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="-140" y1="0" x2="144" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-140" y1="0" x2="140" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <polygon x1="-33" y1="-9" x2="-16" y2="-9" x3="-4" y3="0" x4="-16" y4="9" x5="-33" y5="9" closed="true" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <polygon x1="-18" y1="-7" x2="-13" y2="-7" x3="-4" y3="0" x4="-13" y4="7" x5="-18" y5="7" closed="true" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <circle x="-5" y="-10" diameter="20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <terminal x="-140" y="0" orientation="w" uuid="{e81bb832-b68c-4051-9981-2fb96fe14c8b}" name="1" type="Generic" />
-    <terminal x="144" y="0" orientation="e" uuid="{c5930aae-71a0-4775-b50a-cd352702d181}" name="2" type="Generic" />
+    <terminal x="140" y="0" orientation="e" uuid="{c5930aae-71a0-4775-b50a-cd352702d181}" name="2" type="Generic" />
   <dynamic_text x="7" y="-80" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{7261e40d-59fe-4ebf-b76e-989fd0d5211b}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular"><text /><info_name>label</info_name></dynamic_text></description>
 </definition>

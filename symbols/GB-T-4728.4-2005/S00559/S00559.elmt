@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="40" height="26" hotspot_x="22" hotspot_y="21" type="element" link_type="simple" version="0.100.0">
+<definition width="42" height="26" hotspot_x="22" hotspot_y="21" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{65fd34bf-5e11-4b67-969d-d005ed84f6ef}" />
   <names>
     <name lang="zh">带滑动触点的电阻器</name>
@@ -26,12 +26,12 @@
   <line x1="14.5" y1="-4.5" x2="14.5" y2="4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="14.5" y1="4.5" x2="-14.5" y2="4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="-14.5" y1="4.5" x2="-14.5" y2="-4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-  <line x1="-21.5" y1="0" x2="-14.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+  <line x1="-20" y1="0" x2="-14.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="-2.5" y1="-20.5" x2="-2.5" y2="-11.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-  <line x1="-2.5" y1="-20.5" x2="18" y2="-20.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+  <line x1="-2.5" y1="-20.5" x2="20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <polygon closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" x1="-4.5" y1="-11.5" x2="0.5" y2="-11.5" x3="-2.5" y3="-3.5" />
-  <terminal x="-21.5" y="0" orientation="w" uuid="{f5c3233c-a203-4e64-af11-2ba5226bc1ab}" name="1" type="Generic" />
-  <terminal x="18" y="-20.5" orientation="e" uuid="{fff0b42a-821b-4593-a5ba-6794029194eb}" name="2" type="Generic" />
+  <terminal x="-20" y="0" orientation="w" uuid="{f5c3233c-a203-4e64-af11-2ba5226bc1ab}" name="1" type="Generic" />
+  <terminal x="20" y="-20" orientation="e" uuid="{fff0b42a-821b-4593-a5ba-6794029194eb}" name="2" type="Generic" />
   <dynamic_text x="-22" y="-29" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{1522f74b-cd7a-468e-a21e-ccc7966c445a}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
     <text />
     <info_name>label</info_name>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="24" height="20" hotspot_x="12" hotspot_y="12" type="element" link_type="simple" version="0.100.0">
+<definition width="24" height="22" hotspot_x="12" hotspot_y="12" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{d9d588da-403f-448d-af2c-277b9d9e66f0}" />
   <names>
     <name lang="zh">星形连接的三相绕组</name>
@@ -21,12 +21,12 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.5 px（1 点阵距 = 10 QET 单位）；点阵间距约 29.5 px；Y 形叉点 (61,62) px（点阵交点）；两臂端点 (32,46)、(90,46) px，臂线拟合角 28.9°（仿真标定无偏）；竖干 x 61..63 px，y 62..92 px。QET 落位（叉点为原点）：臂端 (±9.5,-5.5)，30°、臂长 11 单位；竖干 (0,0)-(0,10)。与库内 S00858 的 Y（精确 120°、臂长 10 单位）同构，本件臂略长（实测臂端跨度 60 px）。
 端口适配：原文图形为 Y 形三臂（两斜臂一竖干），无端口标记、无引线；QET 适配在三臂端各设一端口（1=左臂端 w、2=右臂端 e、3=竖干下端 s）。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="-9.5" y1="-10" x2="0" y2="-4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="9.5" y1="-10" x2="0" y2="-4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="0" y1="-4.5" x2="0" y2="5.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="-9.5" y="-10" orientation="w" uuid="{d5b3ff38-be9e-44c4-977e-adbe8b4f1748}" name="1" type="Generic" />
-    <terminal x="9.5" y="-10" orientation="e" uuid="{31b8b768-396e-496e-8f27-4f0b99172002}" name="2" type="Generic" />
-    <terminal x="0" y="5.5" orientation="s" uuid="{47d2212c-eab7-4294-b4ad-82767a13fb50}" name="3" type="Generic" />
+    <line x1="-10" y1="-10" x2="0" y2="-4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="10" y1="-10" x2="0" y2="-4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-4.5" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-10" y="-10" orientation="w" uuid="{d5b3ff38-be9e-44c4-977e-adbe8b4f1748}" name="1" type="Generic" />
+    <terminal x="10" y="-10" orientation="e" uuid="{31b8b768-396e-496e-8f27-4f0b99172002}" name="2" type="Generic" />
+    <terminal x="0" y="10" orientation="s" uuid="{47d2212c-eab7-4294-b4ad-82767a13fb50}" name="3" type="Generic" />
     <dynamic_text x="0" y="-52.5" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{18670108-1f17-4dfe-a53a-99d4ed1d01b7}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>

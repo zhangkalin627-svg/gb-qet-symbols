@@ -68,4 +68,4 @@ QElectroTech 符号件，按 GB/T 4728.3-2005《电气简图用图形符号 第3
 ## 许可
 
 MIT，见 `LICENSE`。
-   - `S00013.elmt` SHA256：`1f2a6d7a988f692a9429d72833dd6226c2a44e083c0d56b0f5b9ddb3cc846e4d`（2561 字节）。
+   - `S00013.elmt` SHA256：`715b8acb6cd67dbf890da0db4ac907fe3a2890984af6d6ad6ab22caef74de1f0`（2555 字节）。

@@ -23,4 +23,4 @@
 
 - 将 S00228.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00228.elmt` SHA256：`c1cee4ea97c26b1cddea9596f93bae30c42d35f1fcbf5667bdc07abb5ccf5296`
+- `S00228.elmt` SHA256：`69f51d4b95813fa2ae23f6c1b02bfd6f74e8c7ebe52325b734bf88150a0aaee1`

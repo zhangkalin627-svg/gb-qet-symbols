@@ -29,12 +29,12 @@
         <line x1="1.5" y1="-6" x2="1.5" y2="11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="-2" y1="11" x2="5" y2="11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="-40" y1="0" x2="-19" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="21" y1="0" x2="31" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="21" y1="0" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <dynamic_text x="-40" y="-34" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{f89041b6-1fb7-4024-b350-1192fc859ac9}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
         <terminal uuid="{63fb4679-6052-4fc2-bcfa-e59a6150833a}" name="1" x="-40" y="0" orientation="w" type="Generic"/>
-        <terminal uuid="{c76e3832-56dc-4682-a52a-941a1f353991}" name="2" x="31" y="0" orientation="e" type="Generic"/>
+        <terminal uuid="{c76e3832-56dc-4682-a52a-941a1f353991}" name="2" x="30" y="0" orientation="e" type="Generic"/>
     </description>
 </definition>

@@ -26,15 +26,15 @@
 端口适配：原文图形为线圈＋虚线机械连线＋半导体动合触点（S00305＋S00376）；QET 适配在线圈引线外端与触点引线外端各设一端口：线圈 1=(30,10) n、2=(30,70) s，触点 3=(89,10) n、4=(89,70) s；动触片在图面接通 3 与 4，QET 网表不建模元件内连接，接线后以网表为准。</informations>
   <description>
     <rect x="-49" y="-10" width="40" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="-29" y1="-30" x2="-29" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="-29" y1="10" x2="-29" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-30" y1="-30" x2="-29" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-29" y1="10" x2="-30" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-9" y1="0" x2="25" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="30" y1="-30" x2="30" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="19" y1="10" x2="41" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="30" y1="10" x2="30" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="20" y1="-12" x2="30" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="-29" y="-30" orientation="n" uuid="{f906d8ad-8ff8-46d2-8cd0-354961ebbda2}" name="1" type="Generic" />
-    <terminal x="-29" y="30" orientation="s" uuid="{bbcfe5ad-f7f5-48e0-bda5-1ddd1edb9c3b}" name="2" type="Generic" />
+    <terminal x="-30" y="-30" orientation="n" uuid="{f906d8ad-8ff8-46d2-8cd0-354961ebbda2}" name="1" type="Generic" />
+    <terminal x="-30" y="30" orientation="s" uuid="{bbcfe5ad-f7f5-48e0-bda5-1ddd1edb9c3b}" name="2" type="Generic" />
     <terminal x="30" y="-30" orientation="n" uuid="{e11a5e64-68c4-4ce6-b421-3943700ecb59}" name="3" type="Generic" />
     <terminal x="30" y="30" orientation="s" uuid="{511a5bfe-44b6-4bc8-94b2-4d4cbd4f9700}" name="4" type="Generic" />
     <dynamic_text x="1" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{dea84a59-e23d-4586-90b2-7834b4fc5e99}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">

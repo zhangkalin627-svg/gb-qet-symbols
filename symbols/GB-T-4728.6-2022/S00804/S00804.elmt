@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="22" height="20" hotspot_x="12" hotspot_y="12" type="element" link_type="simple" version="0.100.0">
+<definition width="22" height="22" hotspot_x="12" hotspot_y="12" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{25d34176-0ae9-4aa6-9efb-0430c0c6db1d}" />
   <names>
     <name lang="zh">中性点引出的四相绕组</name><name lang="en">Four-phase winding with neutral brought out</name></names>
@@ -15,14 +15,14 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29–30 px；X 形四臂：中心约在点阵列 134、行 141，臂端 (±28,±25) px ≈ (±9,±8) 单位（取 ±8 单位，45° 对角）；中心实心圆点直径约 14–15 px ≈ 5 单位；中性引线自中心向右，长约 31 px ≈ 10 单位、粗约 5 px（臂线粗约 3 px），以实心矩形表达。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为 X 形四臂、中心实心圆点与向右的中性引线，无端口标记；QET 适配在四臂端各设一端口（端口 1/2 朝北、3/4 朝南）与中性引线端一端口（端口 5 朝东），导线由相应方向接入。中性引线加粗以实心矩形表达。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="-10" y1="-10" x2="6" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="6" y1="-10" x2="-10" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-10" y1="-10" x2="10" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="10" y1="-10" x2="-10" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <polygon x1="-2" y1="-3" x2="8" y2="-3" x3="8" y3="-1" x4="-2" y4="-1" closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
     <circle x="-4.5" y="-4.5" diameter="5" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
     <terminal x="-10" y="-10" orientation="n" uuid="{a96e2cca-efb4-4b94-a271-b36b332abb80}" name="1" type="Generic" />
-    <terminal x="6" y="-10" orientation="n" uuid="{b689b3de-1945-4870-bea3-31c85d05a63f}" name="2" type="Generic" />
-    <terminal x="-10" y="6" orientation="s" uuid="{d9c2db1c-3a8d-477a-ac02-ca85063ed0e0}" name="3" type="Generic" />
-    <terminal x="6" y="6" orientation="s" uuid="{5bf71639-7776-4f74-ab32-8755d5337617}" name="4" type="Generic" />
+    <terminal x="10" y="-10" orientation="n" uuid="{b689b3de-1945-4870-bea3-31c85d05a63f}" name="2" type="Generic" />
+    <terminal x="-10" y="10" orientation="s" uuid="{d9c2db1c-3a8d-477a-ac02-ca85063ed0e0}" name="3" type="Generic" />
+    <terminal x="10" y="10" orientation="s" uuid="{5bf71639-7776-4f74-ab32-8755d5337617}" name="4" type="Generic" />
     <terminal x="8" y="-2" orientation="e" uuid="{312dafe7-794e-43f5-9903-26dfe76a41c8}" name="5" type="Generic" />
     <dynamic_text x="4" y="-58" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{12cb358d-1700-48b2-8726-ed1db611fd27}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />

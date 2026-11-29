@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="24" height="20" hotspot_x="12" hotspot_y="8" type="element" link_type="simple" version="0.100.0">
+<definition width="24" height="22" hotspot_x="12" hotspot_y="10" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{ab3efcd4-5e2e-4701-bdf9-238d9df319d5}" />
   <names>
     <name lang="zh">中性点引出的星形连接的三相绕组</name>
@@ -21,13 +21,13 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.5 px（1 点阵距 = 10 QET 单位）；点阵间距约 29.5 px；与 S00808 同 Y 形（叉点 (61,62) px；臂端 (32,49)、(90,49) px 一带；竖干 x 61..63 px，y 62..92 px）；叉点处实心圆点直径约 15 px（行 54..68 px、列 55..69 px）；中性引线为水平线 y 61..63 px，自圆点右缘至 x 92 px。QET 落位：Y 同 S00808（臂端 (±9.5,-5.5)，竖干 (0,0)-(0,10)）；实心圆点直径 5 单位，圆心 (10,10)；中性引线 (10,10)-(20,10)。
 端口适配：原文图形为 Y 形三臂加叉点实心圆点与一条水平中性引线（向右）；QET 适配设四端口（1=左臂端 w、2=右臂端 e、3=竖干下端 s、4=中性引线右端 e）。圆点表示中性点。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="-9.5" y1="-5.5" x2="0" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="9.5" y1="-5.5" x2="0" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-10" y1="-10" x2="0" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="10" y1="-10" x2="0" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="0" y1="0" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <ellipse x="-2.5" y="-2.5" width="5" height="5" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
     <line x1="0" y1="0" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="-9.5" y="-5.5" orientation="w" uuid="{7143854c-cfd5-4f7f-90ae-e3b0e450671d}" name="1" type="Generic" />
-    <terminal x="9.5" y="-5.5" orientation="e" uuid="{ac2f701d-3689-4d00-987d-a73947360824}" name="2" type="Generic" />
+    <terminal x="-10" y="-10" orientation="w" uuid="{7143854c-cfd5-4f7f-90ae-e3b0e450671d}" name="1" type="Generic" />
+    <terminal x="10" y="-10" orientation="e" uuid="{ac2f701d-3689-4d00-987d-a73947360824}" name="2" type="Generic" />
     <terminal x="0" y="10" orientation="s" uuid="{cd34bda9-6648-4c89-a099-d73ae4707ae6}" name="3" type="Generic" />
     <terminal x="10" y="0" orientation="e" uuid="{1d4ab232-d6a0-4afd-b596-6a47f231c611}" name="4" type="Generic" />
     <dynamic_text x="0" y="-48" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{232527c5-ccb6-4518-a85a-57f9004a8868}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">

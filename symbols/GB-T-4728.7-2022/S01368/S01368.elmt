@@ -25,7 +25,7 @@
   <description>
     <line x1="-20" y1="-30" x2="-20" y2="-11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="20" y1="-30" x2="20" y2="-11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="0" y1="-25" x2="0" y2="29" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-25" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <arc x="-15" y="-11" width="10" height="10" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <arc x="6" y="-11" width="10" height="10" start="270" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-10" y1="-11" x2="11" y2="-11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
@@ -33,7 +33,7 @@
     <circle x="-3.5" y="7.5" diameter="7" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <terminal x="-20" y="-30" orientation="n" uuid="{6c845c08-3d90-4a9d-998f-c46849a0f503}" name="1" type="Generic" />
     <terminal x="20" y="-30" orientation="n" uuid="{befa4ba4-2e3a-4b4f-8a90-611c5b3416d1}" name="2" type="Generic" />
-    <terminal x="0" y="29" orientation="s" uuid="{28e0da51-7a85-4ebf-b21b-ae17a28b3e57}" name="3" type="Generic" />
+    <terminal x="0" y="30" orientation="s" uuid="{28e0da51-7a85-4ebf-b21b-ae17a28b3e57}" name="3" type="Generic" />
     <dynamic_text x="5" y="-69" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2aa6fec2-3afe-47e1-9719-d1b8fc8b53b3}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>

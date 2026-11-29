@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<definition width="68" height="60" hotspot_x="38" hotspot_y="28" type="element" link_type="simple" version="0.100.0">
+<definition width="68" height="62" hotspot_x="38" hotspot_y="30" type="element" link_type="simple" version="0.100.0">
     <uuid uuid="{ad3b86d1-d701-426e-a529-8e57b6890432}" />
     <names>
         <name lang="zh">一个二次绕组带一个抽头的电流互感器</name>
@@ -23,15 +23,15 @@
 端口适配：端口 1 (20,12) n、2 (20,68) s 为一次直线两端；端口 3 (68,40) e 为二次引线端头；端口 4 (30,28) e 为抽头圆点（原图为绕组圆上的实心圆点、无外引线；QET 适配在圆点处设一端口以便接线，方向取 e）。原文图形无端口标记。只做形式 1，不做形式 2（S00885）；端子无绕组编号。点阵背景为参考栅格，未绘入元件。
 </informations>
     <description>
-    <line x1="-20" y1="-26" x2="-20" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-20" y1="-30" x2="-20" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <circle x="-36" y="-14" diameter="32" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="-4" y1="2" x2="28" y2="2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-4" y1="2" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="16" y1="-8" x2="6" y2="12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="20" y1="-8" x2="10" y2="12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <circle x="-11.7" y="-12.3" diameter="4" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
-    <terminal x="-20" y="-26" orientation="n" uuid="{a7d8879a-7b06-4cbc-ab02-f7512b7b9161}" name="1" type="Generic" />
+    <terminal x="-20" y="-30" orientation="n" uuid="{a7d8879a-7b06-4cbc-ab02-f7512b7b9161}" name="1" type="Generic" />
     <terminal x="-20" y="30" orientation="s" uuid="{ffae6f60-3c44-467e-b2b1-2d61f0e124d4}" name="2" type="Generic" />
-    <terminal x="28" y="2" orientation="e" uuid="{3897078c-c647-4665-bb0e-af506b1694d5}" name="3" type="Generic" />
+    <terminal x="30" y="0" orientation="e" uuid="{3897078c-c647-4665-bb0e-af506b1694d5}" name="3" type="Generic" />
     <terminal x="-10" y="-10" orientation="e" uuid="{4c4efb2f-6ce8-4bb4-93c8-914523822d9a}" name="4" type="Generic" />
         <dynamic_text x="5" y="-86" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{f731626e-0c49-4d8a-a4f4-ba9ff480a155}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" />
     </description>

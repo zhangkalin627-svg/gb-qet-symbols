@@ -27,11 +27,11 @@
     <arc x="-15" y="-5.5" width="11" height="11" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <rect x="-10" y="-2.5" width="21" height="5" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
     <arc x="5" y="-5.5" width="11" height="11" start="270" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="14.5" y1="0" x2="21" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="14.5" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <arc x="-5.5" y="-26.5" width="12" height="12" start="180" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="0.5" y1="-14.5" x2="0.5" y2="-2.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <terminal x="-20" y="0" orientation="w" uuid="{030c75e4-1990-40ec-b3e1-5a70f1c050b6}" name="1" type="Generic" />
-    <terminal x="21" y="0" orientation="e" uuid="{0efad70f-1bbd-4968-834c-6f69d3c78285}" name="2" type="Generic" />
+    <terminal x="20" y="0" orientation="e" uuid="{0efad70f-1bbd-4968-834c-6f69d3c78285}" name="2" type="Generic" />
     <dynamic_text x="5.5" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{94fe7c2c-137e-4f1e-ba00-26e1e965c313}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>

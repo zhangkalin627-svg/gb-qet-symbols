@@ -21,14 +21,14 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.5 px；水平线长 4.2 格，两竖杠各高 1.0 格、相距 2.4 格。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为一根水平线、两端各一竖杠；QET 适配在水平线两端各设一个端口（w 端口 1，e 端口 2）。</informations>
     <description>
-        <line x1="-21" y1="0" x2="21" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="-20" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <line x1="-12.5" y1="-5" x2="-12.5" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <line x1="12.5" y1="-5" x2="12.5" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <dynamic_text x="-20" y="-9.5" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{4c6a365e-a851-44bd-b26b-1fd2605991b0}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{b4fe2381-8c9f-4043-a67d-32ca8543c4a7}" name="1" x="-21" y="0" orientation="w" type="Generic"/>
-        <terminal uuid="{d7d4a188-0ace-4a6c-9dd5-440969334ff6}" name="2" x="21" y="0" orientation="e" type="Generic"/>
+        <terminal uuid="{b4fe2381-8c9f-4043-a67d-32ca8543c4a7}" name="1" x="-20" y="0" orientation="w" type="Generic"/>
+        <terminal uuid="{d7d4a188-0ace-4a6c-9dd5-440969334ff6}" name="2" x="20" y="0" orientation="e" type="Generic"/>
     </description>
 </definition>

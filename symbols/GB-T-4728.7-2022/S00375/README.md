@@ -15,4 +15,4 @@
 - 未核范围：第二路独立核对未完成；未与 IEC 60617 原库逐项核对；QET 导出（PDF/图片）未取得（见 TEST）；除实测接线对外的端子未接线。
 - 许可：MIT（见 LICENSE）
 - 制作者：Muse；日期：2026-11-17
-- `S00375.elmt` SHA256：`7812033359b65f7d2165960778d5eefcde60a9ce579fd8989e5e4a88e92de468`
+- `S00375.elmt` SHA256：`deea0f1a9f045d1d5dc84347cce4bfbe3f86d8eb548e88b54a1ece0239c5de13`

@@ -6,9 +6,9 @@
     </names>
     <informations>GB/T 4728.3-2005 | 03-01-09 | p4 / PDF 8 | 练习件(公开标准) | 来源 GB-T-4728.3-2005.pdf SHA-256 fef755f2984a01889dfd6ad2c417751e52a1b1d99f863596dc546dd7107a7b9d | 作者 Hermes | 2026-11-17 | 尺寸单位=QET画布单位(整数)；PDF图面：三线间距1格、竖椭圆宽2格高4格(48段折线近似)、椭圆上下各伸出线束、线长取12格 → 408×136；标准未给定mm尺寸，本件数值不是标准规定值 | 2026-11-17 改正：已撤回的单位换算说明已删除（卡林 16:58 决定）。 | 2026-11-19 修理：线长由 272 改为 408（原页实测约 407，旧件短 33%）；椭圆 48 段折线整体 x+68（中心 136→204）；端子 6 个 UUID 不变、右端移至 x=408（卡林 2026-11-17 定逐件修；原页 4728.3-2005 p8，300 dpi 实测）。</informations>
     <description>
-        <line x1="-67.31" y1="-11.44" x2="70" y2="-11.44" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="-67.31" y1="0" x2="70" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="-67.31" y1="11.44" x2="70" y2="11.44" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-70" y1="-10" x2="70" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-70" y1="0" x2="70" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-70" y1="10" x2="70" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="12.79" y1="0" x2="12.79" y2="3.03" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="12.79" y1="3.03" x2="12.45" y2="6.06" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="12.45" y1="6.06" x2="11.78" y2="8.75" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
@@ -57,12 +57,12 @@
         <line x1="11.78" y1="-8.75" x2="12.45" y2="-6.06" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="12.45" y1="-6.06" x2="12.79" y2="-3.03" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="12.79" y1="-3.03" x2="12.79" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <terminal uuid="{866b92ce-6538-493b-9d0c-dd1304b2fbb3}" name="1" x="-67.31" y="-11.44" orientation="w" type="Generic"/>
-        <terminal uuid="{22d89a64-5724-4067-b706-45b3f6fadf1e}" name="2" x="70" y="-11.44" orientation="e" type="Generic"/>
-        <terminal uuid="{22ac4039-be74-46e0-b93a-9537241fe72f}" name="3" x="-67.31" y="0" orientation="w" type="Generic"/>
+        <terminal uuid="{866b92ce-6538-493b-9d0c-dd1304b2fbb3}" name="1" x="-70" y="-10" orientation="w" type="Generic"/>
+        <terminal uuid="{22d89a64-5724-4067-b706-45b3f6fadf1e}" name="2" x="70" y="-10" orientation="e" type="Generic"/>
+        <terminal uuid="{22ac4039-be74-46e0-b93a-9537241fe72f}" name="3" x="-70" y="0" orientation="w" type="Generic"/>
         <terminal uuid="{a038444f-9e3d-4f42-b779-0ccb96587440}" name="4" x="70" y="0" orientation="e" type="Generic"/>
-        <terminal uuid="{398068a7-5da4-44f2-bd87-e41b380a8632}" name="5" x="-67.31" y="11.44" orientation="w" type="Generic"/>
-        <terminal uuid="{7d702c27-5e50-4055-a9ee-faa637b6b6d1}" name="6" x="70" y="11.44" orientation="e" type="Generic"/>
+        <terminal uuid="{398068a7-5da4-44f2-bd87-e41b380a8632}" name="5" x="-70" y="10" orientation="w" type="Generic"/>
+        <terminal uuid="{7d702c27-5e50-4055-a9ee-faa637b6b6d1}" name="6" x="70" y="10" orientation="e" type="Generic"/>
         <dynamic_text x="0" y="-39" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{1b8606ed-833a-4672-a377-0412f0737a9b}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>

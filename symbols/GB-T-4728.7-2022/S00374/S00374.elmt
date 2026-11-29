@@ -25,12 +25,12 @@
   <description>
     <ellipse x="-19.5" y="-19.5" width="39" height="39" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="0" y1="-30" x2="0" y2="-2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="0" y1="2" x2="0" y2="30.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="2" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <polygon x1="-2.5" y1="-8" x2="2" y2="-8" x3="0" y3="-2" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
     <polygon x1="0" y1="2" x2="-2.5" y2="9" x3="2" y3="9" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
     <ellipse x="8" y="3" width="3.5" height="3.5" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
     <terminal x="0" y="-30" orientation="n" uuid="{3a0dfaae-c152-4c2b-a81a-f1f74e4ed840}" name="1" type="Generic" />
-    <terminal x="0" y="30.5" orientation="s" uuid="{400a918b-c79e-477a-a0f1-b99d42d8ab4b}" name="2" type="Generic" />
+    <terminal x="0" y="30" orientation="s" uuid="{400a918b-c79e-477a-a0f1-b99d42d8ab4b}" name="2" type="Generic" />
     <dynamic_text x="5" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{5b9d9230-99d3-4af1-b4ed-f39e4f4397ae}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>

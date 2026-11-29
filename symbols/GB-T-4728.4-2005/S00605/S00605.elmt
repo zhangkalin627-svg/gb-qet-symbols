@@ -22,13 +22,13 @@
 几何：三组上下叠：条 y=0/62/126（长 81–92），绕组为右半圆两连（Ø10）＋左伸腿；三双向纵箭头（x=23/40/71）；原文标注 '50 µs'（实测位置 42,105）、'100 µs'（73,168）未绘入（QET 0.90 不渲染静态 text，见待核限制）；元件 92×168。
 端口适配：端口 1(11,0)w＝输入（上条左端）、2(53,62)n＝50µs 输出（中条上缘）、3(81,126)e＝100µs 输出（下条右端）。原文三条各有一端点可接；端口位置为 QET 适配：输入取上条左端，中间输出取中条上缘绕组对应处，末端输出取下条右端。</informations>
     <description>
-        <line x1="-30" y1="-82" x2="51" y2="-82" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-30" y1="-80" x2="51" y2="-82" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="-30" y1="-86.5" x2="-30" y2="-77.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="51" y1="-86.5" x2="51" y2="-77.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="-41" y1="-20" x2="40" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="-41" y1="-24.5" x2="-41" y2="-15.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="40" y1="-24.5" x2="40" y2="-15.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="-41" y1="44" x2="40" y2="44" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-41" y1="44" x2="40" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="-41" y1="39.5" x2="-41" y2="48.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="40" y1="39.5" x2="40" y2="48.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="-40" y1="-71" x2="-27" y2="-71" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
@@ -56,8 +56,8 @@
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{2409189c-8ccc-4c40-aaf8-700586bb3666}" name="1" x="-30" y="-82" orientation="w" type="Generic"/>
+        <terminal uuid="{2409189c-8ccc-4c40-aaf8-700586bb3666}" name="1" x="-30" y="-80" orientation="w" type="Generic"/>
         <terminal uuid="{6e832efe-a519-4a7c-a518-04614ac6285f}" name="2" x="12" y="-20" orientation="n" type="Generic"/>
-        <terminal uuid="{32ed8f20-251a-4829-816d-dc26b8802be8}" name="3" x="40" y="44" orientation="e" type="Generic"/>
+        <terminal uuid="{32ed8f20-251a-4829-816d-dc26b8802be8}" name="3" x="40" y="40" orientation="e" type="Generic"/>
     </description>
 </definition>

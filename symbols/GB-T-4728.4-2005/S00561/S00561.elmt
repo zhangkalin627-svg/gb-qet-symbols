@@ -29,11 +29,11 @@
   <line x1="-20" y1="0" x2="-14.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="14.5" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="0" y1="-21" x2="0" y2="-12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-  <line x1="0" y1="-21" x2="20.5" y2="-21" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+  <line x1="0" y1="-21" x2="20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <polygon closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" x1="-1.5" y1="-12" x2="1" y2="-12" x3="0" y3="-4" />
   <terminal x="-20" y="0" orientation="w" uuid="{33da2779-5d5a-4c4b-9098-d0de89197aec}" name="1" type="Generic" />
   <terminal x="20" y="0" orientation="e" uuid="{5b93623f-fcd1-48e6-8991-48f77894a9e6}" name="2" type="Generic" />
-  <terminal x="20.5" y="-21" orientation="e" uuid="{69457790-b33a-4cd6-b45f-ac5dbecc098f}" name="3" type="Generic" />
+  <terminal x="20" y="-20" orientation="e" uuid="{69457790-b33a-4cd6-b45f-ac5dbecc098f}" name="3" type="Generic" />
   <dynamic_text x="-20" y="-29" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{c1da55fa-4ff1-428f-aa8f-57b0548f425c}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
     <text />
     <info_name>label</info_name>

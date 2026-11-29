@@ -6,12 +6,12 @@
     </names>
     <informations>GB/T 4728.3-2005 | 03-02-07 | p9 / PDF 13 | 练习件(公开标准) | 来源 GB-T-4728.3-2005.pdf SHA-256 fef755f2984a01889dfd6ad2c417751e52a1b1d99f863596dc546dd7107a7b9d | 作者 Hermes | 2026-11-14 | 尺寸单位=QET画布单位(整数)；PDF图面：横臂4.10格、竖臂4.17格、中心实心圆⌀0.80格 → 取138×142、圆⌀27画布单位；标准未给定mm尺寸，本件数值不是标准规定值 | 2026-11-17 改正：已撤回的单位换算说明已删除（卡林 16:58 决定）。</informations>
     <description>
-        <line x1="-69" y1="0" x2="69" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="0" y1="-71" x2="0" y2="71" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-70" y1="0" x2="70" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="0" y1="-70" x2="0" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <circle x="-13.5" y="-13.5" diameter="27" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false"/>
-        <terminal uuid="{45c2d0d2-c216-43b1-a36c-bffbd8b06d97}" name="1" x="0" y="-71" orientation="n" type="Generic"/><terminal uuid="{7a046386-584f-4140-8aa9-f50a20c993af}" name="2" x="-69" y="0" orientation="w" type="Generic"/>
-        <terminal uuid="{7131b611-382c-4e5e-9f07-8e20fefcf4ad}" name="3" x="69" y="0" orientation="e" type="Generic"/>
-        <terminal uuid="{71b727d5-e2f3-4cc1-9513-f00805ccf343}" name="4" x="0" y="71" orientation="s" type="Generic"/>
+        <terminal uuid="{45c2d0d2-c216-43b1-a36c-bffbd8b06d97}" name="1" x="0" y="-70" orientation="n" type="Generic"/><terminal uuid="{7a046386-584f-4140-8aa9-f50a20c993af}" name="2" x="-70" y="0" orientation="w" type="Generic"/>
+        <terminal uuid="{7131b611-382c-4e5e-9f07-8e20fefcf4ad}" name="3" x="70" y="0" orientation="e" type="Generic"/>
+        <terminal uuid="{71b727d5-e2f3-4cc1-9513-f00805ccf343}" name="4" x="0" y="70" orientation="s" type="Generic"/>
         <dynamic_text x="0" y="-87" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{7b456a92-2d7c-48fe-85d6-0d38ea14a424}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>

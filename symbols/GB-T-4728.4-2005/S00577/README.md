@@ -24,4 +24,4 @@
 
 - 将 S00577.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.4-2005 历史版符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00577.elmt` SHA256：`e33ecfa783fdcd01900e97f9ed8ec69f67fab65ded04765daeaf09ed71e176f7`
+- `S00577.elmt` SHA256：`644b711e30efbc37c568817add50d8c5d1a2e3d6d23fdc17a6ad933e0a06071f`

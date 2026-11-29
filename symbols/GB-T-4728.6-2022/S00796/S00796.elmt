@@ -21,8 +21,8 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 30 px；单根竖线 (21,10)-(21,31)，长 21 单位（实测约 61 px，约 2 网格距）；画布 41×41 单位（热点 (21,21)）；图形纵向 10–31、横向 21。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形无端口标记；端口 1(21,10)n；2(21,31)s。这（些）连接点是 QET 适配，不是额外的标准图形。本件为限定符号，实测端子按引线端头适配。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="0" y1="-11" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="0" y="-11" orientation="n" uuid="{aa09bd12-fcbb-5dec-adc4-228ea3a8f050}" name="1" type="Generic" />
+    <line x1="0" y1="-10" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="0" y="-10" orientation="n" uuid="{aa09bd12-fcbb-5dec-adc4-228ea3a8f050}" name="1" type="Generic" />
     <terminal x="0" y="10" orientation="s" uuid="{4e39e925-54ec-59fc-a267-c17e2acd0fb8}" name="2" type="Generic" />
     <dynamic_text x="24" y="-59" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{482c266b-0fee-58af-9fd8-03aaa7a18a08}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />

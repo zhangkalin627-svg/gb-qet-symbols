@@ -24,4 +24,4 @@
 
 - 将 S00579.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.4-2005 历史版符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00579.elmt` SHA256：`95b651543a4ff439a39149b9816cd36d1e13c615f1a4071708741ee93d3b63c3`
+- `S00579.elmt` SHA256：`7994a4bf4fc9485dbc55cf5f552b2d6df1d1d99179afb5687ad4c48ae61c5929`

@@ -22,15 +22,15 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.5 px；整体沿 x 平移 +3；左右并列两种开关形式，无外框；左式：上引线 (23,10)-(23,30)，动触臂斜线 (10,28)-(23,50)（实测斜率约 0.58，近 tan30°，顶端 ±1），下竖线 (23,49)-(23,70)（实测 48.6–69.9）；右式：上引线 (81,10)-(81,30)，动触臂斜线 (68,28)-(79,47)（实测斜率 0.608），触点圆左上 (77,46)、直径 8（实测 x 74.1–81.6、y 约 46–54），下竖线 (81,52)-(81,70)（实测 52.3–69.9，与圆下部重叠约 2 单位，按实测绘）；总高 80 单位 = 8 网格距，总宽 96 单位。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为左右并列的两种开关形式（左式无触点圆、右式带触点圆），无端口标记；QET 适配在四根引线外端各设一端口（左式上 1 n、下 2 s，右式上 3 n、下 4 s），导线由上下接入。左式斜线下端 (23,50) 与下竖线上端 (23,49) 有 1 单位重叠，按实测绘。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="-28" y1="-30" x2="-28" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-30" y1="-30" x2="-28" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-41" y1="-12" x2="-28" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="-28" y1="9" x2="-28" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-28" y1="9" x2="-30" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="30" y1="-30" x2="30" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="17" y1="-12" x2="28" y2="7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <circle x="26" y="6" diameter="8" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="30" y1="12" x2="30" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="-28" y="-30" orientation="n" uuid="{a0713fe5-f38d-421f-88a4-64ac5b1cf734}" name="1" type="Generic" />
-    <terminal x="-28" y="30" orientation="s" uuid="{c4b9f329-9f74-48d8-9be0-ea95d09075a8}" name="2" type="Generic" />
+    <terminal x="-30" y="-30" orientation="n" uuid="{a0713fe5-f38d-421f-88a4-64ac5b1cf734}" name="1" type="Generic" />
+    <terminal x="-30" y="30" orientation="s" uuid="{c4b9f329-9f74-48d8-9be0-ea95d09075a8}" name="2" type="Generic" />
     <terminal x="30" y="-30" orientation="n" uuid="{fe2f1f15-1b01-40d8-9b80-1275108adf69}" name="3" type="Generic" />
     <terminal x="30" y="30" orientation="s" uuid="{d0be72ed-c2c1-4726-a861-bda0c0a3f307}" name="4" type="Generic" />
     <dynamic_text x="2" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a4aa6f6d-2df7-47da-b231-28c060025e4d}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">

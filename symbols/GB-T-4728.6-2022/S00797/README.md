@@ -6,7 +6,7 @@
 - 名称：三个独立绕组 / Three separate windings
 - 标识：S00797；发布号 06-01-02；状态：标准；发布日期：2001-07-01
 - 来源 PDF：GB-T_4728.6-2022.pdf（SHA256：a7e3e654581c5f797a7c8d8ae5353df0a8b38181b681345f7c33b158c93a97bf）；印刷页 1；PDF 页 7
-- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：27eac13244c104f10230ceba3f0a08941f1228df1500aa8d648d83caeb67af59；QET 0.90 实测
+- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：abd3fdcf6c9fc416b4420d8ec0a64877bc432783c6ef71f1e8535ee6908ca3e9；QET 0.90 实测
 - 仓库类别：symbols/GB-T-4728.6-2022/S00797/S00797.elmt
 
 ## 原页图形与 QET 适配
@@ -27,4 +27,4 @@
 
 将 `S00797.elmt` 放入 QET 元件库的 `symbols/GB-T-4728.6-2022/S00797/`，在 QET 中打开即可使用。
 
-`S00797.elmt` SHA256：`27eac13244c104f10230ceba3f0a08941f1228df1500aa8d648d83caeb67af59`（3832 字节）
+`S00797.elmt` SHA256：`abd3fdcf6c9fc416b4420d8ec0a64877bc432783c6ef71f1e8535ee6908ca3e9`（3828 字节）

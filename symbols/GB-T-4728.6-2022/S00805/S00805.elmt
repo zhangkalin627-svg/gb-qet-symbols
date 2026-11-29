@@ -16,10 +16,10 @@
 端口适配：原文图形为 T 形（横杠＋居中竖柄），无端口标记；QET 适配在横杠两端与竖柄下端各设一端口（端口 1 朝西、2 朝东、3 朝南），导线由相应方向接入。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
     <line x1="0" y1="0" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="5" y1="0" x2="5" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="5" y1="0" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <terminal x="0" y="0" orientation="w" uuid="{762496bd-7d1d-4aae-9cc3-350ddb8efa57}" name="1" type="Generic" />
     <terminal x="10" y="0" orientation="e" uuid="{4051cebc-4a92-4113-8e2f-a6089ad4c614}" name="2" type="Generic" />
-    <terminal x="5" y="10" orientation="s" uuid="{97ce11f8-1e76-4c58-938b-0cb8f0182ed3}" name="3" type="Generic" />
+    <terminal x="0" y="10" orientation="s" uuid="{97ce11f8-1e76-4c58-938b-0cb8f0182ed3}" name="3" type="Generic" />
     <dynamic_text x="10" y="-48" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{1279331a-7bae-45f5-876a-ce3639139e4f}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>

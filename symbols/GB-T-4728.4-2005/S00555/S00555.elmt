@@ -27,10 +27,10 @@
   <line x1="14.5" y1="-4.5" x2="14.5" y2="4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="14.5" y1="4.5" x2="-14.5" y2="4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="-14.5" y1="4.5" x2="-14.5" y2="-4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-  <line x1="-20.5" y1="0" x2="-14.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-  <line x1="14.5" y1="0" x2="20.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-  <terminal x="-20.5" y="0" orientation="w" uuid="{46844b63-01cf-4cb5-a128-684fc085a7fd}" name="1" type="Generic" />
-  <terminal x="20.5" y="0" orientation="e" uuid="{63baf66d-f03c-454f-96c6-f5f8a908291b}" name="2" type="Generic" />
+  <line x1="-20" y1="0" x2="-14.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+  <line x1="14.5" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+  <terminal x="-20" y="0" orientation="w" uuid="{46844b63-01cf-4cb5-a128-684fc085a7fd}" name="1" type="Generic" />
+  <terminal x="20" y="0" orientation="e" uuid="{63baf66d-f03c-454f-96c6-f5f8a908291b}" name="2" type="Generic" />
   <dynamic_text x="-21" y="-13" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{18a45bb0-b8de-49de-aff2-ba56bc754542}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
     <text />
     <info_name>label</info_name>

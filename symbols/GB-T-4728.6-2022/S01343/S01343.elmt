@@ -22,13 +22,13 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29 px（x）/29.5 px（y）；竖线 (20,10)-(20,71)；圆外接框 (10,29)-(31,50)（Ø21）；横线 (30,40)-(60,40)；脉冲斜线 (50,31)-(40,50)、(55,31)-(45,50)（平行，Δx=-10，Δy=19）。总高 61 单位，总宽 50 单位。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为竖线穿圆＋右横线＋两脉冲斜线，无端口标记；QET 适配设 3 端口：竖线上下两端（1=(20,10) n、2=(20,71) s，一次侧）与横线右端（3=(60,40) e，二次侧）。点阵背景为参考栅格，未绘入元件。</informations>
     <description>
-        <line x1="-10" y1="-30" x2="-10" y2="31" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-10" y1="-30" x2="-10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <ellipse x="-20" y="-11" width="21" height="21" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
         <line x1="0" y1="0" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="20" y1="-9" x2="10" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="25" y1="-9" x2="15" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <terminal x="-10" y="-30" orientation="n" uuid="{33395623-d745-4c41-8b5a-6c56e327eb9a}" name="1" type="Generic" />
-        <terminal x="-10" y="31" orientation="s" uuid="{34f7778a-6f98-48df-9950-ccec58d2ec09}" name="2" type="Generic" />
+        <terminal x="-10" y="30" orientation="s" uuid="{34f7778a-6f98-48df-9950-ccec58d2ec09}" name="2" type="Generic" />
         <terminal x="30" y="0" orientation="e" uuid="{db3e672d-4c07-41c5-8906-e187a102e662}" name="3" type="Generic" />
         <dynamic_text x="10" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{cf3d922c-a328-40a3-bef1-a71bfba1bc03}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text />

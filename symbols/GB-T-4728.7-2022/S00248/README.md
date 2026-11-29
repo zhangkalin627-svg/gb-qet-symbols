@@ -6,7 +6,7 @@
 - 名称：触点组 / Contact assembly
 - 标识：S00248；发布号 07-05-06；状态：标准；发布日期：2001-07-01
 - 来源 PDF：GB-T_4728.7-2022.pdf（SHA256：e88149f955f677b79644046c3056ad8b297dcdea5dde4bf69862b6e89a1f5fd9）；印刷页 13；PDF 页 19
-- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：9f665246186391e1e429ec28355b0cad3e923abf0fb97ae5fdfcf737c0f67938；QET 0.90 实测
+- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：daf7def5d10ebef6c89e327366c1529182e0d4619942b5cd8de1428b88fb5593；QET 0.90 实测
 - 仓库类别：symbols/GB-T-4728.7-2022/S00248/S00248.elmt
 
 ## 原页图形与 QET 适配
@@ -27,4 +27,4 @@
 
 将 `S00248.elmt` 放入 QET 元件库的 `symbols/GB-T-4728.7-2022/S00248/`，在 QET 中打开即可使用。
 
-`S00248.elmt` SHA256：`9f665246186391e1e429ec28355b0cad3e923abf0fb97ae5fdfcf737c0f67938`（8609 字节）
+`S00248.elmt` SHA256：`daf7def5d10ebef6c89e327366c1529182e0d4619942b5cd8de1428b88fb5593`（8609 字节）

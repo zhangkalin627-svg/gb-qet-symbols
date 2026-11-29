@@ -8,7 +8,7 @@ AI协助制作的独立重画件。制作：Muse；独立复核另行执行。�
 - 状态：标准，发布日期 2001-07-01。
 - 复核原件：PDF第20页（印刷第16页）；PDF SHA256：`4d726ad214393f8c06183743a4f75b868e707b5011154b1ccae730b547d468df`。
 - 本目录仅提供重画符号与说明，不提供标准原文或原页截图。
-- `S00601.elmt` SHA256：`1143972b0216dd5aee41e4a26ce65b3d38fd00d42e990db6fc79c8c84191857c`；definition UUID `{5d8ca9e7-9e10-4aa8-990e-e2be1cc63c64}`；版本 0.100.0。
+- `S00601.elmt` SHA256：`41511364df0895dd29339c34aecab44f769107949f759f40fbd405bc29dcbfe9`；definition UUID `{5d8ca9e7-9e10-4aa8-990e-e2be1cc63c64}`；版本 0.100.0。
 
 ## 原页图形与QET适配
 

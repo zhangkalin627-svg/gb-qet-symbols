@@ -26,9 +26,9 @@
         <text text="VS" x="-12" y="-27" size="9" />
         <line x1="-40" y1="0" x2="-20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="-25" y1="22" x2="13" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <line x1="13" y1="0" x2="37" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="13" y1="0" x2="40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <terminal x="-40" y="0" orientation="w" uuid="{0aa90cfc-37c1-456a-a440-fb1802fecf50}" name="1" type="Generic" />
-        <terminal x="37" y="0" orientation="e" uuid="{5356c906-9127-4e9d-ba2e-b0914f2a019b}" name="2" type="Generic" />
+        <terminal x="40" y="0" orientation="e" uuid="{5356c906-9127-4e9d-ba2e-b0914f2a019b}" name="2" type="Generic" />
         <dynamic_text x="4" y="-103" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{50a67dc6-a80d-4711-8bfd-09ee2d0692d1}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text />
             <info_name>label</info_name>

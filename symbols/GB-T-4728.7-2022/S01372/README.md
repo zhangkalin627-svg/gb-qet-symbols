@@ -22,4 +22,4 @@
 
 - 将 S01372.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S01372.elmt` SHA256：`981cfcf051ae4a9b564f6acedd39e2996a0be600a5a68e8ef7fd95e022f31d25`
+- `S01372.elmt` SHA256：`2375b5a5a16d94b072ffc9c262a2807b1f732a69e883f416ff5cce40052878af`

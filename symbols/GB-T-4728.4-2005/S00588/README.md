@@ -6,7 +6,7 @@
 - 名称：带固定抽头的电感器 / Inductor with fixed tappings
 - 标识：S00588；发布号 GB/T 4728.4(ed. 2.0)04-03-06；状态：标准；发布日期：2001-07-01
 - 来源 PDF：4728.4-2005.pdf（SHA256：`4d726ad214393f8c06183743a4f75b868e707b5011154b1ccae730b547d468df`）；印刷页 10；PDF 页 14
-- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：`47ac14f72775d37e0b381d67c1d348a48429ed5d0adf9bf5847f042e16dc6ecb`；QET 0.90 实测
+- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：`3c1c05bef6cd54cb4e9f55bf821d2f9b14a1e06c1c57c61ce39199bda56927ed`；QET 0.90 实测
 - 仓库类别：symbols/GB-T-4728.4-2005/S00588/S00588.elmt
 
 ## 原页图形与 QET 适配

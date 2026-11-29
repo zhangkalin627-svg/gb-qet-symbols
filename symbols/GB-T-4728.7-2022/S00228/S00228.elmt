@@ -32,9 +32,9 @@
     <line x1="0" y1="-30" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-10" y1="-10" x2="0" y2="11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <circle x="-2.5" y="8.5" diameter="5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="0" y1="15" x2="0" y2="29" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="15" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <terminal x="0" y="-30" orientation="n" uuid="{e0d46ec9-3cc7-4ed3-9010-6d53b77152be}" name="1" type="Generic" />
-    <terminal x="0" y="29" orientation="s" uuid="{39fab454-b729-4120-b045-de42fbbc6154}" name="2" type="Generic" />
+    <terminal x="0" y="30" orientation="s" uuid="{39fab454-b729-4120-b045-de42fbbc6154}" name="2" type="Generic" />
     <dynamic_text x="2" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{9fba960e-e12b-4f1d-b457-4b64b15ba121}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>

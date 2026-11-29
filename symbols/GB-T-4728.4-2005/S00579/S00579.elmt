@@ -26,16 +26,16 @@
 端口适配：原文图形为上下两横条＋中部粗条＋三引线＋一斜箭头，无端口标记、无接点圆点；QET 适配在三引线端设端口（1=(0,-31) n，2=(-20,0) w，3=(0,31) s），导线由对应方向接入。箭头为实心三角（QET 多边形填充），斜率约 -1。</informations>
   <description>
     <line x1="-10" y1="-20" x2="10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="0" y1="-31" x2="0" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-30" x2="0" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <rect x="-12" y="-2.5" width="24" height="5" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
     <line x1="-20" y1="0" x2="-12" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-10" y1="20" x2="10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="0" y1="20" x2="0" y2="31" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="20" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-11" y1="11" x2="14.5" y2="-15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <polygon x1="14.5" y1="-15" x2="10.6" y2="-7.5" x3="7" y3="-11" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
-    <terminal x="0" y="-31" orientation="n" uuid="{0f425a81-fa09-43c2-8868-f9e76299e07d}" name="1" type="Generic" />
+    <terminal x="0" y="-30" orientation="n" uuid="{0f425a81-fa09-43c2-8868-f9e76299e07d}" name="1" type="Generic" />
     <terminal x="-20" y="0" orientation="w" uuid="{de4b50ae-c17c-4a8b-9c57-7fac1e9f6fa9}" name="2" type="Generic" />
-    <terminal x="0" y="31" orientation="s" uuid="{7fdf5eed-18af-4415-876b-64af1cfe0f2f}" name="3" type="Generic" />
+    <terminal x="0" y="30" orientation="s" uuid="{7fdf5eed-18af-4415-876b-64af1cfe0f2f}" name="3" type="Generic" />
     <dynamic_text x="0" y="-79" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{60b20729-716b-4887-8abf-3ac51b85da50}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>

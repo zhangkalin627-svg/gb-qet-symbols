@@ -22,8 +22,8 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 24.4 px；本体宽 4.1 格、高 4.1 格（左室为 S00037 同形半椭圆端，右室矩形，中隔线 1 条），阴接触弧宽 0.7 格、高 1.1 格，阳接触实心矩形 0.9×0.6 格，引线各长 2.0 格。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形西、东各一根引线；QET 适配在两引线外端各设一个端口（w 端口 1，e 端口 2）。两室之间的阴/阳接触件为配合界面，不设端口。</informations>
     <description>
-        <line x1="-40.5" y1="-0.5" x2="-11" y2="-0.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-        <line x1="15" y1="-0.5" x2="40.5" y2="-0.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="-40" y1="0" x2="-11" y2="-0.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="15" y1="-0.5" x2="40" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <line x1="-13.4" y1="-20.5" x2="20.4" y2="-20.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <line x1="20.4" y1="-20.5" x2="20.4" y2="20.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <line x1="-13.4" y1="20.5" x2="20.4" y2="20.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
@@ -35,7 +35,7 @@
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{6cfc4fde-a050-4eff-b1a0-6df9ac46e6d2}" name="1" x="-40.5" y="-0.5" orientation="w" type="Generic"/>
-        <terminal uuid="{28244e1b-841b-4984-afcb-060ce6c864e9}" name="2" x="40.5" y="-0.5" orientation="e" type="Generic"/>
+        <terminal uuid="{6cfc4fde-a050-4eff-b1a0-6df9ac46e6d2}" name="1" x="-40" y="0" orientation="w" type="Generic"/>
+        <terminal uuid="{28244e1b-841b-4984-afcb-060ce6c864e9}" name="2" x="40" y="0" orientation="e" type="Generic"/>
     </description>
 </definition>

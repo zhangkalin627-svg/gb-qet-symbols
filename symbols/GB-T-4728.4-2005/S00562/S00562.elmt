@@ -29,13 +29,13 @@
   <line x1="-20" y1="0" x2="-14.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="14.5" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="-1" y1="-20.5" x2="-1" y2="-11.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-  <line x1="-1" y1="-20.5" x2="21" y2="-20.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+  <line x1="-1" y1="-20.5" x2="20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <polygon closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" x1="-3.5" y1="-11.5" x2="2" y2="-11.5" x3="-1" y3="-3.5" />
   <line x1="-9" y1="10" x2="13.5" y2="-13" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="11.5" y1="-15.5" x2="16.5" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <terminal x="-20" y="0" orientation="w" uuid="{93149827-db14-4802-840b-955f8e5963d1}" name="1" type="Generic" />
   <terminal x="20" y="0" orientation="e" uuid="{4eb2e051-4f05-4aa3-bb83-1774b4ea6e44}" name="2" type="Generic" />
-  <terminal x="21" y="-20.5" orientation="e" uuid="{71456f22-5066-49d7-adfb-cc09293077de}" name="3" type="Generic" />
+  <terminal x="20" y="-20" orientation="e" uuid="{71456f22-5066-49d7-adfb-cc09293077de}" name="3" type="Generic" />
   <dynamic_text x="-20" y="-29" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{075bb3f8-f3ee-43ac-b5e8-d4e8aab83646}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
     <text />
     <info_name>label</info_name>

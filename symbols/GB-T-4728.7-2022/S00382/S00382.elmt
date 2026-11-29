@@ -25,8 +25,8 @@
 端口适配：原文图形为电子驱动标记矩形＋虚线机械连线＋半导体动合触点（S00125＋S00379）；QET 适配在驱动引线外端与触点引线外端各设一端口：驱动 1=(30,10) n、2=(30,70) s，触点 3=(89,10) n、4=(89,70) s；动触片在图面接通 3 与 4，QET 网表不建模元件内连接，接线后以网表为准。</informations>
   <description>
     <rect x="-49" y="-10" width="40" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="-29" y1="-30" x2="-29" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="-29" y1="10" x2="-29" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-30" y1="-30" x2="-29" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-29" y1="10" x2="-30" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-29" y1="-4" x2="-29" y2="4" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-37" y1="0" x2="-29" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-29" y1="-3" x2="-22" y2="-7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
@@ -36,8 +36,8 @@
     <line x1="19" y1="10" x2="41" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="30" y1="10" x2="30" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="20" y1="-12" x2="30" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="-29" y="-30" orientation="n" uuid="{a54fcad7-1b71-469f-945f-0456ceae4150}" name="1" type="Generic" />
-    <terminal x="-29" y="30" orientation="s" uuid="{3e4f15d2-2dbd-4efd-a48b-edbb1a416581}" name="2" type="Generic" />
+    <terminal x="-30" y="-30" orientation="n" uuid="{a54fcad7-1b71-469f-945f-0456ceae4150}" name="1" type="Generic" />
+    <terminal x="-30" y="30" orientation="s" uuid="{3e4f15d2-2dbd-4efd-a48b-edbb1a416581}" name="2" type="Generic" />
     <terminal x="30" y="-30" orientation="n" uuid="{f6981a3e-71dc-4eaa-936e-9ef52b9509d0}" name="3" type="Generic" />
     <terminal x="30" y="30" orientation="s" uuid="{b58dde6a-a737-4682-baed-d01736b91fd2}" name="4" type="Generic" />
     <dynamic_text x="1" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{94956462-a546-4d0f-a4bd-3a14e4df51ca}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">

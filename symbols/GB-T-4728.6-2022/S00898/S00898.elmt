@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<definition width="41" height="44" hotspot_x="22" hotspot_y="22" type="element" link_type="simple" version="0.100.0">
+<definition width="42" height="44" hotspot_x="22" hotspot_y="22" type="element" link_type="simple" version="0.100.0">
     <uuid uuid="{bf9fa9cc-6778-4dee-b900-418f45f53e9d}" />
     <names>
         <name lang="zh">原电池</name>
@@ -26,9 +26,9 @@
     <line x1="-1.5" y1="-20" x2="-1.5" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-6.5" y1="-10" x2="-6.5" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-20" y1="0" x2="-6.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="-1.5" y1="0" x2="17" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-1.5" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <terminal x="-20" y="0" orientation="w" uuid="{62c199cb-b45f-4769-bcef-1c2a9b53ee12}" name="1" type="Generic" />
-    <terminal x="17" y="0" orientation="e" uuid="{0ffbb21b-c03d-4e41-8558-1fad7ffcb33a}" name="2" type="Generic" />
+    <terminal x="20" y="0" orientation="e" uuid="{0ffbb21b-c03d-4e41-8558-1fad7ffcb33a}" name="2" type="Generic" />
         <dynamic_text x="3.5" y="-68" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{0b2176b2-863e-4abd-901f-d4264d0f558b}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" />
     </description>
 </definition>

@@ -6,7 +6,7 @@
 - PDF 页：20；印刷页：16；状态：标准；发布日期：2001-07-01
 - 制作者：Muse；日期：2026-11-18；批次：第十三批 D 组
 - 源 PDF SHA256：fef755f2984a01889dfd6ad2c417751e52a1b1d99f863596dc546dd7107a7b9d
-- .elmt SHA256：975b974f80aa7eca4fe51d7ba0190cea76d0e570fbe526c7417d4ef7b568b324
+- .elmt SHA256：343c7091a91c7bb7d7a171590bded100f0f3a105d3d7f1d2c2f928aa6674106a
 - 端子数：4
 
 ## 几何（300 dpi 原页实测换算，1 网格距 = 10 QET 单位）
@@ -28,4 +28,4 @@
 
 MIT（见 LICENSE）。本许可仅覆盖独立重画的符号与本说明，不覆盖标准原文或第三方源材料。
 
-`S00039.elmt` SHA256：`975b974f80aa7eca4fe51d7ba0190cea76d0e570fbe526c7417d4ef7b568b324`（5315 字节）
+`S00039.elmt` SHA256：`343c7091a91c7bb7d7a171590bded100f0f3a105d3d7f1d2c2f928aa6674106a`（5303 字节）

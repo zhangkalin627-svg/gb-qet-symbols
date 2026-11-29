@@ -22,4 +22,4 @@
 
 - 将 S01837.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.6-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S01837.elmt` SHA256：`8e51e16a03a7781af42a9a24a34447748cb88144cfcc212aada79869f0d4ae38`
+- `S01837.elmt` SHA256：`5629749cc314918f839bbb34dfffafd4014940bbd5ce9afb7b1a3df2cbcf06d5`

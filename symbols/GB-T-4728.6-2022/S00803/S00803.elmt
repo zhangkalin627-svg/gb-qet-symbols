@@ -15,11 +15,11 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29–30 px；V 形两臂上端 x=136/197 px（间距 61 px ≈ 20 单位），顶点 x≈166 px、y=239 px；臂长约 46 px，臂高 35 px ≈ 11.7 单位（取 12 单位），两臂夹角约 81°（60°为电气角，非图面夹角）。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为 V 形两臂（顶点在下），无端口标记；QET 适配在两臂上端与顶点各设一端口（端口 1/2 朝北、3 朝南），导线由相应方向接入。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="-10" y1="-10" x2="0" y2="2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="-10" x2="0" y2="2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-10" y1="-10" x2="0" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="10" y1="-10" x2="0" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <terminal x="-10" y="-10" orientation="n" uuid="{abe4b9fd-1577-48be-98c2-9891982a817e}" name="1" type="Generic" />
     <terminal x="10" y="-10" orientation="n" uuid="{23e2daaa-d2ae-4691-84e9-411b3fdcd690}" name="2" type="Generic" />
-    <terminal x="0" y="2" orientation="s" uuid="{a13357a4-ca1d-49f1-a916-52b8e04c8219}" name="3" type="Generic" />
+    <terminal x="0" y="0" orientation="s" uuid="{a13357a4-ca1d-49f1-a916-52b8e04c8219}" name="3" type="Generic" />
     <dynamic_text x="5" y="-58" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{ceccd996-6dc7-4a8f-84f1-898bd0f4fb95}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>

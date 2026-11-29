@@ -27,12 +27,12 @@
         <line x1="15" y1="-14.5" x2="15" y2="-5.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <ellipse x="-4.5" y="-3.5" width="7" height="7" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="-7" y1="3.5" x2="5" y2="3.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="-30" y1="0" x2="29" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-30" y1="0" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <dynamic_text x="-30" y="-34" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2d2a2348-6663-4907-86ff-b1589077ff1c}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
         <terminal uuid="{5d52b8e2-b685-4a3b-b519-d4357fee9868}" name="1" x="-30" y="0" orientation="w" type="Generic"/>
-        <terminal uuid="{57589af9-ec02-4952-9bf2-896174bc1b0f}" name="2" x="29" y="0" orientation="e" type="Generic"/>
+        <terminal uuid="{57589af9-ec02-4952-9bf2-896174bc1b0f}" name="2" x="30" y="0" orientation="e" type="Generic"/>
     </description>
 </definition>

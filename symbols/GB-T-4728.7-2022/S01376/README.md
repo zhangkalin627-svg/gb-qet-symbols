@@ -22,4 +22,4 @@
 
 - 将 S01376.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S01376.elmt` SHA256：`cb76f010b09405db3e7bcf2ed9e9ebdf2da10a6586efcc6e5a03dfc801f1f014`
+- `S01376.elmt` SHA256：`d0aacc141bf853935bfd721da09ff4e9917a7b7c0d80e985709342fa6246a986`

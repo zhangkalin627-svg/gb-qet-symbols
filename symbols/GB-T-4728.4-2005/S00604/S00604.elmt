@@ -22,7 +22,7 @@
 几何：条(0,0)-(81,0)，端刻±4.5；三箭头 y=10（杆 15，头 5×4）；三绕组各两上半圆（Ø10）＋外腿至 y=31；元件 81×31。
 端口适配：端口 1(0,0)w（条左端）、2(81,0)e（条右端）。原文条两端无引出线；端口设于条端点，导线触及条端。</informations>
     <description>
-        <line x1="-41" y1="-20" x2="40" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-40" y1="-20" x2="40" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="-41" y1="-24.5" x2="-41" y2="-15.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="40" y1="-24.5" x2="40" y2="-15.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="-41" y1="-10" x2="-26" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
@@ -47,7 +47,7 @@
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{7e0f5b61-5c7b-4cfa-a5f0-57efa5b10abe}" name="1" x="-41" y="-20" orientation="w" type="Generic"/>
+        <terminal uuid="{7e0f5b61-5c7b-4cfa-a5f0-57efa5b10abe}" name="1" x="-40" y="-20" orientation="w" type="Generic"/>
         <terminal uuid="{509728dd-417d-4a7b-a3a7-cb32e5329c8f}" name="2" x="40" y="-20" orientation="e" type="Generic"/>
     </description>
 </definition>

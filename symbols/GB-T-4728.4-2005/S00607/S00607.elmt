@@ -34,15 +34,15 @@
         <line x1="-15" y1="2" x2="-15" y2="19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="19" y1="2" x2="19" y2="19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="34" y1="2" x2="34" y2="19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="-40" y1="10" x2="-7" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="9" y1="10" x2="42" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-40" y1="10" x2="-10" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="10" y1="10" x2="40" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <dynamic_text x="-40" y="-37" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a3129230-1813-43c9-8827-b07d646e19a4}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
         <terminal uuid="{e165ec71-74f6-470d-a4d3-fcd29145c678}" name="1" x="-40" y="10" orientation="w" type="Generic"/>
-        <terminal uuid="{e9a6a2fd-acd5-4ed2-a791-bbabcb6a8bd3}" name="2" x="-7" y="10" orientation="e" type="Generic"/>
-        <terminal uuid="{1b05ec5f-965d-453e-bd07-60ace7fd20b4}" name="3" x="9" y="10" orientation="w" type="Generic"/>
-        <terminal uuid="{50ccba58-3bf0-4b86-837c-bdb3d399a50a}" name="4" x="42" y="10" orientation="e" type="Generic"/>
+        <terminal uuid="{e9a6a2fd-acd5-4ed2-a791-bbabcb6a8bd3}" name="2" x="-10" y="10" orientation="e" type="Generic"/>
+        <terminal uuid="{1b05ec5f-965d-453e-bd07-60ace7fd20b4}" name="3" x="10" y="10" orientation="w" type="Generic"/>
+        <terminal uuid="{50ccba58-3bf0-4b86-837c-bdb3d399a50a}" name="4" x="40" y="10" orientation="e" type="Generic"/>
     </description>
 </definition>

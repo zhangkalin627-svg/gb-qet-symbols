@@ -35,13 +35,13 @@
         <line x1="-5" y1="3" x2="-5" y2="17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="0" y1="3" x2="0" y2="17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="5" y1="3" x2="5" y2="17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="0" y1="30" x2="0" y2="61" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="0" y1="30" x2="0" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="-20" y1="61" x2="20" y2="61" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="-20" y1="51" x2="-20" y2="61" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="20" y1="51" x2="20" y2="61" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <terminal uuid="{e7f63c61-f6b2-49fd-9302-b614553db4bd}" name="1" x="-80" y="-50" orientation="w" type="Generic"/>
         <terminal uuid="{8d96add2-2cf7-4cdf-84e1-321d80f2bf51}" name="2" x="60" y="-50" orientation="e" type="Generic"/>
-        <terminal uuid="{dc8bec8c-aa4c-4456-b50b-48a181f7fc69}" name="3" x="0" y="61" orientation="s" type="Generic"/>
+        <terminal uuid="{dc8bec8c-aa4c-4456-b50b-48a181f7fc69}" name="3" x="0" y="60" orientation="s" type="Generic"/>
         <dynamic_text x="-90" y="-92" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a49c39c7-0308-4be3-b4d6-561fc979b553}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>

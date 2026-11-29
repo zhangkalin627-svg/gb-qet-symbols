@@ -28,7 +28,7 @@
   <line x1="14.5" y1="4.5" x2="-14.5" y2="4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="-14.5" y1="4.5" x2="-14.5" y2="-4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="-20" y1="0" x2="-14.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-  <line x1="14.5" y1="0" x2="20.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+  <line x1="14.5" y1="0" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="-9" y1="10" x2="13.5" y2="-14.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="-15.5" y1="10" x2="-9" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="13.5" y1="-14.5" x2="20" y2="-14.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
@@ -36,7 +36,7 @@
   <line x1="-5" y1="15.5" x2="-5" y2="19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <arc x="-13" y="15.5" width="8" height="7" start="180" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <terminal x="-20" y="0" orientation="w" uuid="{f18510c5-8fc4-4d64-ac17-7297f18d56b5}" name="1" type="Generic" />
-  <terminal x="20.5" y="0" orientation="e" uuid="{5a802939-1ad6-4ee6-9a5a-f9084f62bd1d}" name="2" type="Generic" />
+  <terminal x="20" y="0" orientation="e" uuid="{5a802939-1ad6-4ee6-9a5a-f9084f62bd1d}" name="2" type="Generic" />
   <dynamic_text x="-20" y="-23" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{28db75af-6391-432d-90de-98ba97d2b8cb}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
     <text />
     <info_name>label</info_name>

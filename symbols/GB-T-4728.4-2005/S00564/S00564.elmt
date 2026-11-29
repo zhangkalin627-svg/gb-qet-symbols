@@ -28,13 +28,13 @@
   <line x1="10.5" y1="4.5" x2="-10.5" y2="4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="-10.5" y1="4.5" x2="-10.5" y2="-4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <line x1="-30" y1="0" x2="-10.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-  <line x1="10.5" y1="0" x2="32" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-  <line x1="-10.5" y1="-21" x2="-10.5" y2="-4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-  <line x1="10.5" y1="-21" x2="10.5" y2="-4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+  <line x1="10.5" y1="0" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+  <line x1="-10" y1="-20" x2="-10.5" y2="-4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+  <line x1="10" y1="-20" x2="10.5" y2="-4.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
   <terminal x="-30" y="0" orientation="w" uuid="{bca32c50-c4dd-405b-a0a9-4cfbcd01f3b1}" name="1" type="Generic" />
-  <terminal x="32" y="0" orientation="e" uuid="{d7861036-2b32-4eec-afd2-f5987a2073ad}" name="2" type="Generic" />
-  <terminal x="-10.5" y="-21" orientation="n" uuid="{594e00aa-8c88-45e9-9e4a-cd990388a350}" name="3" type="Generic" />
-  <terminal x="10.5" y="-21" orientation="n" uuid="{912c2ad9-abcb-4b7a-884b-9dd019a440cb}" name="4" type="Generic" />
+  <terminal x="30" y="0" orientation="e" uuid="{d7861036-2b32-4eec-afd2-f5987a2073ad}" name="2" type="Generic" />
+  <terminal x="-10" y="-20" orientation="n" uuid="{594e00aa-8c88-45e9-9e4a-cd990388a350}" name="3" type="Generic" />
+  <terminal x="10" y="-20" orientation="n" uuid="{912c2ad9-abcb-4b7a-884b-9dd019a440cb}" name="4" type="Generic" />
   <dynamic_text x="-30" y="-29" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{0a1707cf-afb7-473b-9fa1-71112a9a3edc}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
     <text />
     <info_name>label</info_name>

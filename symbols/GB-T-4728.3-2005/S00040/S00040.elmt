@@ -22,11 +22,11 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 24.4 px；西侧三插头（实心矩形长 1.9/1.3/0.9 格），中部插孔条宽 0.6 格、高 4.3 格（中部开槽，下端右轨续至底线），上断开触头 V 形向下、中断开触头 V 形向上，各极东侧端子圆 Ø0.5 格；两条竖直连线分别连接两对断开触头。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形西侧三根引线、东侧五个端子圆；QET 适配在八处外端各设一个端口（w 端口 1、2、3，e 端口 4、5、6、7、8）。东侧自上而下：端口 4、5 为第一对断开触头，端口 6、7 为第二对断开触头，端口 8 为第三极。端子圆为 S00017 同形端子标记，端口设于圆外缘。</informations>
     <description>
-        <line x1="-42.4" y1="-10.8" x2="-29.7" y2="-10.8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="-40" y1="-10" x2="-29.7" y2="-10.8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <rect x="-29.7" y="-12.6" width="18.2" height="4.5" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true"/>
-        <line x1="-42.4" y1="-0.7" x2="-29.7" y2="-0.7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="-40" y1="0" x2="-29.7" y2="-0.7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <rect x="-29.7" y="-2.8" width="12.7" height="4.2" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true"/>
-        <line x1="-42.4" y1="9.6" x2="-29.7" y2="9.6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="-40" y1="10" x2="-29.7" y2="9.6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <rect x="-29.7" y="7.9" width="8.6" height="3.8" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true"/>
         <rect x="-6.7" y="-22.5" width="5.7" height="6.2" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true"/>
         <rect x="-6.7" y="4.7" width="5.7" height="7.4" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true"/>
@@ -52,9 +52,9 @@
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{b73c08e1-d081-4875-8138-4f2d94b8c48a}" name="1" x="-42.4" y="-10.8" orientation="w" type="Generic"/>
-        <terminal uuid="{ffe3aadc-18c5-4349-9a72-e7fafd233800}" name="2" x="-42.4" y="-0.7" orientation="w" type="Generic"/>
-        <terminal uuid="{24a9f854-c0bf-4b36-a375-8bdc6af1d972}" name="3" x="-42.4" y="9.6" orientation="w" type="Generic"/>
+        <terminal uuid="{b73c08e1-d081-4875-8138-4f2d94b8c48a}" name="1" x="-40" y="-10" orientation="w" type="Generic"/>
+        <terminal uuid="{ffe3aadc-18c5-4349-9a72-e7fafd233800}" name="2" x="-40" y="0" orientation="w" type="Generic"/>
+        <terminal uuid="{24a9f854-c0bf-4b36-a375-8bdc6af1d972}" name="3" x="-40" y="10" orientation="w" type="Generic"/>
         <terminal uuid="{9d70ec6d-70b0-4a2b-9544-b6d92781cf41}" name="4" x="42.5" y="-19.5" orientation="e" type="Generic"/>
         <terminal uuid="{0768ebd2-d6eb-40e9-a825-6cb0c7894f4b}" name="5" x="42.5" y="-10.5" orientation="e" type="Generic"/>
         <terminal uuid="{070a882a-9157-430c-80ee-9e43cbe16166}" name="6" x="42.5" y="0.1" orientation="e" type="Generic"/>

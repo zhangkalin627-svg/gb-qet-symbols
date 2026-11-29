@@ -26,7 +26,7 @@
     <circle x="-30" y="-32" diameter="60" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <circle x="-20" y="-32" diameter="40" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="0" y1="-60" x2="0" y2="-32" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="0" y1="28" x2="0" y2="56" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="28" x2="0" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="9" y1="-62" x2="-11" y2="-52" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="9" y1="-57" x2="-11" y2="-47" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="9" y1="-52" x2="-11" y2="-42" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
@@ -36,7 +36,7 @@
     <line x1="-40" y1="15" x2="48" y2="-29" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <polygon closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" x1="48" y1="-29" x2="38" y2="-21.5" x3="36" y3="-25.5" />
     <terminal x="0" y="-60" orientation="n" uuid="{8d4bd1f5-0253-4e67-b274-e385130ca1c0}" name="1" type="Generic" />
-    <terminal x="0" y="56" orientation="s" uuid="{eb23d15d-2d58-4984-918f-001ff9ede9f9}" name="2" type="Generic" />
+    <terminal x="0" y="60" orientation="s" uuid="{eb23d15d-2d58-4984-918f-001ff9ede9f9}" name="2" type="Generic" />
         <dynamic_text x="10" y="-120" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{06908ba7-aa45-4c13-a65a-66f4756957f6}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" />
     </description>
 </definition>

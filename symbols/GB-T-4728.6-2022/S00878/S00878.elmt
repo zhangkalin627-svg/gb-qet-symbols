@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<definition width="36" height="80" hotspot_x="18" hotspot_y="42" type="element" link_type="simple" version="0.100.0">
+<definition width="36" height="82" hotspot_x="18" hotspot_y="42" type="element" link_type="simple" version="0.100.0">
     <uuid uuid="{109663f6-e71d-420e-9be2-c0ad609bf264}" />
     <names>
         <name lang="zh">电压互感器</name>
@@ -26,9 +26,9 @@
     <circle x="-16" y="-27.5" diameter="32" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <circle x="-16" y="-7" diameter="32" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="0" y1="-40" x2="0" y2="-27.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="0" y1="25" x2="0" y2="36" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="25" x2="0" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <terminal x="0" y="-40" orientation="n" uuid="{e2e048bc-f53a-4f0b-a408-22dc7148defe}" name="1" type="Generic" />
-    <terminal x="0" y="36" orientation="s" uuid="{6c0b8d79-22cb-447e-92e5-f61800fb8648}" name="2" type="Generic" />
+    <terminal x="0" y="40" orientation="s" uuid="{6c0b8d79-22cb-447e-92e5-f61800fb8648}" name="2" type="Generic" />
         <dynamic_text x="5" y="-100" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{54c76170-6f4e-4306-a662-ee1dab5bfef4}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" />
     </description>
 </definition>

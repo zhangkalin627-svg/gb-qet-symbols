@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition version="0.100.0" type="element" link_type="simple" width="64" height="109" hotspot_x="36" hotspot_y="57">
+<definition version="0.100.0" type="element" link_type="simple" width="64" height="112" hotspot_x="36" hotspot_y="60">
     <uuid uuid="{1eb77ed8-ef30-4db9-89c0-d7249b48d847}" />
     <names>
         <name lang="zh">组合式隔离接地开关</name>
@@ -26,11 +26,11 @@
         <line x1="-26" y1="-40" x2="2" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="-34" y1="-34" x2="9" y2="-34" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="-12" y1="-34" x2="-12" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <line x1="20" y1="-55" x2="20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="20" y1="-60" x2="20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="14" y1="-10" x2="26" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="4" y1="-13" x2="20" y2="19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="20" y1="19" x2="20" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <terminal x="20" y="-55" orientation="n" uuid="{f267441e-4cde-4bd6-9422-38115383cf9a}" name="1" type="Generic" />
+        <terminal x="20" y="-60" orientation="n" uuid="{f267441e-4cde-4bd6-9422-38115383cf9a}" name="1" type="Generic" />
         <terminal x="20" y="50" orientation="s" uuid="{8d9e7264-e7fb-42ec-bc9e-6ff0a07d37bd}" name="2" type="Generic" />
         <dynamic_text x="1" y="-103" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{bdb3fe39-868a-4181-87ec-4df13dae50db}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text />

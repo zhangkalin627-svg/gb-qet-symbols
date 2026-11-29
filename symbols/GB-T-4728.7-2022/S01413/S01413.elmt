@@ -26,7 +26,7 @@
 端口适配：原文图形为多功能开关器件（多功能要素沿一根竖线叠合），无端口标记；QET 适配在竖线上端（n，端口 1）与下端（s，端口 2）各设一端口。QET 网表不建模元件内各功能要素的连接。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
     <line x1="0" y1="-50" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="0" y1="37" x2="0" y2="58" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="37" x2="0" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-5" y1="-45" x2="6" y2="-16" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-2" y1="-8" x2="2" y2="-4" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="2" y1="-8" x2="-2" y2="-4" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
@@ -35,7 +35,7 @@
     <line x1="-12" y1="16" x2="0" y2="37" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <polygon closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" x1="-9" y1="22" x2="-4" y2="27" x3="-9" y3="32" x4="-15" y4="27" />
     <terminal x="0" y="-50" orientation="n" uuid="{603c9741-d829-4291-886e-6aa2e02212b1}" name="1" type="Generic" />
-    <terminal x="0" y="58" orientation="s" uuid="{e5f85187-ac9c-480d-942a-b9277d08b8d0}" name="2" type="Generic" />
+    <terminal x="0" y="60" orientation="s" uuid="{e5f85187-ac9c-480d-942a-b9277d08b8d0}" name="2" type="Generic" />
     <dynamic_text x="5" y="-89" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2b95ede5-773d-4982-833e-302303c0fbae}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>

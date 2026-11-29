@@ -24,14 +24,14 @@
     <description>
         <rect x="-43" y="-41" width="80" height="80" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <text text="AS" x="-6" y="-9" size="9" />
-        <line x1="-20" y1="-8" x2="-20" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-20" y1="-10" x2="-20" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="-27" y1="-3" x2="-14" y2="-3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="-27" y1="9" x2="-20" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
         <line x1="-12" y1="8" x2="9" y2="-3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <line x1="9" y1="-3" x2="24" y2="-3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <terminal x="-20" y="-8" orientation="n" uuid="{b5d20b8a-c998-4531-a80b-89c1898968ae}" name="1" type="Generic" />
+        <line x1="9" y1="-3" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <terminal x="-20" y="-10" orientation="n" uuid="{b5d20b8a-c998-4531-a80b-89c1898968ae}" name="1" type="Generic" />
         <terminal x="-20" y="10" orientation="s" uuid="{791a6014-20f6-41e8-b8c9-f2da01f3c5cd}" name="2" type="Generic" />
-        <terminal x="24" y="-3" orientation="e" uuid="{309b7661-3149-41dd-a30c-861461481a94}" name="3" type="Generic" />
+        <terminal x="20" y="0" orientation="e" uuid="{309b7661-3149-41dd-a30c-861461481a94}" name="3" type="Generic" />
         <dynamic_text x="2" y="-89" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{8ee62aaf-1085-4cac-88e1-53d4838092b2}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text />
             <info_name>label</info_name>

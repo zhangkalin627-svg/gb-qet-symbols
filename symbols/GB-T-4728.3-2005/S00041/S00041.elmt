@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="76" height="20" hotspot_x="38" hotspot_y="10">
+<definition version="0.100.0" type="element" link_type="terminal" width="78" height="20" hotspot_x="40" hotspot_y="10">
     <uuid uuid="{9faa474c-7faa-45f9-b55e-dfa1f6e5d586}"/>
     <names>
         <name lang="zh">电话型断开的插孔；电话型隔离的插孔</name>
@@ -21,8 +21,8 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.7 px；交叉斜线两条（西端上下、东端上下交叉），东侧两水平线各长约 2.5 格，端子圆 Ø0.4 格。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形西侧两根斜线端、东侧两个端子圆；QET 适配在四处外端各设一个端口（w 端口 1、2，e 端口 3、4）。西上端子经斜线连至东下端子，西下端子经斜线连至东上端子。端子圆为 S00017 同形端子标记，端口设于圆外缘。</informations>
     <description>
-        <line x1="-38" y1="-10" x2="-12" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-        <line x1="-38" y1="10" x2="-12" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="-40" y1="-10" x2="-12" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="-40" y1="10" x2="-12" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <line x1="-12" y1="-10" x2="34" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <ellipse x="34" y="-12" width="4" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <line x1="-12" y1="10" x2="34" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
@@ -31,8 +31,8 @@
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{80547608-84f3-4a43-aaf6-150b740f1f23}" name="1" x="-38" y="-10" orientation="w" type="Generic"/>
-        <terminal uuid="{0b95107d-1208-4a1d-ba6d-d81f5b533f73}" name="2" x="-38" y="10" orientation="w" type="Generic"/>
+        <terminal uuid="{80547608-84f3-4a43-aaf6-150b740f1f23}" name="1" x="-40" y="-10" orientation="w" type="Generic"/>
+        <terminal uuid="{0b95107d-1208-4a1d-ba6d-d81f5b533f73}" name="2" x="-40" y="10" orientation="w" type="Generic"/>
         <terminal uuid="{3a4f11f4-e992-4faf-ab05-00934def70e6}" name="3" x="38" y="-10" orientation="e" type="Generic"/>
         <terminal uuid="{3ddaec60-2fb5-4bdc-85b8-d33a36f760f2}" name="4" x="38" y="10" orientation="e" type="Generic"/>
     </description>

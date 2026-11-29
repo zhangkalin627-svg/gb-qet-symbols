@@ -23,4 +23,4 @@
 
 - 将 S00233.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00233.elmt` SHA256：`1781cb3e3f94ecf7c697a6f54c30bcffac6a23f2e905c1a6a6db469f4144a778`
+- `S00233.elmt` SHA256：`19ef4f3683f1ada132ca57d11c8e44ce9d7f55d75ce962459421a1375939ee82`

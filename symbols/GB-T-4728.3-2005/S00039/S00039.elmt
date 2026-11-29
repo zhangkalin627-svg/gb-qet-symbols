@@ -22,9 +22,9 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 27.8 px；西侧两插头（上插头实心矩形 1.7×0.4 格，下插头 0.9×0.4 格），中部插孔条宽 0.7 格、高 2.4 格（中部开槽），上极断开触头为 V 形，东侧两端子圆 Ø0.4 格。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形西侧两根引线、东侧两个端子圆；QET 适配在四处外端各设一个端口（w 端口 1、2，e 端口 3、4）。端子圆为 S00017 同形端子标记，端口设于圆外缘。</informations>
     <description>
-        <line x1="-41.6" y1="-1.1" x2="-28.7" y2="-1.1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="-40" y1="0" x2="-28.7" y2="-1.1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <rect x="-28.7" y="-2.9" width="16.8" height="4.3" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true"/>
-        <line x1="-41.6" y1="9" x2="-29.1" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="-40" y1="10" x2="-29.1" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
         <rect x="-29.1" y="6.8" width="9" height="4.3" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true"/>
         <rect x="-6.5" y="-11.9" width="6.6" height="6.1" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true"/>
         <rect x="-6.5" y="5.7" width="6.6" height="6.2" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true"/>
@@ -40,8 +40,8 @@
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{e8216ea2-6f57-498e-8841-578a125d72b0}" name="1" x="-41.6" y="-1.1" orientation="w" type="Generic"/>
-        <terminal uuid="{42a968ff-c99a-4c2a-b3df-37ba688cf6de}" name="2" x="-41.6" y="9" orientation="w" type="Generic"/>
+        <terminal uuid="{e8216ea2-6f57-498e-8841-578a125d72b0}" name="1" x="-40" y="0" orientation="w" type="Generic"/>
+        <terminal uuid="{42a968ff-c99a-4c2a-b3df-37ba688cf6de}" name="2" x="-40" y="10" orientation="w" type="Generic"/>
         <terminal uuid="{92bcbcff-0a23-4e33-9e33-a2525759b4f4}" name="3" x="41.4" y="-11" orientation="e" type="Generic"/>
         <terminal uuid="{096768fb-db11-4919-9633-757be1056017}" name="4" x="41.4" y="9" orientation="e" type="Generic"/>
     </description>

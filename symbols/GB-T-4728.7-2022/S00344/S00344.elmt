@@ -28,7 +28,7 @@
     <text text="U" x="-9" y="-24.5" size="10" />
     <line x1="0.5" y1="-20.5" x2="8" y2="-23.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="0.5" y1="-20.5" x2="8" y2="-17.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <text text="50…80V" x="-19" y="-4" size="10" />
+    <text text="50…80V" x="-17" y="-4" size="8" />
     <text text="130%" x="-12" y="16" size="10" />
     <dynamic_text x="5" y="-88" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{28c293a1-518d-49ce-866b-43c3f09641f9}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />

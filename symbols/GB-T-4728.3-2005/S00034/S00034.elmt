@@ -26,41 +26,41 @@
 端口适配：原文图形无端口标记；QET 适配在每行左右引线端头各设一端口（端口 1–12，按行配对：奇数为左端朝西、偶数为右端朝东）。左侧虚线为六极共属同一连接器的示意线，不设端口。点阵背景为参考栅格，未绘入元件。</informations>
     <description>
         <line x1="-21" y1="-50" x2="-21" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="-51" y1="-50" x2="-6" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-50" y1="-50" x2="-6" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <arc start="90" x="-6" y="-60" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" width="20" height="20"/>
         <rect x="4" y="-53" width="17" height="7" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false"/>
         <line x1="21" y1="-50" x2="70" y2="-50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="-51" y1="-30" x2="-6" y2="-30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-50" y1="-30" x2="-6" y2="-30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <arc start="90" x="-6" y="-40" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" width="20" height="20"/>
         <rect x="4" y="-33" width="17" height="7" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false"/>
         <line x1="21" y1="-30" x2="70" y2="-30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="-51" y1="-10" x2="-6" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-50" y1="-10" x2="-6" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <arc start="90" x="-6" y="-20" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" width="20" height="20"/>
         <rect x="4" y="-13" width="17" height="7" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false"/>
         <line x1="21" y1="-10" x2="70" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="-51" y1="10" x2="-6" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-50" y1="10" x2="-6" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <arc start="90" x="-6" y="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" width="20" height="20"/>
         <rect x="4" y="7" width="17" height="7" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false"/>
         <line x1="21" y1="10" x2="70" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="-51" y1="30" x2="-6" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-50" y1="30" x2="-6" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <arc start="90" x="-6" y="20" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" width="20" height="20"/>
         <rect x="4" y="27" width="17" height="7" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false"/>
         <line x1="21" y1="30" x2="70" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="-51" y1="50" x2="-6" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-50" y1="50" x2="-6" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <arc start="90" x="-6" y="40" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" width="20" height="20"/>
         <rect x="4" y="47" width="17" height="7" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false"/>
         <line x1="21" y1="50" x2="70" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <terminal uuid="{6c5282bf-8767-4a7b-bd8d-070ac055a994}" name="1" x="-51" y="-50" orientation="w" type="Generic"/>
+        <terminal uuid="{6c5282bf-8767-4a7b-bd8d-070ac055a994}" name="1" x="-50" y="-50" orientation="w" type="Generic"/>
         <terminal uuid="{fd2acc0f-69c9-4b85-9a70-a8d0c5adf8d9}" name="2" x="70" y="-50" orientation="e" type="Generic"/>
-        <terminal uuid="{8c26757c-e0a1-4dc7-8339-ec6269759d85}" name="3" x="-51" y="-30" orientation="w" type="Generic"/>
+        <terminal uuid="{8c26757c-e0a1-4dc7-8339-ec6269759d85}" name="3" x="-50" y="-30" orientation="w" type="Generic"/>
         <terminal uuid="{2693b308-c132-41c1-98df-347e280a8a91}" name="4" x="70" y="-30" orientation="e" type="Generic"/>
-        <terminal uuid="{cc2bb703-6592-4fa8-b7a2-7b6d4366a427}" name="5" x="-51" y="-10" orientation="w" type="Generic"/>
+        <terminal uuid="{cc2bb703-6592-4fa8-b7a2-7b6d4366a427}" name="5" x="-50" y="-10" orientation="w" type="Generic"/>
         <terminal uuid="{18b88a03-8dc7-4752-ae3a-b2be6cfbe462}" name="6" x="70" y="-10" orientation="e" type="Generic"/>
-        <terminal uuid="{a04a8d13-6212-4d9c-bc19-78ee04876f43}" name="7" x="-51" y="10" orientation="w" type="Generic"/>
+        <terminal uuid="{a04a8d13-6212-4d9c-bc19-78ee04876f43}" name="7" x="-50" y="10" orientation="w" type="Generic"/>
         <terminal uuid="{700dce09-1a36-44e6-a35c-96e0ca6874f0}" name="8" x="70" y="10" orientation="e" type="Generic"/>
-        <terminal uuid="{51ec9b2b-3051-417a-badd-357f1ebfd79b}" name="9" x="-51" y="30" orientation="w" type="Generic"/>
+        <terminal uuid="{51ec9b2b-3051-417a-badd-357f1ebfd79b}" name="9" x="-50" y="30" orientation="w" type="Generic"/>
         <terminal uuid="{924dd8e5-0c6e-4fe1-b8fd-cedcb9c1ad9a}" name="10" x="70" y="30" orientation="e" type="Generic"/>
-        <terminal uuid="{d41ff0b9-1985-4039-87ca-c13c72e2f215}" name="11" x="-51" y="50" orientation="w" type="Generic"/>
+        <terminal uuid="{d41ff0b9-1985-4039-87ca-c13c72e2f215}" name="11" x="-50" y="50" orientation="w" type="Generic"/>
         <terminal uuid="{e2b5e765-a1e4-4b37-89d0-a2e94cac5370}" name="12" x="70" y="50" orientation="e" type="Generic"/>
         <dynamic_text x="-61" y="-72" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{dd3ce62f-8651-418b-9fc2-dfde1653886a}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>

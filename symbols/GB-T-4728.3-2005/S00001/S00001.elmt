@@ -26,7 +26,7 @@
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{33f2faa3-b75a-4f6b-aef2-7a69b64f825c}" name="" x="-60" y="0" orientation="w" type="Generic"/>
-        <terminal uuid="{69945dde-552d-4c02-b37c-ece217b69d7c}" name="" x="60" y="0" orientation="e" type="Generic"/>
+        <terminal uuid="{33f2faa3-b75a-4f6b-aef2-7a69b64f825c}" name="1" x="-60" y="0" orientation="w" type="Generic"/>
+        <terminal uuid="{69945dde-552d-4c02-b37c-ece217b69d7c}" name="2" x="60" y="0" orientation="e" type="Generic"/>
     </description>
 </definition>
