@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="30" height="30" hotspot_x="15" hotspot_y="15">
+<definition version="0.100.0" type="element" link_type="terminal" width="25" height="25" hotspot_x="12" hotspot_y="12">
     <uuid uuid="{8a97d32f-c566-4f1f-ac5f-296264bbe71c}"/>
     <names>
         <name lang="zh">带有指示灯的按钮</name>
@@ -20,11 +20,11 @@
 几何：外圆直径约 63x60 px，内圆直径约 34x32 px，两圆同心 (346,80)；内圆内交叉对角线连内圆框角；外框 63x60 px。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <ellipse x="5" y="5" width="21" height="21" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <ellipse x="10" y="10" width="11" height="11" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="10" y1="10" x2="21" y2="21" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="21" y1="10" x2="10" y2="21" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a3df6bd1-f3b2-492b-9a98-553fdde00add}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <ellipse x="-10" y="-10" width="21" height="21" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <ellipse x="-5" y="-5" width="11" height="11" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-5" y1="-5" x2="6" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="6" y1="-5" x2="-5" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-15" y="-29" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a3df6bd1-f3b2-492b-9a98-553fdde00add}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

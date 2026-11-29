@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="133" height="26" hotspot_x="67" hotspot_y="19">
+<definition version="0.100.0" type="element" link_type="terminal" width="137" height="29" hotspot_x="69" hotspot_y="21">
     <uuid uuid="{8019af3d-5527-4de4-88c8-7e3bcb92ca1e}"/>
     <names>
         <name lang="zh">电线杆上的线路集中器</name>
@@ -20,12 +20,12 @@
 几何：水平线长 133（实测约 399 px，x 788–1187，y 约 1922）；⊕ 圆直径 11（实测约 33 px，中心约 (988,1880)）；小圆直径 11（实测约 33–36 px，中心约在线上 (988,1922)）；⊕ 圆底与线顶相距约 24 px；加号竖线 x 约 988、横线 y 约 1881。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。图中的水平线为线路示意线，非端子引线。</informations>
     <description>
-        <line x1="0" y1="19" x2="133" y2="19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <ellipse x="61" y="0" width="11" height="11" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-        <line x1="67" y1="0" x2="67" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="62" y1="6" x2="72" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <ellipse x="61" y="14" width="11" height="11" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{7f2c8fd0-120d-4f4d-b242-9bca3f77d44e}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-67" y1="0" x2="66" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <ellipse x="-6" y="-19" width="11" height="11" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="0" y1="-19" x2="0" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-5" y1="-13" x2="5" y2="-13" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <ellipse x="-6" y="-5" width="11" height="11" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <dynamic_text x="-67" y="-33" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{7f2c8fd0-120d-4f4d-b242-9bca3f77d44e}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

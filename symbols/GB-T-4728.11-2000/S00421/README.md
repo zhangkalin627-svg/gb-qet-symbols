@@ -8,7 +8,7 @@
 - 元件尺寸：58 x 40 QET 单位；热点 (20, 20)
 - 端子：0（原文为建筑安装平面布置符号，无端子、无引线）
 - definition UUID：{8055a047-9490-4e7b-bf58-bcb01b06b532}
-- `S00421.elmt` SHA256：`2c89aed98d3878fa39cfadfe1a960d73495f59248448db0119f90c9312e9703f`（3524 字节）
+- `S00421.elmt` SHA256：`834fde43bcfecd38a2f47d2b97e8712cfb00e89fed34a13894284f77b962cb9f`（3532 字节）
 - 源 PDF SHA256：fdb46c41061812b26638da5edf03b18664b1120cb952396ceb7ad3e871982ffa
 
 ## 实测几何（300 dpi 渲染，3 px = 1 QET 单位；点阵背景为参考栅格，未绘入元件）

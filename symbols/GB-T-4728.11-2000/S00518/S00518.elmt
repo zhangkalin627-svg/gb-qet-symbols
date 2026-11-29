@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="44" height="66" hotspot_x="22" hotspot_y="33">
+<definition version="0.100.0" type="element" link_type="terminal" width="45" height="67" hotspot_x="23" hotspot_y="34">
     <uuid uuid="{a0dd2164-8411-4e8c-800e-7fad1140eb86}"/>
     <names>
         <name lang="zh">中心馈线单元，示出从顶端供电</name>
@@ -21,12 +21,12 @@
 几何：竖线 x349 y54-228；横线 x290-413 y226；三角（尖向上）顶点 (349,112)，底边 y169 x320-378；横线端档 x292/411 y210-242。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <line x1="21" y1="1" x2="21" y2="59" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="1" y1="58" x2="42" y2="58" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="2" y1="53" x2="2" y2="64" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="41" y1="53" x2="41" y2="64" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <polygon x1="21" y1="20" x2="11" y2="39" x3="30" y3="39" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{c62cf557-e723-4980-9982-45c2d1836a0d}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-1" y1="-32" x2="-1" y2="26" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-21" y1="25" x2="20" y2="25" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-20" y1="20" x2="-20" y2="31" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="19" y1="20" x2="19" y2="31" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <polygon x1="-1" y1="-13" x2="-11" y2="6" x3="8" y3="6" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-22" y="-47" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{c62cf557-e723-4980-9982-45c2d1836a0d}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

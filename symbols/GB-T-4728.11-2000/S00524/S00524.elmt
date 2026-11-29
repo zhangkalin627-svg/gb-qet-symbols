@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="78" height="45" hotspot_x="39" hotspot_y="23">
+<definition version="0.100.0" type="element" link_type="terminal" width="82" height="48" hotspot_x="41" hotspot_y="24">
     <uuid uuid="{915d6854-3b2c-4497-81e0-79eb527cbfd0}"/>
     <names>
         <name lang="zh">具有可调整步长的分支的直通段，示出 1 m 步长</name>
@@ -21,15 +21,15 @@
 几何：台阶线：右段 y=1、x=39-58，竖阶 x=39、y=1-10，左段 y=10、x=20-39；“1 m”标注文字原页位置约 x=937-980、y=2798-2817（300 dpi），QET 0.90 不渲染静态 text，未绘入；主横线 y=25，x=0-78，两端竖档 x=0、78，高 20-30；圆：椭圆 (31,17,16,16)，中心 (39,25)；下引竖线 x=39，y=33-45。实测（px）：台阶右段 y=2799、左段 y=2826、竖阶 x=991；主横线 y=2870、x=875-1108；圆外径约 48 px、中心 (991,2870)；竖线 x=990、y=2893-2931。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <line x1="39" y1="1" x2="58" y2="1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="39" y1="1" x2="39" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="20" y1="10" x2="39" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="0" y1="25" x2="78" y2="25" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="0" y1="20" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="78" y1="20" x2="78" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <ellipse x="31" y="17" width="16" height="16" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
-        <line x1="39" y1="33" x2="39" y2="45" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{1da6ffec-0220-4fe1-99a1-bec10d51733b}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="0" y1="-22" x2="19" y2="-22" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="0" y1="-22" x2="0" y2="-13" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-19" y1="-13" x2="0" y2="-13" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-39" y1="2" x2="39" y2="2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-39" y1="-3" x2="-39" y2="7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="39" y1="-3" x2="39" y2="7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <ellipse x="-8" y="-6" width="16" height="16" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="0" y1="10" x2="0" y2="22" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-39" y="-37" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{1da6ffec-0220-4fe1-99a1-bec10d51733b}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

@@ -7,7 +7,7 @@ AI协助制作的独立重画件。制作：Muse；独立复核另行执行。�
 - 依据 GB/T 4728.3-2005，03-03-20，S00047。
 - 复核原件：PDF第22页（印刷第18页）；PDF SHA256：`fef755f2984a01889dfd6ad2c417751e52a1b1d99f863596dc546dd7107a7b9d`。
 - 本目录仅提供重画符号与说明，不提供标准原文或原页截图。
-- `S00047.elmt` SHA256：`3488a8ffc848e8b3670505a0f7b304391c93952773ceee5a82a6612be8c8c176`；`S00047.elmt` 3985 字节；definition UUID `{5b8c55f9-74b5-462d-9107-eccd5ccab2fd}`；版本 0.100.0。
+- `S00047.elmt` SHA256：`2b75e6fbb80e59dbf1e0c9189fa540de2176b7e6604fa503421711920bd42a4a`；`S00047.elmt` 3985 字节；definition UUID `{5b8c55f9-74b5-462d-9107-eccd5ccab2fd}`；版本 0.100.0。
 
 ## 原页图形与QET适配
 

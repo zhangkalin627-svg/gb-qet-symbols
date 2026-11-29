@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="20" height="20" hotspot_x="10" hotspot_y="10" type="element" link_type="simple" version="0.100.0">
+<definition width="22" height="24" hotspot_x="11" hotspot_y="7" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{a5cf70d5-efcc-408a-812e-896eb1a5240c}" />
   <names>
     <name lang="zh">星形连接的六相绕组</name>
@@ -21,20 +21,20 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.5 px（1 点阵距 = 10 QET 单位）；点阵间距约 29.5 px；中心 (62,62) px；六臂：竖臂上 (62,36)、下 (62,88) px（端点在点阵交点上）；斜臂端 (36,46)、(88,46)、(36,77)、(88,77) px，角约 30°；中心实心圆点直径约 15 px。QET 落位（中心为原点，六臂等长 10 单位、间隔 60°）：臂端 (0,-10)、(8.6603,-5)、(8.6603,5)、(0,10)、(-8.6603,5)、(-8.6603,-5)；实心圆点直径 5 单位，圆心 (10,10)。
 端口适配：原文图形为六臂星形加中心实心圆点；QET 适配在六臂端各设一端口（1=上 n、2=右上 e、3=右下 e、4=下 s、5=左下 w、6=左上 w）。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="10" y1="0" x2="10" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="10" x2="18.6603" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="10" x2="18.6603" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="10" x2="10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="10" x2="1.3397" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="10" x2="1.3397" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <ellipse x="7.5" y="7.5" width="5" height="5" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
-    <terminal x="10" y="0" orientation="n" uuid="{4d63a2fd-a5c3-4a33-a549-baf6d15bd807}" name="1" type="Generic" />
-    <terminal x="18.6603" y="5" orientation="e" uuid="{2db1f1db-3a8d-4eb9-ac72-4e41a98a9532}" name="2" type="Generic" />
-    <terminal x="18.6603" y="15" orientation="e" uuid="{de4d5086-d419-495a-be28-8c5a0988b43a}" name="3" type="Generic" />
-    <terminal x="10" y="20" orientation="s" uuid="{19cd8a4c-f288-4e1c-8904-0c09386262e4}" name="4" type="Generic" />
-    <terminal x="1.3397" y="15" orientation="w" uuid="{ca56ae5a-611b-4651-b30d-c7b4a145c14b}" name="5" type="Generic" />
-    <terminal x="1.3397" y="5" orientation="w" uuid="{680f5292-999e-472b-9ba0-256b907ba37c}" name="6" type="Generic" />
-    <dynamic_text x="10" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{ac9448a4-e7da-40cf-8dbf-43e1003fddd5}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="0" y1="-5" x2="0" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="5" x2="8.66" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="5" x2="8.66" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="5" x2="0" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="5" x2="-8.66" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="5" x2="-8.66" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <ellipse x="-2.5" y="2.5" width="5" height="5" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+    <terminal x="0" y="-5" orientation="n" uuid="{4d63a2fd-a5c3-4a33-a549-baf6d15bd807}" name="1" type="Generic" />
+    <terminal x="8.66" y="0" orientation="e" uuid="{2db1f1db-3a8d-4eb9-ac72-4e41a98a9532}" name="2" type="Generic" />
+    <terminal x="8.66" y="10" orientation="e" uuid="{de4d5086-d419-495a-be28-8c5a0988b43a}" name="3" type="Generic" />
+    <terminal x="0" y="15" orientation="s" uuid="{19cd8a4c-f288-4e1c-8904-0c09386262e4}" name="4" type="Generic" />
+    <terminal x="-8.66" y="10" orientation="w" uuid="{ca56ae5a-611b-4651-b30d-c7b4a145c14b}" name="5" type="Generic" />
+    <terminal x="-8.66" y="0" orientation="w" uuid="{680f5292-999e-472b-9ba0-256b907ba37c}" name="6" type="Generic" />
+    <dynamic_text x="0" y="-43" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{ac9448a4-e7da-40cf-8dbf-43e1003fddd5}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

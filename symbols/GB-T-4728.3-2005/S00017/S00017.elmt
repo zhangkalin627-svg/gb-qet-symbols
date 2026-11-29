@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="20" height="20" hotspot_x="10" hotspot_y="10">
+<definition version="0.100.0" type="element" link_type="terminal" width="12" height="12" hotspot_x="12" hotspot_y="16">
     <uuid uuid="{46ddb773-26e1-4888-bffd-52c84b954844}"/>
     <names>
         <name lang="zh">端子</name>
@@ -21,11 +21,11 @@
 端口适配：原文图形为一个空心圆，无端口标记、无引线；QET 适配在圆西缘设一个端口（w，端口 1），导线由西侧接入触及圆缘。元件可旋转，端口随之转到任意方向。本元件不是接线端子排（S00018），不含端子板几何。点阵背景为参考栅格，未绘入元件。
 公开修订（2026-11-17，制作者 Muse）：仅改用途句与本修订说明；几何、端口、definition UUID 未动。</informations>
     <description>
-        <ellipse x="-4" y="-4" width="8" height="8" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-        <dynamic_text x="-11" y="-14.5" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{16f99e98-0494-40ef-a75b-c22f974e0210}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <ellipse x="-10" y="-14" width="8" height="8" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <dynamic_text x="-17" y="-24.5" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{16f99e98-0494-40ef-a75b-c22f974e0210}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{7681f3d0-e55a-47b5-8f24-9a26f010af9c}" name="1" x="-4" y="0" orientation="w" type="Generic"/>
+        <terminal uuid="{7681f3d0-e55a-47b5-8f24-9a26f010af9c}" name="1" x="-10" y="-10" orientation="w" type="Generic"/>
     </description>
 </definition>

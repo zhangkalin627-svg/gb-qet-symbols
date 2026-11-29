@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="58" height="21" hotspot_x="29" hotspot_y="11">
+<definition version="0.100.0" type="element" link_type="terminal" width="61" height="23" hotspot_x="30" hotspot_y="12">
     <uuid uuid="{878fcdff-907d-4cb8-8dc2-7b7bf5dfc785}"/>
     <names>
         <name lang="zh">电锁</name>
@@ -21,14 +21,14 @@
 几何：外框实测 175x63 px（x900..1074，y1022..1084）；顶缘 y1023..1028，底缘 y1079..1084；竖隔 x1014..1018；斜边自隔顶 (1016,1025) 至右下角 (1073,1084)；双拱实测 x929..989，y1044..1061。QET 落位：轮廓 (1,1)-(39,1)-(58,20)-(1,20)-(1,1)，竖隔 (39,1)-(39,20)，斜边 (39,1)-(58,20)；双上半圆弧 (10,7,10,6,start=0)、(20,7,10,6,start=0)。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <line x1="1" y1="1" x2="39" y2="1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="1" y1="1" x2="1" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="1" y1="20" x2="58" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="39" y1="1" x2="39" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="39" y1="1" x2="58" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <arc x="10" y="7" width="10" height="6" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <arc x="20" y="7" width="10" height="6" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{bb73e009-06ab-43a1-8760-92f848b67ac1}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-28" y1="-10" x2="10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-28" y1="-10" x2="-28" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-28" y1="9" x2="29" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="10" y1="-10" x2="10" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="10" y1="-10" x2="29" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <arc x="-19" y="-4" width="10" height="6" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <arc x="-9" y="-4" width="10" height="6" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="-29" y="-25" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{bb73e009-06ab-43a1-8760-92f848b67ac1}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

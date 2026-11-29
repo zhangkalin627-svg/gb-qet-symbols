@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="60" height="60" hotspot_x="30" hotspot_y="30" type="element" link_type="simple" version="0.100.0">
+<definition width="44" height="44" hotspot_x="22" hotspot_y="22" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{2f59025f-115d-4138-9542-1aed98791a4d}" />
   <names>
     <name lang="zh">变换器，一般符号</name>
@@ -23,8 +23,8 @@
 几何比例（实测，300 dpi 渲染，另以 PDF 内嵌原图核对）：点阵间距约 29.5 px；单条对角直线 (10,50)–(50,10)，45°（原图对角线自点阵点 (32,150) 至 (150,32)，线宽约 3 px）；无其他图形、无引线。尺寸单位为 QET 画布单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为单条对角直线；QET 适配不设端口（原文无连接点，不发明端子）。</informations>
   <description>
-    <line x1="10" y1="50" x2="50" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <dynamic_text x="35" y="-48" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{ff821f15-8564-40a5-8a54-1d15943d2204}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="-20" y1="20" x2="20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <dynamic_text x="5" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{ff821f15-8564-40a5-8a54-1d15943d2204}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

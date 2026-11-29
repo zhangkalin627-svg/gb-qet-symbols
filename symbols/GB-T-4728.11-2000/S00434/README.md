@@ -8,7 +8,7 @@ AI协助制作的独立重画件。制作：Muse；独立复核另行执行。�
 - 变体：一般符号。
 - 复核原件：PDF第12页（印刷第6页）；PDF SHA256：`fdb46c41061812b26638da5edf03b18664b1120cb952396ceb7ad3e871982ffa`。
 - 本目录仅提供重画符号与说明，不提供标准原文或原页截图。
-- `S00434.elmt` SHA256：`c43f2d312ab9ae30597ec01afa9f979cefa935406e43fe3b58b63e6dc17146f7`；definition UUID `{1fc3cbf6-f32c-4a4b-9d36-68c53a59bcfd}`；版本 0.100.0。
+- `S00434.elmt` SHA256：`44061de108b8747873cff5207b9545cc0db24afd8f69841d0ebaa95136136fcd`；definition UUID `{1fc3cbf6-f32c-4a4b-9d36-68c53a59bcfd}`；版本 0.100.0。
 
 ## 原页图形与QET适配
 

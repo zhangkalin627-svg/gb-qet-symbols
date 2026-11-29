@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="100" height="80" hotspot_x="50" hotspot_y="40" type="element" link_type="simple" version="0.100.0">
+<definition width="50" height="64" hotspot_x="18" hotspot_y="32" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{c633f07a-7665-4993-bbe0-00a8cbba2ad9}" />
   <names>
     <name lang="zh">带报警触点熔断器</name>
@@ -22,19 +22,19 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.6 px；熔断器竖线 x 61..63 px，y 31..210 px；矩形 x 46..78 px，y 75..166 px；连杆虚线 y 119..121 px，三段 x 76..101、105..131、134..167 px；触刀 (147,83)..(180,148) px；报警上竖线 x 179..181 px，y 31..92 px；下竖线 y 144..166 px；底横线 y 163..166 px，x 46..181 px。QET 落位见量取记录。
 端口适配：原文图形为熔断器加右侧报警触点（上竖线、斜触刀、下竖线、底横线）与连杆虚线；QET 适配设三端口：1=(40,10) n 熔断器上、2=(40,70) s 熔断器下、3=(80,10) n 报警触点上；报警下端与熔断器下端共底横线。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="40" y1="10" x2="40" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <rect x="35" y="25" width="10" height="29.5" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="44.5" y1="39.5" x2="53" y2="39.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="54.5" y1="39.5" x2="63" y2="39.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="64.5" y1="39.5" x2="75.5" y2="39.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="68.5" y1="27" x2="80" y2="49" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="80" y1="10" x2="80" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="80" y1="47.5" x2="80" y2="55" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="34.5" y1="54.5" x2="80" y2="54.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="40" y="10" orientation="n" uuid="{459f974e-760a-46a6-a9fc-7b9ae816fc64}" name="1" type="Generic" />
-    <terminal x="40" y="70" orientation="s" uuid="{81060269-1fd8-449d-a1d7-0a9aef73ab2c}" name="2" type="Generic" />
-    <terminal x="80" y="10" orientation="n" uuid="{a0b133fc-bc76-46c9-a1cf-a384fa466f5e}" name="3" type="Generic" />
-    <dynamic_text x="50" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{4eac6645-81ea-413c-a30a-ce1fcb613936}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="-10" y1="-30" x2="-10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <rect x="-15" y="-15" width="10" height="29.5" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-5.5" y1="-0.5" x2="3" y2="-0.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="4.5" y1="-0.5" x2="13" y2="-0.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="14.5" y1="-0.5" x2="25.5" y2="-0.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="18.5" y1="-13" x2="30" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="30" y1="-30" x2="30" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="30" y1="7.5" x2="30" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-15.5" y1="14.5" x2="30" y2="14.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-10" y="-30" orientation="n" uuid="{459f974e-760a-46a6-a9fc-7b9ae816fc64}" name="1" type="Generic" />
+    <terminal x="-10" y="30" orientation="s" uuid="{81060269-1fd8-449d-a1d7-0a9aef73ab2c}" name="2" type="Generic" />
+    <terminal x="30" y="-30" orientation="n" uuid="{a0b133fc-bc76-46c9-a1cf-a384fa466f5e}" name="3" type="Generic" />
+    <dynamic_text x="0" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{4eac6645-81ea-413c-a30a-ce1fcb613936}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

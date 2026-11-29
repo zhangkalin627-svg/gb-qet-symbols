@@ -8,7 +8,7 @@ AI协助制作的独立重画件。制作：Muse；独立复核另行执行。�
 - 变体：无变体：原页说明栏“盒，一般符号”，本件仅绘一般符号圆圈。
 - 复核原件：PDF第15页（印刷第9页）；PDF SHA256：`fdb46c41061812b26638da5edf03b18664b1120cb952396ceb7ad3e871982ffa`。
 - 本目录仅提供重画符号与说明，不提供标准原文或原页截图。
-- `S00453.elmt` SHA256：`f88ed299870bea2a0b0da92071695b756cda2c889559f3cfd83b119bbde959a0`；definition UUID `{26905945-0f19-4f6a-be79-e7346bfab9f7}`；版本 0.100.0。
+- `S00453.elmt` SHA256：`b4d92f0ab25b1186af7d08f3aba79ecd235361d4b0607e15d55a283c71f5fdbf`；definition UUID `{26905945-0f19-4f6a-be79-e7346bfab9f7}`；版本 0.100.0。
 
 ## 原页图形与QET适配
 

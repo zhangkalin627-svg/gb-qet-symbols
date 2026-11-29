@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="133" height="57" hotspot_x="67" hotspot_y="10">
+<definition version="0.100.0" type="element" link_type="terminal" width="137" height="61" hotspot_x="69" hotspot_y="12">
     <uuid uuid="{3cafddbe-59e2-4704-8f61-44d1c9f33d50}"/>
     <names>
         <name lang="zh">用户分支器</name>
@@ -21,10 +21,10 @@
 几何：横线长 133（实测约 399 px，x 785–1184，y 约 1466）；小圆直径 20（实测约 60 px，中心约 (985,1466)）；下竖线长 37（x 约 985，y 1496–1606）。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。横线与下竖线为示意线，非端子引线。</informations>
     <description>
-        <line x1="0" y1="10" x2="133" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <ellipse x="57" y="0" width="20" height="20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-        <line x1="67" y1="20" x2="67" y2="57" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{e6d35f5a-fff8-48b7-9419-c27918878152}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-67" y1="0" x2="66" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <ellipse x="-10" y="-10" width="20" height="20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="0" y1="10" x2="0" y2="47" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-67" y="-24" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{e6d35f5a-fff8-48b7-9419-c27918878152}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

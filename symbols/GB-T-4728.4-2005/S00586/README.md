@@ -6,7 +6,7 @@
 - 名称：磁芯有间隙的电感器 / Inductor with gap in magnetic core
 - 标识：S00586；发布号 GB/T 4728.4(ed. 2.0)04-03-04；状态：标准；发布日期：2001-07-01
 - 来源 PDF：4728.4-2005.pdf（SHA256：`4d726ad214393f8c06183743a4f75b868e707b5011154b1ccae730b547d468df`）；印刷页 10；PDF 页 14
-- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：`08bfb49b80a953666a9841da4916a6f45d189179d0c0bc45fa82291e55433b04`；QET 0.90 实测
+- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：`5e1eacf5474025e1fee7f1eed0994bc61b347ed500383cbca960821ee390dfcd`；QET 0.90 实测
 - 仓库类别：symbols/GB-T-4728.4-2005/S00586/S00586.elmt
 
 ## 原页图形与 QET 适配

@@ -8,7 +8,7 @@ AI协助制作的独立重画件。制作：Muse；独立复核另行执行。�
 - 变体：高架的（原页同一序号栏分“高架的”与“地面的”两栏，本件取其一）。
 - 复核原件：PDF第24页（印刷第18页）；PDF SHA256：`fdb46c41061812b26638da5edf03b18664b1120cb952396ceb7ad3e871982ffa`。
 - 本目录仅提供重画符号与说明，不提供标准原文或原页截图。
-- `S00544.elmt` SHA256：`61778b48e7bae2d2aeebb1640c7ca4f809406fabb02a4fe356f24980ca21c115`；definition UUID `{090d5f26-d6a6-40e8-9ea2-c2fbc53ef1d3}`；版本 0.100.0。
+- `S00544.elmt` SHA256：`ee3ee766f7cf2dcde8b3e46b17bfc3b17b118652481568c09e768557ca96f4e0`；definition UUID `{090d5f26-d6a6-40e8-9ea2-c2fbc53ef1d3}`；版本 0.100.0。
 
 ## 原页图形与QET适配
 

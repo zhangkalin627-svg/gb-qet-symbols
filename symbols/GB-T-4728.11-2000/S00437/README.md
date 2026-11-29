@@ -8,7 +8,7 @@ AI协助制作的独立重画件。制作：Muse；独立复核另行执行。�
 - 变体：圆内的线可用代号代替；若不产生混淆，代表用户馈线支路的线可省略（原页说明）；本件取带下竖线的形式。
 - 复核原件：PDF第13页（印刷第7页）；PDF SHA256：`fdb46c41061812b26638da5edf03b18664b1120cb952396ceb7ad3e871982ffa`。
 - 本目录仅提供重画符号与说明，不提供标准原文或原页截图。
-- `S00437.elmt` SHA256：`65fb0fae7b989d16e98c9892bf209b2603f07a1c132edf30b4b2eb1b15fc1d2b`；definition UUID `{3cafddbe-59e2-4704-8f61-44d1c9f33d50}`；版本 0.100.0。
+- `S00437.elmt` SHA256：`bc50bdd73050cb765e51cf15bad21254b07cedefe5fa96429048f516bda3e40e`；definition UUID `{3cafddbe-59e2-4704-8f61-44d1c9f33d50}`；版本 0.100.0。
 
 ## 原页图形与QET适配
 

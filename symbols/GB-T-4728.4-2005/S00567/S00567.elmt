@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="40" height="60" hotspot_x="20" hotspot_y="30" type="element" link_type="simple" version="0.100.0">
+<definition width="24" height="44" hotspot_x="12" hotspot_y="22" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{72fb2a46-3963-4a50-8d2d-51222f4922c9}" />
   <names>
     <name lang="zh">电容器，一般符号</name>
@@ -25,13 +25,13 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 30 px；极板 (-10,-2)-(10,-2)、(-10,2)-(10,2)（20 宽，间距 4）；引线 x=0 至 y=±20。QET 比例：1 点阵距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为两横极板＋上下竖引线，无端口标记、无接点圆点；QET 适配在上下引线端设端口（1=(0,-20) n，2=(0,20) s），导线由对应方向接入。</informations>
   <description>
-    <line x1="10" y1="28" x2="30" y2="28" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="32" x2="30" y2="32" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="20" y1="10" x2="20" y2="28" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="20" y1="32" x2="20" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="20" y="10" orientation="n" uuid="{408aaac9-39b1-4580-967b-3dd6d915e075}" name="1" type="Generic" />
-    <terminal x="20" y="50" orientation="s" uuid="{a7096c50-70f0-49fb-826f-d9aef2e54fae}" name="2" type="Generic" />
-    <dynamic_text x="20" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b426e04e-9d62-4dbd-9e86-6207b094ede1}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="-10" y1="-2" x2="10" y2="-2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-10" y1="2" x2="10" y2="2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-20" x2="0" y2="-2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="2" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="0" y="-20" orientation="n" uuid="{408aaac9-39b1-4580-967b-3dd6d915e075}" name="1" type="Generic" />
+    <terminal x="0" y="20" orientation="s" uuid="{a7096c50-70f0-49fb-826f-d9aef2e54fae}" name="2" type="Generic" />
+    <dynamic_text x="0" y="-68" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b426e04e-9d62-4dbd-9e86-6207b094ede1}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

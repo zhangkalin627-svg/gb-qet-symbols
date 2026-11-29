@@ -6,7 +6,7 @@
 - 名称：带磁芯的电感器 / Inductor with magnetic core
 - 标识：S00585；发布号 GB/T 4728.4(ed. 2.0)04-03-03；状态：标准；发布日期：2001-07-01
 - 来源 PDF：4728.4-2005.pdf（SHA256：`4d726ad214393f8c06183743a4f75b868e707b5011154b1ccae730b547d468df`）；印刷页 9；PDF 页 13
-- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：`6402e060eb40e622674a58f71cbefd58f7d34d75ed4ab8fe74425c05b71ce65a`；QET 0.90 实测
+- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：`e47dd88f7d450cf0051c49bd46e22d4c3ee13216d158c7d31f4d0169903881a1`；QET 0.90 实测
 - 仓库类别：symbols/GB-T-4728.4-2005/S00585/S00585.elmt
 
 ## 原页图形与 QET 适配

@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="99" height="65" hotspot_x="50" hotspot_y="32">
+<definition version="0.100.0" type="element" link_type="terminal" width="103" height="69" hotspot_x="52" hotspot_y="34">
     <uuid uuid="{bdd3e470-c53c-431e-a759-0e8c534750dd}"/>
     <names>
         <name lang="zh">进入线束的点</name>
@@ -28,17 +28,17 @@
 几何：点线竖段 (0,0)-(0,23)（实测圆点 x 1065-1069 px、y 2038-2115 px，间距约 7 px）；点线圆弧 1：框 (0,14,18,18)、start=180、angle=90（实测圆点 (1071,2122)、(1075,2126)、(1081,2130)、(1087,2134) px，拟合圆心 (1094,2108) px、半径约 27 px）；点线横段 (0,32)-(20,32)（实测圆点 y 2135 px、x 1068-1121 px）；实线横线 (20,32)-(99,32)（实测 x 1127-1365 px、中心线 y 2135 px）；点线圆弧 2：框 (31.5,32,24,24)、start=0、angle=90（实测圆点 (1221,2143)、(1225,2147)、(1229,2153)、(1231,2159) px，拟合圆心 (1198,2171) px、半径约 36 px）；实线竖线 (55.5,44)-(55.5,65)（实测 x 1233-1235 px、y 2162-2234 px）；元件 99×65。原文点线段与点线圆弧在 QET 中以虚线画出（本轮既定办法）。
 端口适配：端口 1(0,32)w（横线左端，即线束接入点）、2(99,32)e（横线右端）。点线竖段为接入指示图形，不设端口；本符号按原页限制不表示电气连接，端口为 QET 接线适配，见 TEST 记录。</informations>
     <description>
-        <line x1="0" y1="0" x2="0" y2="23" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <arc x="0" y="14" width="18" height="18" start="180" angle="90" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="0" y1="32" x2="20" y2="32" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="20" y1="32" x2="99" y2="32" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <arc x="31.5" y="32" width="24" height="24" start="0" angle="90" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="55.5" y1="44" x2="55.5" y2="65" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{ceea6b09-af2d-435d-9018-845bc228c0f4}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-50" y1="-32" x2="-50" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <arc x="-50" y="-18" width="18" height="18" start="180" angle="90" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-50" y1="0" x2="-30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-30" y1="0" x2="49" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <arc x="-18.5" y="0" width="24" height="24" start="0" angle="90" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="5.5" y1="12" x2="5.5" y2="33" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-50" y="-46" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{ceea6b09-af2d-435d-9018-845bc228c0f4}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{f712d7b3-b7b6-4f8a-8738-b9c3a37c46ab}" name="1" x="0" y="32" orientation="w" type="Generic"/>
-        <terminal uuid="{0e9a12fb-a84f-4458-8e41-32843a7b4e2a}" name="2" x="99" y="32" orientation="e" type="Generic"/>
+        <terminal uuid="{f712d7b3-b7b6-4f8a-8738-b9c3a37c46ab}" name="1" x="-50" y="0" orientation="w" type="Generic"/>
+        <terminal uuid="{0e9a12fb-a84f-4458-8e41-32843a7b4e2a}" name="2" x="49" y="0" orientation="e" type="Generic"/>
     </description>
 </definition>

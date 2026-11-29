@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="80" height="100" hotspot_x="40" hotspot_y="50" type="element" link_type="simple" version="0.100.0">
+<definition width="64" height="84" hotspot_x="32" hotspot_y="42" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{67293442-748c-5d6a-b335-9aaada584e3e}" />
   <names>
     <name lang="zh">三相鼠笼式感应电动机</name><name lang="en">Induction motor, three-phase, squirrel cage</name></names>
@@ -16,20 +16,20 @@
 端口适配：原文图形为外圆、顶部三根引线、内 M 及 3 交流波形，无端口标记；QET 适配在三根引线端头各设一端口（n，端口 1/2/3），导线由上方接入。只做三引出形式，不加 PE 端口、星三角接法或额定功率；端子无 U/V/W 编号。点阵背景为参考栅格，未绘入元件。
 修订（2026-11-17，制作者 Muse）：C1 候选升级为本批格式：补 terminal UUID+名称、kindInformations、完整 informations、dynamic_text 标签；版本 0.5→0.100.0；几何、端口坐标与方向未动。</informations>
   <description>
-    <circle x="10" y="30" diameter="60" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="20" y1="10" x2="20" y2="37.6393202250021" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="40" y1="10" x2="40" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="60" y1="10" x2="60" y2="37.6393202250021" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="36" y1="54" x2="36" y2="46" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="36" y1="46" x2="40" y2="51" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="40" y1="51" x2="44" y2="46" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="44" y1="46" x2="44" y2="54" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="25" y="62" width="6" height="6" start="270" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="25" y="68" width="6" height="6" start="270" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="34" y="62" width="12" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="46" y="62" width="12" height="10" start="180" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="20" y="10" orientation="n" uuid="{cab89fa8-1acb-50a5-aa4e-dd32131f8489}" name="1" type="Generic" />
-    <terminal x="40" y="10" orientation="n" uuid="{42f19b0b-9495-5e97-8285-53705278da7c}" name="2" type="Generic" />
-    <terminal x="60" y="10" orientation="n" uuid="{f9dcae46-078e-5d42-b059-1dfe36be18c1}" name="3" type="Generic" />
-  <dynamic_text x="45" y="-48" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b07dc5be-f432-5820-8135-4949f03a7fef}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular"><text /><info_name>label</info_name></dynamic_text></description>
+    <circle x="-30" y="-20" diameter="60" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-20" y1="-40" x2="-20" y2="-12.36" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-40" x2="0" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="20" y1="-40" x2="20" y2="-12.36" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-4" y1="4" x2="-4" y2="-4" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-4" y1="-4" x2="0" y2="1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="1" x2="4" y2="-4" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="4" y1="-4" x2="4" y2="4" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="-15" y="12" width="6" height="6" start="270" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="-15" y="18" width="6" height="6" start="270" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="-6" y="12" width="12" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="6" y="12" width="12" height="10" start="180" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-20" y="-40" orientation="n" uuid="{cab89fa8-1acb-50a5-aa4e-dd32131f8489}" name="1" type="Generic" />
+    <terminal x="0" y="-40" orientation="n" uuid="{42f19b0b-9495-5e97-8285-53705278da7c}" name="2" type="Generic" />
+    <terminal x="20" y="-40" orientation="n" uuid="{f9dcae46-078e-5d42-b059-1dfe36be18c1}" name="3" type="Generic" />
+  <dynamic_text x="5" y="-98" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b07dc5be-f432-5820-8135-4949f03a7fef}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular"><text /><info_name>label</info_name></dynamic_text></description>
 </definition>

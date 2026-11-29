@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<definition width="110" height="140" hotspot_x="55" hotspot_y="70" type="element" link_type="simple" version="0.100.0">
+<definition width="92" height="124" hotspot_x="42" hotspot_y="64" type="element" link_type="simple" version="0.100.0">
     <uuid uuid="{baa14dff-678f-4d66-bad0-6cb26f15b6cc}" />
     <names>
         <name lang="zh">三相感应调压器</name>
@@ -23,20 +23,20 @@
 端口适配：端口 1 (50,12) n 为上引线端头；端口 2 (50,128) s 为下引线端头。原文图形无端口标记；QET 适配在上下引线端头各设一端口。只做形式 1（双圆形式），不做形式 2（S00877）；端子无绕组编号。点阵背景为参考栅格，未绘入元件。
 </informations>
     <description>
-    <circle x="20" y="40" diameter="60" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <circle x="30" y="40" diameter="40" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="50" y1="12" x2="50" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="50" y1="100" x2="50" y2="128" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="59" y1="10" x2="39" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="59" y1="15" x2="39" y2="25" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="59" y1="20" x2="39" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="59" y1="110" x2="39" y2="120" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="59" y1="115" x2="39" y2="125" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="59" y1="120" x2="39" y2="130" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="87" x2="98" y2="43" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <polygon closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" x1="98" y1="43" x2="88" y2="50.5" x3="86" y3="46.5" />
-    <terminal x="50" y="12" orientation="n" uuid="{8d4bd1f5-0253-4e67-b274-e385130ca1c0}" name="1" type="Generic" />
-    <terminal x="50" y="128" orientation="s" uuid="{eb23d15d-2d58-4984-918f-001ff9ede9f9}" name="2" type="Generic" />
-        <dynamic_text x="60" y="-48" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{06908ba7-aa45-4c13-a65a-66f4756957f6}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" />
+    <circle x="-30" y="-32" diameter="60" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <circle x="-20" y="-32" diameter="40" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-60" x2="0" y2="-32" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="28" x2="0" y2="56" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="9" y1="-62" x2="-11" y2="-52" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="9" y1="-57" x2="-11" y2="-47" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="9" y1="-52" x2="-11" y2="-42" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="9" y1="38" x2="-11" y2="48" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="9" y1="43" x2="-11" y2="53" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="9" y1="48" x2="-11" y2="58" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-40" y1="15" x2="48" y2="-29" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <polygon closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" x1="48" y1="-29" x2="38" y2="-21.5" x3="36" y3="-25.5" />
+    <terminal x="0" y="-60" orientation="n" uuid="{8d4bd1f5-0253-4e67-b274-e385130ca1c0}" name="1" type="Generic" />
+    <terminal x="0" y="56" orientation="s" uuid="{eb23d15d-2d58-4984-918f-001ff9ede9f9}" name="2" type="Generic" />
+        <dynamic_text x="10" y="-120" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{06908ba7-aa45-4c13-a65a-66f4756957f6}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" />
     </description>
 </definition>

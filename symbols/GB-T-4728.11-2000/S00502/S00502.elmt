@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="40" height="25" hotspot_x="20" hotspot_y="13">
+<definition version="0.100.0" type="element" link_type="terminal" width="42" height="28" hotspot_x="21" hotspot_y="15">
     <uuid uuid="{34f58d89-51df-4cbc-b52d-c873f1b5b8cb}"/>
     <names>
         <name lang="zh">T 形（三路连接）</name>
@@ -21,12 +21,12 @@
 几何：横线实测 x928..1047，y703..707；竖干 x~990 自横线至 y760；底短划 y760..764，x975..1005；端短划竖向约 y692..721。QET 落位：横线 (1,5)-(39,5)，端短划 (1,0)-(1,10)、(39,0)-(39,10)，竖干 (20,5)-(20,24)，底短划 (15,24)-(25,24)。本符号参照 03-02-04。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。干线段端部的短划为符号组成部分，不设端子。</informations>
     <description>
-        <line x1="1" y1="5" x2="39" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="1" y1="0" x2="1" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="39" y1="0" x2="39" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="20" y1="5" x2="20" y2="24" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="15" y1="24" x2="25" y2="24" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{83d6a7f7-ab98-4526-977b-e62bb1f8f86c}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-19" y1="-8" x2="19" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-19" y1="-13" x2="-19" y2="-3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="19" y1="-13" x2="19" y2="-3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="0" y1="-8" x2="0" y2="11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-5" y1="11" x2="5" y2="11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-20" y="-27" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{83d6a7f7-ab98-4526-977b-e62bb1f8f86c}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

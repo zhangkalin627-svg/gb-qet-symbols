@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="80" height="80" hotspot_x="40" hotspot_y="40" type="element" link_type="simple" version="0.100.0">
+<definition width="64" height="64" hotspot_x="32" hotspot_y="32" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{90a2d7ac-bb6a-4b5f-8ec1-45bc816694e9}" />
   <names>
     <name lang="zh">一位不接通的多位开关</name>
@@ -23,18 +23,18 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.6 px；4 根位置短竖线 x=10/30/50/70，y=10-30（长 20 单位，间距 20 单位），其中第 2 根只取 y=20-30（短一格，位置 2 不接通）；动触臂斜线 (10,35)-(30,50)（实测拟合：x=10 处 y=34.4、x=30 处 y=50.0、斜率约 0.78，与 S00271 同式取 35/50），竖线 (30,50)-(30,70)；总高 80 单位 = 8 网格距，总宽 80 单位 = 8 网格距。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为四位多位开关（第 2 位短触点）＋动触臂，无端口标记；QET 适配在四根短竖线顶端各设一端口（n，端口 1–4；端口 2 在第 2 根短竖线顶端 y=20 处），在动触臂竖线下端设一端口（s，端口 5），导线由上下接入。动触臂不另设端口。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="10" y1="10" x2="10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="20" x2="30" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="50" y1="10" x2="50" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="70" y1="10" x2="70" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="35" x2="30" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="50" x2="30" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="10" y="10" orientation="n" uuid="{a0ea0213-3a8d-4b14-a7d4-2e1deed74263}" name="1" type="Generic" />
-    <terminal x="30" y="20" orientation="n" uuid="{d8e309b3-200b-4c79-b2ed-6d3882c1d018}" name="2" type="Generic" />
-    <terminal x="50" y="10" orientation="n" uuid="{e3e59022-620f-4e99-bea7-320adb099c39}" name="3" type="Generic" />
-    <terminal x="70" y="10" orientation="n" uuid="{e859b437-0029-4c32-bca6-4ae9bb991c85}" name="4" type="Generic" />
-    <terminal x="30" y="70" orientation="s" uuid="{b096ffe8-a35a-4b0f-bb47-ae04576f598e}" name="5" type="Generic" />
-    <dynamic_text x="45" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{bd725ef3-02d1-4662-b94c-3931cd69bacd}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="-30" y1="-30" x2="-30" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-10" y1="-20" x2="-10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="10" y1="-30" x2="10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="30" y1="-30" x2="30" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-30" y1="-5" x2="-10" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-10" y1="10" x2="-10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-30" y="-30" orientation="n" uuid="{a0ea0213-3a8d-4b14-a7d4-2e1deed74263}" name="1" type="Generic" />
+    <terminal x="-10" y="-20" orientation="n" uuid="{d8e309b3-200b-4c79-b2ed-6d3882c1d018}" name="2" type="Generic" />
+    <terminal x="10" y="-30" orientation="n" uuid="{e3e59022-620f-4e99-bea7-320adb099c39}" name="3" type="Generic" />
+    <terminal x="30" y="-30" orientation="n" uuid="{e859b437-0029-4c32-bca6-4ae9bb991c85}" name="4" type="Generic" />
+    <terminal x="-10" y="30" orientation="s" uuid="{b096ffe8-a35a-4b0f-bb47-ae04576f598e}" name="5" type="Generic" />
+    <dynamic_text x="5" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{bd725ef3-02d1-4662-b94c-3931cd69bacd}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

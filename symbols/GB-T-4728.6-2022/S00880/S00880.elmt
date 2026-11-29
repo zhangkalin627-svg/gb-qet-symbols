@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<definition width="80" height="140" hotspot_x="40" hotspot_y="70" type="element" link_type="simple" version="0.100.0">
+<definition width="71" height="123" hotspot_x="38" hotspot_y="66" type="element" link_type="simple" version="0.100.0">
     <uuid uuid="{bd2c835b-e64a-4d6f-9f3d-6a3c973b84c4}" />
     <names>
         <name lang="zh">具有两个铁心，每个铁心有一个二次绕组的电流互感器</name>
@@ -24,21 +24,21 @@
 端口适配：端口 1 (20,6) n、2 (20,125) s 为一次直线两端（端子圆圆心处）；端口 3 (70.5,40) e、4 (70.5,90) e 为两条二次引线端头。原文图形无端口标记；QET 适配在一次直线两端与二次引线端头各设一端口。只做形式 1（双圆形式），不做形式 2（S00881）；端子无绕组编号。点阵背景为参考栅格，未绘入元件。
 </informations>
     <description>
-    <line x1="20" y1="6" x2="20" y2="125" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <circle x="18.5" y="6" diameter="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <circle x="18.5" y="120" diameter="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <circle x="4" y="24" diameter="32" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <circle x="4" y="74" diameter="32" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="36" y1="40" x2="70.5" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="36" y1="90" x2="70.5" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="56" y1="30" x2="46" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="60" y1="30" x2="50" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="56" y1="80" x2="46" y2="100" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="60" y1="80" x2="50" y2="100" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="20" y="6" orientation="n" uuid="{ac77ef31-22a6-4cc0-bf3f-39480f34168a}" name="1" type="Generic" />
-    <terminal x="20" y="125" orientation="s" uuid="{9bf21ba6-ba58-48a2-9cab-44b92c86c3c5}" name="2" type="Generic" />
-    <terminal x="70.5" y="40" orientation="e" uuid="{25e88a07-e128-4801-9696-60341803cf9a}" name="3" type="Generic" />
-    <terminal x="70.5" y="90" orientation="e" uuid="{d128012e-5563-4887-b4d0-c0e8c95ee444}" name="4" type="Generic" />
-        <dynamic_text x="45" y="-48" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b57f259d-9b2f-4840-be03-b0d3518e38a1}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" />
+    <line x1="-20" y1="-64" x2="-20" y2="55" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <circle x="-21.5" y="-64" diameter="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <circle x="-21.5" y="50" diameter="4" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <circle x="-36" y="-46" diameter="32" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <circle x="-36" y="4" diameter="32" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-4" y1="-30" x2="30.5" y2="-30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-4" y1="20" x2="30.5" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="16" y1="-40" x2="6" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="20" y1="-40" x2="10" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="16" y1="10" x2="6" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="20" y1="10" x2="10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-20" y="-64" orientation="n" uuid="{ac77ef31-22a6-4cc0-bf3f-39480f34168a}" name="1" type="Generic" />
+    <terminal x="-20" y="55" orientation="s" uuid="{9bf21ba6-ba58-48a2-9cab-44b92c86c3c5}" name="2" type="Generic" />
+    <terminal x="30.5" y="-30" orientation="e" uuid="{25e88a07-e128-4801-9696-60341803cf9a}" name="3" type="Generic" />
+    <terminal x="30.5" y="20" orientation="e" uuid="{d128012e-5563-4887-b4d0-c0e8c95ee444}" name="4" type="Generic" />
+        <dynamic_text x="5" y="-118" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b57f259d-9b2f-4840-be03-b0d3518e38a1}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" />
     </description>
 </definition>

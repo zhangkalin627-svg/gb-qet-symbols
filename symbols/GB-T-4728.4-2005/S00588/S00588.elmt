@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="60" height="45" hotspot_x="30" hotspot_y="23" type="element" link_type="simple" version="0.100.0">
+<definition width="44" height="29" hotspot_x="22" hotspot_y="17" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{7fc82bce-e400-5f6a-8920-34fe9da9b05a}" />
   <names>
     <name lang="zh">带固定抽头的电感器</name>
@@ -24,19 +24,19 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 30 px；4 个上半圆弧（弧径 10 单位，实测弧列总宽约 117 px），左右端腿自基线下延至 +20 单位（实测腿底约 2581.5 px，基线点阵行约 2521 px）；两个抽头腿分别在弧谷 x=-10 与 x=0 处，下延至 +12 单位（实测抽头腿底约 2557.5 px）；第三弧谷 x=+10 处无抽头；画布 60×45 单位（热点 (30,23)）；图形纵向 -5–20、横向 -20–20。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形无端口标记；端口 1(10,35)s；端口 2(20,27)s；端口 3(30,27)s；端口 4(50,35)s。这（些）连接点是 QET 适配，不是额外的标准图形。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <arc x="10" y="10" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="20" y="10" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="30" y="10" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="40" y="10" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="15" x2="10" y2="35" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="50" y1="15" x2="50" y2="35" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="20" y1="15" x2="20" y2="27" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="15" x2="30" y2="27" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="10" y="35" orientation="s" uuid="{f737ccdb-0e42-5913-8981-3ffd8b9d96b5}" name="1" type="Generic" />
-    <terminal x="20" y="27" orientation="s" uuid="{9772ed0a-64a1-500f-a3c5-7dc2a45bdf11}" name="2" type="Generic" />
-    <terminal x="30" y="27" orientation="s" uuid="{ec60add3-428a-5717-a46e-c67dda1fc165}" name="3" type="Generic" />
-    <terminal x="50" y="35" orientation="s" uuid="{9c43becc-db65-5bc3-89f4-15124435e5cf}" name="4" type="Generic" />
-    <dynamic_text x="45" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{04ecae88-4077-5d62-b787-9b9cb3f0bfaa}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <arc x="-20" y="-15" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="-10" y="-15" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="0" y="-15" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="10" y="-15" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-20" y1="-10" x2="-20" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="20" y1="-10" x2="20" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-10" y1="-10" x2="-10" y2="2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-10" x2="0" y2="2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-20" y="10" orientation="s" uuid="{f737ccdb-0e42-5913-8981-3ffd8b9d96b5}" name="1" type="Generic" />
+    <terminal x="-10" y="2" orientation="s" uuid="{9772ed0a-64a1-500f-a3c5-7dc2a45bdf11}" name="2" type="Generic" />
+    <terminal x="0" y="2" orientation="s" uuid="{ec60add3-428a-5717-a46e-c67dda1fc165}" name="3" type="Generic" />
+    <terminal x="20" y="10" orientation="s" uuid="{9c43becc-db65-5bc3-89f4-15124435e5cf}" name="4" type="Generic" />
+    <dynamic_text x="15" y="-63" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{04ecae88-4077-5d62-b787-9b9cb3f0bfaa}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

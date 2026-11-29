@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="30" height="80" hotspot_x="15" hotspot_y="40" type="element" link_type="slave" version="0.100.0">
+<definition width="15" height="64" hotspot_x="3" hotspot_y="32" type="element" link_type="slave" version="0.100.0">
   <uuid uuid="{4abf9b68-6bf5-4495-82c9-c9971e4366fd}" />
   <names>
     <name lang="zh">动合触点一般符号;开关一般符号</name>
@@ -26,12 +26,12 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.7 px；上引线 px x=91、y 31..92；斜臂 (59,84)-(91,150)；下引线 x=91、y 150..208。QET：上引线 (20,10)-(20,30)；斜臂 (9,28)-(20,50)；下引线 (20,50)-(20,69.5)。
 端口适配：原文图形为动合触点：上引线＋斜臂＋下引线；QET 适配在两根引线外端各设一端口（1=(20,10) n、2=(20,69.5) s），导线由对应方向接入。</informations>
   <description>
-    <line x1="20" y1="10" x2="20" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="9" y1="28" x2="20" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="20" y1="50" x2="20" y2="69.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="20" y="10" orientation="n" uuid="{c046ebbc-8f2e-4272-a93f-75a2ae6909af}" name="1" type="Generic" />
-    <terminal x="20" y="69.5" orientation="s" uuid="{b324db5e-8b0d-42c4-8824-4ce2043a9745}" name="2" type="Generic" />
-    <dynamic_text x="20" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{61a89c6f-1744-4270-8c2b-a86a384ad416}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="10" y1="-30" x2="10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-1" y1="-12" x2="10" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="10" y1="10" x2="10" y2="29.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="10" y="-30" orientation="n" uuid="{c046ebbc-8f2e-4272-a93f-75a2ae6909af}" name="1" type="Generic" />
+    <terminal x="10" y="29.5" orientation="s" uuid="{b324db5e-8b0d-42c4-8824-4ce2043a9745}" name="2" type="Generic" />
+    <dynamic_text x="10" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{61a89c6f-1744-4270-8c2b-a86a384ad416}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

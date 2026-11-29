@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="30" height="30" hotspot_x="15" hotspot_y="15">
+<definition version="0.100.0" type="element" link_type="terminal" width="28" height="28" hotspot_x="11" hotspot_y="14">
     <uuid uuid="{796d31ec-1ab6-4502-8520-980fb2bf5548}"/>
     <names>
         <name lang="zh">投光灯</name>
@@ -20,11 +20,11 @@
 几何：左弧：圆心 (356,77)，半径约 37 px，端点 (362,40) 与 (362,113)，约 198 度弧（start=81, angle=198，左半圆近似会差约 6 px）；内圆 X：圆直径约 35x33 px，圆心 (360,78)；外框 59x74 px。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <arc x="6" y="3" width="24" height="24" start="81" angle="198" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <ellipse x="13" y="10" width="12" height="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="13" y1="10" x2="25" y2="22" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="25" y1="10" x2="13" y2="22" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{4452d550-4ed8-477f-a5b2-667f7d35eec5}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <arc x="-9" y="-12" width="24" height="24" start="81" angle="198" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <ellipse x="-2" y="-5" width="12" height="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-2" y1="-5" x2="10" y2="7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="10" y1="-5" x2="-2" y2="7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-15" y="-29" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{4452d550-4ed8-477f-a5b2-667f7d35eec5}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

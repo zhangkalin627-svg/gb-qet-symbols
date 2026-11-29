@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="21" height="21" hotspot_x="10" hotspot_y="10">
+<definition version="0.100.0" type="element" link_type="terminal" width="25" height="25" hotspot_x="22" hotspot_y="22">
     <uuid uuid="{b9edcfda-fc40-4c2b-a43e-d94cf88a15e2}"/>
     <names>
         <name lang="zh">连接盒</name>
@@ -21,9 +21,9 @@
 几何：空心圆外径 21 单位，（0,0）至（21,21），实测约 63 px × 64 px；中心实心圆点直径约 19 px（6 单位），圆心（10,10)。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <circle x="-10" y="-10" diameter="21" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <circle x="-3" y="-3" diameter="6" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{289b3be9-c83e-4b24-80d9-2c6ed0fe76d0}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <circle x="-20" y="-20" diameter="21" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <circle x="-13" y="-13" diameter="6" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+        <dynamic_text x="-10" y="-24" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{289b3be9-c83e-4b24-80d9-2c6ed0fe76d0}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

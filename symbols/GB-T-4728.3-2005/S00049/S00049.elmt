@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="60" height="70" hotspot_x="30" hotspot_y="30" type="element" link_type="simple" version="0.100.0">
+<definition width="45" height="37" hotspot_x="22" hotspot_y="29" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{38a01c36-15da-488b-88f3-c694f035a03f}" />
   <names>
     <name lang="zh">插头和插座式连接器，有插座的阳—阳</name>
@@ -23,16 +23,16 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 26.2 px（本模板图置放比例小于 S00047）；点阵中心 (82,82.5) 对应 QET (30,30)。底部与 S00047 同形：左引线 (28,82.5)-(44,82.5) px → QET (9.5,30)-(14.5,30)；左半圆卡扣中心 (55,82)、半径约 14.5 px → QET 弧 (14.5,24.5,11,11,start=90)；实心条 x54–110、y76–89 px → QET rect (19.5,27.5,21,5)；右半圆卡扣中心 (108,82)、半径约 14.5 px → QET 弧 (34.5,24.5,11,11,start=270)；右引线 (119,82.5)-(136,82.5) px → QET (44,30)-(50.5,30)。顶部插座标记：下半圆（开口向上）中心 (82,28.5)、半径约 15.5 px → QET 弧 (24,3.5,12,12,start=180)；竖茎 x81–83、y45–75 px → QET 线 (30,15.5)-(30,27.5)，接至实心条顶边。
 端口适配：原文图形为 S00047 形底部＋顶部插座标记（下半圆＋竖茎）；QET 适配在左右引线端各设一端口（1=(9.5,30) w、2=(50.5,30) e），导线由对应方向接入；顶部插座标记只作图形，不设端口；半圆按 QET 0.90 弧约定（start=90 左半圆、180 下半圆、270 右半圆）画出。端口为 QET 适配，不是标准图形的组成部分。</informations>
   <description>
-    <line x1="9.5" y1="30" x2="14.5" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="14.5" y="24.5" width="11" height="11" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <rect x="19.5" y="27.5" width="21" height="5" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
-    <arc x="34.5" y="24.5" width="11" height="11" start="270" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="44" y1="30" x2="50.5" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="24" y="3.5" width="12" height="12" start="180" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="15.5" x2="30" y2="27.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="9.5" y="30" orientation="w" uuid="{030c75e4-1990-40ec-b3e1-5a70f1c050b6}" name="1" type="Generic" />
-    <terminal x="50.5" y="30" orientation="e" uuid="{0efad70f-1bbd-4968-834c-6f69d3c78285}" name="2" type="Generic" />
-    <dynamic_text x="35" y="-48" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{94fe7c2c-137e-4f1e-ba00-26e1e965c313}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="-20" y1="0" x2="-15" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="-15" y="-5.5" width="11" height="11" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <rect x="-10" y="-2.5" width="21" height="5" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+    <arc x="5" y="-5.5" width="11" height="11" start="270" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="14.5" y1="0" x2="21" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="-5.5" y="-26.5" width="12" height="12" start="180" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0.5" y1="-14.5" x2="0.5" y2="-2.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-20" y="0" orientation="w" uuid="{030c75e4-1990-40ec-b3e1-5a70f1c050b6}" name="1" type="Generic" />
+    <terminal x="21" y="0" orientation="e" uuid="{0efad70f-1bbd-4968-834c-6f69d3c78285}" name="2" type="Generic" />
+    <dynamic_text x="5.5" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{94fe7c2c-137e-4f1e-ba00-26e1e965c313}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="75" height="40" hotspot_x="38" hotspot_y="20">
+<definition version="0.100.0" type="element" link_type="terminal" width="79" height="44" hotspot_x="40" hotspot_y="22">
     <uuid uuid="{b3357713-5384-4a20-8b45-25b9c1d865dc}"/>
     <names>
         <name lang="zh">由两个配线系统（A、B）组成的直通段（两平行横线式）</name>
@@ -22,11 +22,11 @@
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。
 原页说明：与 11-17-33 说明文字相同，图形不同（本件两平行横线，11-17-33 为斜线换接）。</informations>
     <description>
-        <line x1="0" y1="10" x2="75" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="0" y1="29" x2="75" y2="29" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="0" y1="0" x2="0" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="75" y1="0" x2="75" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{ea336321-9e53-4d86-be2c-babf1a5f0813}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-38" y1="-10" x2="37" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-38" y1="9" x2="37" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-38" y1="-20" x2="-38" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="37" y1="-20" x2="37" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-38" y="-34" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{ea336321-9e53-4d86-be2c-babf1a5f0813}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

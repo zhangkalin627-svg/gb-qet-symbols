@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="77" height="25" hotspot_x="38" hotspot_y="12">
+<definition version="0.100.0" type="element" link_type="terminal" width="81" height="27" hotspot_x="40" hotspot_y="13">
     <uuid uuid="{a0d8d343-0421-4d6b-bb94-cefffe6f5d43}"/>
     <names>
         <name lang="zh">桥式放大器</name>
@@ -21,14 +21,14 @@
 几何：基线长 77（实测约 232 px，x 871–1103，y 约 1848）；三角顶点 (1000,1778)、底左 (953,1848)、底右 (1042,1848)；圆点直径约 3（实测约 10 px，中心约 (978,1810)，在左斜边上）；左支路自圆点向左上至 (926,1787)；右支路两条，分别自右斜边 (1017,1806)、(1031,1831) 向右上至 (1062,1778)、(1081,1803)。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。基线与支路为示意线，非端子引线。</informations>
     <description>
-        <line x1="0" y1="24" x2="77" y2="24" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="43" y1="1" x2="27" y2="24" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="43" y1="1" x2="57" y2="24" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <ellipse x="35" y="10" width="3" height="3" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true"/>
-        <line x1="18" y1="4" x2="36" y2="11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="49" y1="10" x2="64" y2="1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="53" y1="18" x2="70" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{7f393fbc-f179-4441-973a-c27d5cfce819}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-38" y1="12" x2="39" y2="12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="5" y1="-11" x2="-11" y2="12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="5" y1="-11" x2="19" y2="12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <ellipse x="-3" y="-2" width="3" height="3" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true"/>
+        <line x1="-20" y1="-8" x2="-2" y2="-1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="11" y1="-2" x2="26" y2="-11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="15" y1="6" x2="32" y2="-3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-38" y="-26" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{7f393fbc-f179-4441-973a-c27d5cfce819}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

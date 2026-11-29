@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="130" height="28" hotspot_x="65" hotspot_y="14">
+<definition version="0.100.0" type="element" link_type="terminal" width="134" height="31" hotspot_x="67" hotspot_y="16">
     <uuid uuid="{804e4dee-06b6-4471-84b3-bf5db165dc5a}"/>
     <names>
         <name lang="zh">管道线路</name>
@@ -21,9 +21,9 @@
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。
 第 3 章“线路”。</informations>
     <description>
-        <circle x="57" y="0" diameter="19" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="0" y1="27" x2="130" y2="27" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{70ef16ba-796f-49e4-bbe8-10d53c0dc8a7}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <circle x="-8" y="-14" diameter="19" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-65" y1="13" x2="65" y2="13" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-65" y="-28" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{70ef16ba-796f-49e4-bbe8-10d53c0dc8a7}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

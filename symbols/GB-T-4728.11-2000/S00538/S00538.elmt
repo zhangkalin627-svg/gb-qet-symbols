@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="40" height="40" hotspot_x="20" hotspot_y="20">
+<definition version="0.100.0" type="element" link_type="terminal" width="42" height="42" hotspot_x="21" hotspot_y="21">
     <uuid uuid="{f4f5b545-52a8-40ad-af4e-271795e9aa92}"/>
     <names>
         <name lang="zh">白色/白色双向光束的地面航行灯（地面的）</name>
@@ -22,9 +22,9 @@
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。
 原页说明：本件与 11-18-05 说明文字相同，变体不同（本件地面的圆形，11-18-05 为高架的方形）。</informations>
     <description>
-        <ellipse x="1" y="1" width="38" height="38" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
-        <line x1="20" y1="1" x2="20" y2="39" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{54fbb886-d19f-4e1e-a042-1c67a127739d}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <ellipse x="-19" y="-19" width="38" height="38" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="0" y1="-19" x2="0" y2="19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-20" y="-34" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{54fbb886-d19f-4e1e-a042-1c67a127739d}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

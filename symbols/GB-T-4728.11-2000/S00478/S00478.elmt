@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="42" height="22" hotspot_x="21" hotspot_y="11">
+<definition version="0.100.0" type="element" link_type="terminal" width="44" height="24" hotspot_x="22" hotspot_y="12">
     <uuid uuid="{7bb51105-f66e-4363-9319-52a6e84163d1}"/>
     <names>
         <name lang="zh">限时设备</name>
@@ -20,11 +20,11 @@
 几何：矩形 120x63 px；框内小写 t 实测 (345,67)-(352,85)，约 8x19 px，居中；外框 120x63 px。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <rect x="1" y="1" width="40" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <line x1="21" y1="8" x2="21" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="20" y1="10" x2="23" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="21" y1="14" x2="23" y2="13" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{6b3735e2-2e86-4c0e-9224-558a6bbbdb3a}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <rect x="-20" y="-10" width="40" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="-3" x2="0" y2="3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-1" y1="-1" x2="2" y2="-1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="0" y1="3" x2="2" y2="2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-21" y="-25" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{6b3735e2-2e86-4c0e-9224-558a6bbbdb3a}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

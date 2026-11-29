@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="30" height="30" hotspot_x="15" hotspot_y="15">
+<definition version="0.100.0" type="element" link_type="terminal" width="25" height="25" hotspot_x="12" hotspot_y="12">
     <uuid uuid="{92a9acd1-21c8-4d5e-8212-6f7e4c2a00d1}"/>
     <names>
         <name lang="zh">按钮</name>
@@ -20,9 +20,9 @@
 几何：外圆直径约 62x64 px，内圆直径约 34 px，两圆同心 (348,79)；外框 62x64 px。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <ellipse x="5" y="5" width="21" height="21" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <ellipse x="10" y="10" width="11" height="11" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2d200d42-f739-4bc5-8bc2-04f23b362b59}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <ellipse x="-10" y="-10" width="21" height="21" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <ellipse x="-5" y="-5" width="11" height="11" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-15" y="-29" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2d200d42-f739-4bc5-8bc2-04f23b362b59}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

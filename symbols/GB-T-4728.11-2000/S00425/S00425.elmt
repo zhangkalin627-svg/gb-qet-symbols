@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="132" height="44" hotspot_x="74" hotspot_y="25">
+<definition version="0.100.0" type="element" link_type="terminal" width="136" height="52" hotspot_x="76" hotspot_y="31">
     <uuid uuid="{ef8a067b-e603-4e4f-9119-e09bf64a9fe9}"/>
     <names>
         <name lang="zh">示出防蠕动装置的人孔</name>
@@ -21,15 +21,15 @@
 几何：横线长 132（实测约 395 px，x 801–1196，y 约 2369）；方框 39×38（实测约 117×112 px，x 965–1082，y 2312–2424）；防蠕动标记：竖线长 12（x 约 869，y 2293–2329）、横线长 20（x 855–914，y 约 2312）、右凸浅弧弦长 12（x 约 908–914，y 2294–2328），弧顶至弦约 2 单位。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。图中的水平线与方框为线路与人孔示意，非端子引线。</informations>
     <description>
-        <line x1="0" y1="25" x2="132" y2="25" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="55" y1="6" x2="94" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="94" y1="6" x2="94" y2="44" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="94" y1="44" x2="55" y2="44" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="55" y1="44" x2="55" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="23" y1="0" x2="23" y2="12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="18" y1="6" x2="38" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <arc x="18" y="-4" width="20" height="20" start="323" angle="74" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{48a2c701-67c1-4193-899f-262aaec2e5f5}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-74" y1="0" x2="58" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-19" y1="-19" x2="20" y2="-19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="20" y1="-19" x2="20" y2="19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="20" y1="19" x2="-19" y2="19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-19" y1="19" x2="-19" y2="-19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-51" y1="-25" x2="-51" y2="-13" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-56" y1="-19" x2="-36" y2="-19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <arc x="-56" y="-29" width="20" height="20" start="323" angle="74" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-74" y="-39" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{48a2c701-67c1-4193-899f-262aaec2e5f5}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

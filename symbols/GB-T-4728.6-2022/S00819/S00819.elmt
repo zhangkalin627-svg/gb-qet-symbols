@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="80" height="80" hotspot_x="40" hotspot_y="40" type="element" link_type="simple" version="0.100.0">
+<definition width="64" height="64" hotspot_x="32" hotspot_y="32" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{50e23e77-aa1a-471d-991f-0f1db62e3613}" />
   <names>
     <name lang="zh">电机，一般符号</name>
@@ -22,11 +22,11 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.6 px（1 点阵距 = 10 QET 单位）；圆心 (733,600) px，直径约 180 px（半径 30 单位）；圆心标记为六辐星形（3 条过圆心直线），外接圆直径约 19 px（半径约 3.2 单位）。QET 落位（圆心为原点）：圆 (10,10,60,60)；星形线 (40,36.8)-(40,43.2)、(37.2,38.4)-(42.8,41.6)、(37.2,41.6)-(42.8,38.4)。
 端口适配：原文图形为圆内六辐星形，无引线、无连接点；零端子件，不设端口，不参与网表。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <ellipse x="10" y="10" width="60" height="60" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="40" y1="36.8" x2="40" y2="43.2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="37.2" y1="38.4" x2="42.8" y2="41.6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="37.2" y1="41.6" x2="42.8" y2="38.4" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <dynamic_text x="45" y="-48" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{e44f2a3d-18ff-4f1a-bb62-44244bbd6a02}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <ellipse x="-30" y="-30" width="60" height="60" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-3.2" x2="0" y2="3.2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-2.8" y1="-1.6" x2="2.8" y2="1.6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-2.8" y1="1.6" x2="2.8" y2="-1.6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <dynamic_text x="5" y="-88" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{e44f2a3d-18ff-4f1a-bb62-44244bbd6a02}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

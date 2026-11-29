@@ -6,7 +6,7 @@
 - 名称：步进移动触点可变电感器 / Inductor with moveable contact, variable in steps
 - 标识：S00589；发布号 GB/T 4728.4(ed. 2.0)04-03-07；状态：标准；发布日期：2001-07-01
 - 来源 PDF：4728.4-2005.pdf（SHA256：`4d726ad214393f8c06183743a4f75b868e707b5011154b1ccae730b547d468df`）；印刷页 11；PDF 页 15
-- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：`ca0bc28d040e2df6ce28170dc8f90302a350e4d455aac4a64eaf5606915abf7b`；QET 0.90 实测
+- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：`ab5ec0535c66f8b8e0f25d7d32628b116e7a72cfda2363a64d0576ff0f3e4dd9`；QET 0.90 实测
 - 仓库类别：symbols/GB-T-4728.4-2005/S00589/S00589.elmt
 
 ## 原页图形与 QET 适配

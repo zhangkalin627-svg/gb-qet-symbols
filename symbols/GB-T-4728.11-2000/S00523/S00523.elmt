@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="78" height="41" hotspot_x="39" hotspot_y="21">
+<definition version="0.100.0" type="element" link_type="terminal" width="81" height="45" hotspot_x="40" hotspot_y="23">
     <uuid uuid="{fd3a4bb2-fcb1-4004-b215-8deb9af7e8d4}"/>
     <names>
         <name lang="zh">带有连续移动分支的直通段</name>
@@ -21,15 +21,15 @@
 几何：双向箭头：轴线 y=4，左尖 (22,4)、右尖 (59,4)，箭头底边 x=33 与 x=48、高 0-8；主横线 y=22，x=1-78，两端竖档 x=1、78，高 17-27；圆：椭圆 (31,14,16,16)，中心 (39,22)；下引竖线 x=39，y=30-41。实测（px）：箭头轴 y=2560、尖 x=937/1047、底 x=970/1014；主横线 y=2614、x=873-1105；端档高约 31 px；圆外径约 48 px、中心 (988,2614)；竖线 x=987、y=2635-2670。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <line x1="22" y1="4" x2="59" y2="4" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <polygon closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" x1="22" y1="4" x2="33" y2="0" x3="33" y3="8" />
-        <polygon closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" x1="59" y1="4" x2="48" y2="0" x3="48" y3="8" />
-        <line x1="1" y1="22" x2="78" y2="22" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="1" y1="17" x2="1" y2="27" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="78" y1="17" x2="78" y2="27" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <ellipse x="31" y="14" width="16" height="16" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
-        <line x1="39" y1="30" x2="39" y2="41" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{c77eccf6-4394-4995-a325-4a7ed9ed8e20}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-17" y1="-17" x2="20" y2="-17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <polygon closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" x1="-17" y1="-17" x2="-6" y2="-21" x3="-6" y3="-13" />
+        <polygon closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" x1="20" y1="-17" x2="9" y2="-21" x3="9" y3="-13" />
+        <line x1="-38" y1="1" x2="39" y2="1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-38" y1="-4" x2="-38" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="39" y1="-4" x2="39" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <ellipse x="-8" y="-7" width="16" height="16" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="0" y1="9" x2="0" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-39" y="-35" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{c77eccf6-4394-4995-a325-4a7ed9ed8e20}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

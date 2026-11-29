@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="70" height="80" hotspot_x="35" hotspot_y="40" type="element" link_type="master" version="0.100.0">
+<definition width="54" height="64" hotspot_x="22" hotspot_y="32" type="element" link_type="master" version="0.100.0">
   <uuid uuid="{b4f918e3-04bf-4f56-b291-6c37e7b18676}" />
   <names>
     <name lang="zh">极化继电器线圈</name>
@@ -24,14 +24,14 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.6 px；矩形框 (10,30)-(60,50)，50×20 单位；左端实心黑条 (10,30)-(20,50)，条内白色竖缝 (11,36)-(14,44)（实测原生位图缝 x 5–15 px、y 108–133 px，合 QET 0.5–4、35.5–44，取整为 11–14、36–44）；两根引线各长 20 单位：(40,10)-(40,30)、(40,50)-(40,70)；总高 80 单位，总宽 70 单位。尺寸单位为 QET 画布单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为矩形框＋左端实心黑条（带白色竖缝）＋上下两根引线；QET 适配在两根引线外端各设一端口（1=(40,10) n、2=(40,70) s），导线由对应方向接入。</informations>
   <description>
-    <rect x="10" y="30" width="50" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <rect x="10" y="30" width="10" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
-    <rect x="11" y="36" width="3" height="8" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:white;color:white" antialias="false" />
-    <line x1="40" y1="10" x2="40" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="40" y1="50" x2="40" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="40" y="10" orientation="n" uuid="{5578673e-3a2d-41b3-93f8-8dadea941012}" name="1" type="Generic" />
-    <terminal x="40" y="70" orientation="s" uuid="{c5fc46b0-348c-47d2-905f-a29a6bf2b59d}" name="2" type="Generic" />
-    <dynamic_text x="40" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{7b73fe45-ec22-43aa-a734-db9fc5bccd52}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <rect x="-20" y="-10" width="50" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <rect x="-20" y="-10" width="10" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+    <rect x="-19" y="-4" width="3" height="8" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:white;color:white" antialias="false" />
+    <line x1="10" y1="-30" x2="10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="10" y1="10" x2="10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="10" y="-30" orientation="n" uuid="{5578673e-3a2d-41b3-93f8-8dadea941012}" name="1" type="Generic" />
+    <terminal x="10" y="30" orientation="s" uuid="{c5fc46b0-348c-47d2-905f-a29a6bf2b59d}" name="2" type="Generic" />
+    <dynamic_text x="10" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{7b73fe45-ec22-43aa-a734-db9fc5bccd52}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

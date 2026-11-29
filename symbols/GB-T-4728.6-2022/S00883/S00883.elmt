@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<definition width="50" height="120" hotspot_x="25" hotspot_y="60" type="element" link_type="simple" version="0.100.0">
+<definition width="32" height="100" hotspot_x="20" hotspot_y="50" type="element" link_type="simple" version="0.100.0">
     <uuid uuid="{4ca81fa6-1ae2-4d1c-9134-7da1ff397405}" />
     <names>
         <name lang="zh">在一个铁心上具有两个二次绕组的电流互感器</name>
@@ -24,22 +24,22 @@
 端口适配：端口 1 (20,12) n、2 (20,108) s 为一次直线两端；端口 3 (38,30) e、4 (38,50) e、5 (38,70) e、6 (38,90) e 为四条二次引线端头。原文图形无端口标记；QET 适配在一次直线两端与二次引线端头各设一端口。只做形式 2（半圆绕组形式），不做形式 1（S00882）；端子无绕组编号。点阵背景为参考栅格，未绘入元件。
 </informations>
     <description>
-    <line x1="20" y1="12" x2="20" y2="108" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="15" y="30" width="10" height="10" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="15" y="40" width="10" height="10" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="15" y="70" width="10" height="10" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="15" y="80" width="10" height="10" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="32" x2="10" y2="88" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="20" y1="30" x2="38" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="20" y1="50" x2="38" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="20" y1="70" x2="38" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="20" y1="90" x2="38" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="20" y="12" orientation="n" uuid="{16e9b8c1-1c5c-4102-b0b9-bbf4cfe2bfe0}" name="1" type="Generic" />
-    <terminal x="20" y="108" orientation="s" uuid="{f3028839-428f-438a-84af-1b69355b77d8}" name="2" type="Generic" />
-    <terminal x="38" y="30" orientation="e" uuid="{ceba765f-b11a-4618-b04d-261d233d4a52}" name="3" type="Generic" />
-    <terminal x="38" y="50" orientation="e" uuid="{cafdd421-3cc8-49c3-8259-aacdf9fec624}" name="4" type="Generic" />
-    <terminal x="38" y="70" orientation="e" uuid="{28e02938-78ea-4b41-b00e-b15dd9e3c138}" name="5" type="Generic" />
-    <terminal x="38" y="90" orientation="e" uuid="{061e48e0-4a48-493e-a823-71145551b037}" name="6" type="Generic" />
-        <dynamic_text x="30" y="-48" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{4ea99af2-8f2f-432b-927c-456e72e28568}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" />
+    <line x1="-8" y1="-48" x2="-8" y2="48" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="-13" y="-30" width="10" height="10" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="-13" y="-20" width="10" height="10" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="-13" y="10" width="10" height="10" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="-13" y="20" width="10" height="10" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-18" y1="-28" x2="-18" y2="28" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-8" y1="-30" x2="10" y2="-30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-8" y1="-10" x2="10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-8" y1="10" x2="10" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-8" y1="30" x2="10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-8" y="-48" orientation="n" uuid="{16e9b8c1-1c5c-4102-b0b9-bbf4cfe2bfe0}" name="1" type="Generic" />
+    <terminal x="-8" y="48" orientation="s" uuid="{f3028839-428f-438a-84af-1b69355b77d8}" name="2" type="Generic" />
+    <terminal x="10" y="-30" orientation="e" uuid="{ceba765f-b11a-4618-b04d-261d233d4a52}" name="3" type="Generic" />
+    <terminal x="10" y="-10" orientation="e" uuid="{cafdd421-3cc8-49c3-8259-aacdf9fec624}" name="4" type="Generic" />
+    <terminal x="10" y="10" orientation="e" uuid="{28e02938-78ea-4b41-b00e-b15dd9e3c138}" name="5" type="Generic" />
+    <terminal x="10" y="30" orientation="e" uuid="{061e48e0-4a48-493e-a823-71145551b037}" name="6" type="Generic" />
+        <dynamic_text x="2" y="-108" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{4ea99af2-8f2f-432b-927c-456e72e28568}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" />
     </description>
 </definition>

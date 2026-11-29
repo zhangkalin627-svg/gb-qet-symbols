@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition version="0.100.0" type="element" link_type="terminal" width="30" height="44" hotspot_x="15" hotspot_y="22">
+<definition version="0.100.0" type="element" link_type="terminal" width="30" height="46" hotspot_x="16" hotspot_y="24">
     <uuid uuid="{64174a04-115a-4706-a4fc-793f1b905e68}" />
     <names>
         <name lang="zh">带指示灯的开关</name>
@@ -21,11 +21,11 @@
 几何：圆 x=1,y=24,d=18（圆心(10,33),r=9）；圆内交叉线(4,27)-(16,39)与(16,27)-(4,39)示指示灯；开关刀片自圆右上(15,24)斜上至(27,0)。原页实测外框 90x132 px，约 30x44 u。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <circle x="1" y="24" diameter="18" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <line x1="4" y1="27" x2="16" y2="39" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <line x1="16" y1="27" x2="4" y2="39" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <line x1="15" y1="24" x2="27" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b1a08967-ddf1-44c9-a4ea-de2a329f3af0}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <circle x="-14" y="2" diameter="18" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="-11" y1="5" x2="1" y2="17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="1" y1="5" x2="-11" y2="17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <line x1="0" y1="2" x2="12" y2="-22" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="-15" y="-36" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b1a08967-ddf1-44c9-a4ea-de2a329f3af0}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text />
             <info_name>label</info_name>
         </dynamic_text>

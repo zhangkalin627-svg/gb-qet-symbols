@@ -1,4 +1,4 @@
-<definition width="136" link_type="simple" version="0.5" hotspot_x="68" height="68" hotspot_y="0" type="element">
+<definition width="140" link_type="simple" version="0.5" hotspot_x="70" height="72" hotspot_y="2" type="element">
     <uuid uuid="{b1394428-0469-48b1-9849-4a795182edf5}"/>
     <names>
         <name lang="zh">T型连接（形式1）</name>
@@ -6,10 +6,14 @@
     </names>
     <informations>GB/T 4728.3-2005 | 03-02-04 | p8 / PDF 12 | 练习件(公开标准) | 来源 GB-T-4728.3-2005.pdf SHA-256 fef755f2984a01889dfd6ad2c417751e52a1b1d99f863596dc546dd7107a7b9d | 作者 Hermes | 2026-11-14 | 尺寸单位=QET画布单位(整数)；PDF图面：横干4.13格、支线2.07格、支线位于2.03格处 → 取4/2/2格；标准未给定mm尺寸，本件数值不是标准规定值 | 2026-11-17 改正：已撤回的单位换算说明已删除（卡林 16:58 决定）。</informations>
     <description>
-        <line x1="0" y1="0" x2="136" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="68" y1="0" x2="68" y2="68" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <terminal uuid="{7f24a044-cb07-4379-9244-d1708e75ced6}" name="1" x="0" y="0" orientation="w" type="Generic"/>
-        <terminal uuid="{97bfe4a4-80a2-491e-bf71-23820d93d79c}" name="2" x="136" y="0" orientation="e" type="Generic"/>
-        <terminal uuid="{19c99784-9add-440e-b78b-472a8383a6d8}" name="3" x="68" y="68" orientation="s" type="Generic"/>
-    </description>
+        <line x1="-68" y1="0" x2="68" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="0" y1="0" x2="0" y2="68" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <terminal uuid="{7f24a044-cb07-4379-9244-d1708e75ced6}" name="1" x="-68" y="0" orientation="w" type="Generic"/>
+        <terminal uuid="{97bfe4a4-80a2-491e-bf71-23820d93d79c}" name="2" x="68" y="0" orientation="e" type="Generic"/>
+        <terminal uuid="{19c99784-9add-440e-b78b-472a8383a6d8}" name="3" x="0" y="68" orientation="s" type="Generic"/>
+        <dynamic_text x="0" y="-16" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{68ad2042-119f-48ee-99f0-656451b871f9}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+      <text />
+      <info_name>label</info_name>
+    </dynamic_text>
+  </description>
 </definition>

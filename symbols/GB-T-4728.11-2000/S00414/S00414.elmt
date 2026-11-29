@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="130" height="18" hotspot_x="65" hotspot_y="9">
+<definition version="0.100.0" type="element" link_type="terminal" width="133" height="22" hotspot_x="67" hotspot_y="11">
     <uuid uuid="{1d8e9443-773b-4a4d-9cfc-af53efaff3d5}"/>
     <names>
         <name lang="zh">具有充气或注油堵头的线路</name>
@@ -21,9 +21,9 @@
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。
 第 3 章“线路”。</informations>
     <description>
-        <line x1="0" y1="8" x2="129" y2="8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="65" y1="0" x2="65" y2="18" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{bda12f2c-c044-4c17-9270-cdeaf2aa1359}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-65" y1="-1" x2="64" y2="-1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="0" y1="-9" x2="0" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-65" y="-23" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{bda12f2c-c044-4c17-9270-cdeaf2aa1359}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

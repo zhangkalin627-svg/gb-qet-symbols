@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="40" height="40" hotspot_x="20" hotspot_y="20">
+<definition version="0.100.0" type="element" link_type="terminal" width="44" height="44" hotspot_x="22" hotspot_y="22">
     <uuid uuid="{1e14552c-edeb-4bd0-a594-435d251329ce}"/>
     <names>
         <name lang="zh">白色全向光束的地面航行灯（地面的）</name>
@@ -20,9 +20,9 @@
 几何：外圆 Ø40（实测约 116x124 px，竖向含点阵触点；横向 116 px）；内圆 Ø26（实测中心线约 78.5 px、框约 82x84 px），与外圆同心。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <ellipse x="0" y="0" width="40" height="40" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-        <ellipse x="7" y="7" width="26" height="26" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{f8f0b336-d69c-4f6f-9a95-01a6ac86b54d}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <ellipse x="-20" y="-20" width="40" height="40" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <ellipse x="-13" y="-13" width="26" height="26" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <dynamic_text x="-20" y="-34" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{f8f0b336-d69c-4f6f-9a95-01a6ac86b54d}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

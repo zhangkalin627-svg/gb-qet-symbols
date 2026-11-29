@@ -22,4 +22,4 @@
 
 - 将 S01375.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S01375.elmt` SHA256：`46460bd4de22d4c615b8194ee36a7379424dbd6efd9626f50622ce1cc6bbc9f1`
+- `S01375.elmt` SHA256：`8f503038537cc9964484bc6f097b87808927f3d7f27d55d44aaacdc3e60e4f1e`

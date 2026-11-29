@@ -6,7 +6,7 @@
 - 名称：延时断开的动断触点 / Break contact, delayed opening
 - 标识：S00245；发布号 07-05-03；状态：标准；发布日期：2001-07-01
 - 来源 PDF：GB-T_4728.7-2022.pdf（SHA256：e88149f955f677b79644046c3056ad8b297dcdea5dde4bf69862b6e89a1f5fd9）；印刷页 12；PDF 页 18
-- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：3572d17321d5390669b5d9819c599c390c3e04f2d4c40f678c6c90e043da9041；QET 0.90 实测
+- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：ff4d4e40af147e28b70380583658aa161dcc340a4e2cfd2afd1901376686df6d；QET 0.90 实测
 - 仓库类别：symbols/GB-T-4728.7-2022/S00245/S00245.elmt
 
 ## 原页图形与 QET 适配
@@ -27,4 +27,4 @@
 
 将 `S00245.elmt` 放入 QET 元件库的 `symbols/GB-T-4728.7-2022/S00245/`，在 QET 中打开即可使用。
 
-`S00245.elmt` SHA256：`3572d17321d5390669b5d9819c599c390c3e04f2d4c40f678c6c90e043da9041`（4283 字节）
+`S00245.elmt` SHA256：`ff4d4e40af147e28b70380583658aa161dcc340a4e2cfd2afd1901376686df6d`（4412 字节）

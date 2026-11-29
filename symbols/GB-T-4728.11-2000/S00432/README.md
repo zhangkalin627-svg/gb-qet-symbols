@@ -8,7 +8,7 @@ AI协助制作的独立重画件。制作：Muse；独立复核另行执行。�
 - 变体：示出一个激励馈线输出；放大器未端接（原页说明）。
 - 复核原件：PDF第12页（印刷第6页）；PDF SHA256：`fdb46c41061812b26638da5edf03b18664b1120cb952396ceb7ad3e871982ffa`。
 - 本目录仅提供重画符号与说明，不提供标准原文或原页截图。
-- `S00432.elmt` SHA256：`e10b7884310b68e0f810bf30c49d0474913f9ec7223fb451360f3cc6b9247796`；definition UUID `{43fcb153-eb2b-4be9-bccf-342eb4e6f83d}`；版本 0.100.0。
+- `S00432.elmt` SHA256：`b5e18410bf56487cb068e770e098872e32b2db6a8a8123823ff299bac5ca9b39`；definition UUID `{43fcb153-eb2b-4be9-bccf-342eb4e6f83d}`；版本 0.100.0。
 
 ## 原页图形与QET适配
 

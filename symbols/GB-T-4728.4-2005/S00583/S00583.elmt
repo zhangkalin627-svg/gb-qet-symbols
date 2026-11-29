@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="60" height="25" hotspot_x="30" hotspot_y="13" type="element" link_type="simple" version="0.100.0">
+<definition width="44" height="14" hotspot_x="22" hotspot_y="7" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{77501135-9c05-5e08-807e-d96be7b427f1}" />
   <names>
     <name lang="zh">线圈；绕组，一般符号</name>
@@ -26,13 +26,13 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 30 px；4 个上半圆弧，弧径 10 单位（实测弧列总宽约 117 px、弧高约 18 px，单弧宽约 29 px、高约 15 px），弧列自左端点 (-20,0) 至右端点 (20,0)，基线 y=0；画布 60×25 单位（热点 (30,13)）；图形纵向 -5–0、横向 -20–20。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形无端口标记；端口 1(10,15)w；端口 2(50,15)e。这（些）连接点是 QET 适配，不是额外的标准图形。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <arc x="10" y="10" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="20" y="10" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="30" y="10" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="40" y="10" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="10" y="15" orientation="w" uuid="{f2566cce-d88c-5f67-bdd9-12f9ac4f9897}" name="1" type="Generic" />
-    <terminal x="50" y="15" orientation="e" uuid="{a3a55fdc-1b74-53cc-b996-54733d674b5a}" name="2" type="Generic" />
-    <dynamic_text x="45" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{c71838a4-9414-5053-bb31-e2af99ba615f}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <arc x="-20" y="-5" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="-10" y="-5" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="0" y="-5" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="10" y="-5" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-20" y="0" orientation="w" uuid="{f2566cce-d88c-5f67-bdd9-12f9ac4f9897}" name="1" type="Generic" />
+    <terminal x="20" y="0" orientation="e" uuid="{a3a55fdc-1b74-53cc-b996-54733d674b5a}" name="2" type="Generic" />
+    <dynamic_text x="15" y="-53" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{c71838a4-9414-5053-bb31-e2af99ba615f}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

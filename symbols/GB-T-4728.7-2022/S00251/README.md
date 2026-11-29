@@ -8,7 +8,7 @@
 - 名称：自动返回的动断触点 / Break contact, automatic return
 - 标识：S00251；发布号 07-06-03；状态：废除———仅供参考；发布日期：2001-07-01
 - 来源 PDF：GB-T_4728.7-2022.pdf（SHA256：e88149f955f677b79644046c3056ad8b297dcdea5dde4bf69862b6e89a1f5fd9）；印刷页 81；PDF 页 87
-- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：aa9b9e814d4dcad265d450c5b52779aa00e67bbec3e170cbf9bd9f1ddb69db20；QET 0.90 实测
+- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：d2452d4bc9a579c6cf9aeaf818d52eb1ff1676063454ca79fbb7d90f7cdb8f56；QET 0.90 实测
 - 仓库类别：symbols/GB-T-4728.7-2022/S00251/S00251.elmt
 
 ## 原页图形与 QET 适配
@@ -30,4 +30,4 @@
 
 将 `S00251.elmt` 放入 QET 元件库的 `symbols/GB-T-4728.7-2022/S00251/`，在 QET 中打开即可使用。
 
-`S00251.elmt` SHA256：`aa9b9e814d4dcad265d450c5b52779aa00e67bbec3e170cbf9bd9f1ddb69db20`（4202 字节）
+`S00251.elmt` SHA256：`d2452d4bc9a579c6cf9aeaf818d52eb1ff1676063454ca79fbb7d90f7cdb8f56`（4337 字节）

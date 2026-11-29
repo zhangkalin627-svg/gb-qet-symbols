@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="40" height="40" hotspot_x="20" hotspot_y="20">
+<definition version="0.100.0" type="element" link_type="terminal" width="42" height="42" hotspot_x="21" hotspot_y="21">
     <uuid uuid="{65dff220-ea71-4ca5-8da3-0f626207bf13}"/>
     <names>
         <name lang="zh">绿色/绿色双向光束的曲灯（地面的）</name>
@@ -21,12 +21,12 @@
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。
 颜色按表 1、表 2 指示：绿色以实心圆点标示（本件两圆点即绿色标示）；本件不另填色。</informations>
     <description>
-        <arc x="1" y="1" width="38" height="38" start="45" angle="270" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <ellipse x="7" y="7" width="26" height="26" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
-        <line x1="7" y1="20" x2="33" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <circle x="18" y="12" diameter="4" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false"/>
-        <circle x="18" y="24" diameter="4" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{8c30d292-0145-4e72-b6f0-8dc5b048f86f}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <arc x="-19" y="-19" width="38" height="38" start="45" angle="270" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <ellipse x="-13" y="-13" width="26" height="26" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="-13" y1="0" x2="13" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <circle x="-2" y="-8" diameter="4" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false"/>
+        <circle x="-2" y="4" diameter="4" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false"/>
+        <dynamic_text x="-20" y="-34" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{8c30d292-0145-4e72-b6f0-8dc5b048f86f}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

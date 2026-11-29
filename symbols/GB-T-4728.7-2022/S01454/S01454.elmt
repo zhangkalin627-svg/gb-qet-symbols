@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="80" height="80" hotspot_x="40" hotspot_y="40" type="element" link_type="simple" version="0.100.0">
+<definition width="64" height="64" hotspot_x="32" hotspot_y="32" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{feb468e5-f25f-4c28-8c59-c1548a2659e3}" />
   <names>
     <name lang="zh">复合开关，一般符号</name>
@@ -26,15 +26,15 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.7 px；方框 (643,574)-(824,756) px，约 60×60 单位；Φ 字符：圆心约 (737,639) px、直径约 20 px，取 Ø7 单位，竖划 (736,629)-(736,649) px；内开关：左短横 y=695 px、x=674–703 px，右短横 y=695 px、x=756–793 px，斜刀自 (758,697) px 下行至 (700,727) px，呈断开位置。
 端口适配：原文图形为方框内 Φ 字符加内开关，无外部引线、无端口标记；QET 适配在方框左右边中开关高度处各设一端口（w，端口 1，y=50；e，端口 2，y=50），导线由左右接入；内开关在图面呈断开位置，QET 网表不建模元件内连接。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <rect x="10" y="10" width="60" height="60" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <circle x="37.5" y="27.5" diameter="7" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="41" y1="28" x2="41" y2="34" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="20" y1="50" x2="30" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="48" y1="50" x2="29" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="47" y1="50" x2="60" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="10" y="50" orientation="w" uuid="{42a21af6-f7c9-47c1-b3fa-ff9d8d276061}" name="1" type="Generic" />
-    <terminal x="70" y="50" orientation="e" uuid="{d239f5ba-f8c0-4849-a6ca-6cf4df6bff1d}" name="2" type="Generic" />
-    <dynamic_text x="45" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b65b5941-90d6-4500-9e95-5dd70d5c2086}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <rect x="-30" y="-30" width="60" height="60" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <circle x="-2.5" y="-12.5" diameter="7" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="1" y1="-12" x2="1" y2="-6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-20" y1="10" x2="-10" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="8" y1="10" x2="-11" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="7" y1="10" x2="20" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-30" y="10" orientation="w" uuid="{42a21af6-f7c9-47c1-b3fa-ff9d8d276061}" name="1" type="Generic" />
+    <terminal x="30" y="10" orientation="e" uuid="{d239f5ba-f8c0-4849-a6ca-6cf4df6bff1d}" name="2" type="Generic" />
+    <dynamic_text x="5" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{b65b5941-90d6-4500-9e95-5dd70d5c2086}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

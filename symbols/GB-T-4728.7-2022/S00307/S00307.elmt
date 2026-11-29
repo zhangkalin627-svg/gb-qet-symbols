@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="100" height="80" hotspot_x="50" hotspot_y="40" type="element" link_type="master" version="0.100.0">
+<definition width="84" height="64" hotspot_x="42" hotspot_y="32" type="element" link_type="master" version="0.100.0">
   <uuid uuid="{a7665de9-6617-4434-9925-ded9afb3facc}" />
   <names>
     <name lang="zh">驱动器件；继电器线圈（组合表示法，形式 1）</name>
@@ -22,21 +22,21 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.6 px；两矩形并列共用中壁：左 (10,30)-(50,50)、右 (50,30)-(90,50)，各 40×20 单位，中壁 x=50（y 30–50）；四根引线各长 20 单位：顶端 (30,10)-(30,30)、(70,10)-(70,30)，底端 (30,50)-(30,70)、(70,50)-(70,70)；总高 80 单位 = 8 网格距，总宽 100 单位 = 10 网格距。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为两矩形共用中壁＋四根引线的驱动器件（组合表示法，形式 1）；QET 适配在四根引线外端各设一端口（1=(30,10) n、2=(70,10) n、3=(30,70) s、4=(70,70) s），导线由对应方向接入。端口按从左到右、从上到下顺序编号 1–4。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="10" y1="30" x2="50" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="50" y1="30" x2="90" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="90" y1="30" x2="90" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="90" y1="50" x2="10" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="50" x2="10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="50" y1="30" x2="50" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="10" x2="30" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="70" y1="10" x2="70" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="50" x2="30" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="70" y1="50" x2="70" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="30" y="10" orientation="n" uuid="{3093ffcd-476f-4e83-9056-12bd879843a8}" name="1" type="Generic" />
-    <terminal x="70" y="10" orientation="n" uuid="{2a80f132-d0b2-41e4-8b82-7b263399e15f}" name="2" type="Generic" />
-    <terminal x="30" y="70" orientation="s" uuid="{1b3acaec-795e-4275-ad3c-e8877bdb0d02}" name="3" type="Generic" />
-    <terminal x="70" y="70" orientation="s" uuid="{5eacabc1-ebab-47de-8d0a-508bf7ebf0b1}" name="4" type="Generic" />
-    <dynamic_text x="55" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{0261f47f-66be-498f-a555-d2221baed35e}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="-40" y1="-10" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-10" x2="40" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="40" y1="-10" x2="40" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="40" y1="10" x2="-40" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-40" y1="10" x2="-40" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-10" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-20" y1="-30" x2="-20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="20" y1="-30" x2="20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-20" y1="10" x2="-20" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="20" y1="10" x2="20" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-20" y="-30" orientation="n" uuid="{3093ffcd-476f-4e83-9056-12bd879843a8}" name="1" type="Generic" />
+    <terminal x="20" y="-30" orientation="n" uuid="{2a80f132-d0b2-41e4-8b82-7b263399e15f}" name="2" type="Generic" />
+    <terminal x="-20" y="30" orientation="s" uuid="{1b3acaec-795e-4275-ad3c-e8877bdb0d02}" name="3" type="Generic" />
+    <terminal x="20" y="30" orientation="s" uuid="{5eacabc1-ebab-47de-8d0a-508bf7ebf0b1}" name="4" type="Generic" />
+    <dynamic_text x="5" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{0261f47f-66be-498f-a555-d2221baed35e}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

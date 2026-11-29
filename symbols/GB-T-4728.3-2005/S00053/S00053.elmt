@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="140" height="60" hotspot_x="70" hotspot_y="30" type="element" link_type="simple" version="0.100.0">
+<definition width="144" height="28" hotspot_x="72" hotspot_y="15" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{36f80cd8-5d13-4b78-b934-c022f9de818c}" />
   <names>
     <name lang="zh">直通接线盒（单线表示）</name>
@@ -25,18 +25,18 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.5 px；点阵中心 (244,64) 对应 QET (70,30)。单线 y64、x34–453 px → QET (0,30)-(140,30)。扁菱形四顶点：顶 (243.5,33)、右 (302,64)、底 (243.5,95)、左 (187,64) px → QET (70,19.5)、(90,30)、(70,40.5)、(51,30)，宽约 115 px ≈ 39 单位、高约 62 px ≈ 21 单位。两处“3”标记：左斜线 (130,27)-(76,81) px → QET (31.5,17.5)-(13,36)，约 45°，上端邻“3”字；左“3”字 x120–132、y26–45 px → QET 静态 text (28,23.5) size 9；右斜线 (427,26)-(373,80) px → QET (132,17)-(114,35.5)；右“3”字 x415–427、y26–45 px → QET 静态 text (128,23.5) size 9。
 端口适配：原文图形为单线＋扁菱形＋两处“3”标记（单线表示的三根导线直通接线盒）；QET 适配在线两端各设一端口（1=(0,30) w、2=(140,30) e），导线由对应方向接入；“3”字用静态 text 画出（S00003 先例，size 9），斜线为 45° 短线。端口为 QET 适配，不是标准图形的组成部分。</informations>
   <description>
-    <line x1="0" y1="30" x2="140" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="70" y1="19.5" x2="90" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="90" y1="30" x2="70" y2="40.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="70" y1="40.5" x2="51" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="51" y1="30" x2="70" y2="19.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="31.5" y1="17.5" x2="13" y2="36" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="132" y1="17" x2="114" y2="35.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <text text="3" x="28" y="23.5" size="9"/>
-    <text text="3" x="128" y="23.5" size="9"/>
-    <terminal x="0" y="30" orientation="w" uuid="{6f5dc9bd-4213-464f-b04d-d834ef084dcc}" name="1" type="Generic" />
-    <terminal x="140" y="30" orientation="e" uuid="{95077485-bf14-4309-874b-ed79553b2b1e}" name="2" type="Generic" />
-    <dynamic_text x="75" y="-48" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2c71831d-34d1-49e0-8073-dd39dc3ace47}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="-70" y1="0" x2="70" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-10.5" x2="20" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="20" y1="0" x2="0" y2="10.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="10.5" x2="-19" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-19" y1="0" x2="0" y2="-10.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-38.5" y1="-12.5" x2="-57" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="62" y1="-13" x2="44" y2="5.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <text text="3" x="-42" y="-6.5" size="9"/>
+    <text text="3" x="58" y="-6.5" size="9"/>
+    <terminal x="-70" y="0" orientation="w" uuid="{6f5dc9bd-4213-464f-b04d-d834ef084dcc}" name="1" type="Generic" />
+    <terminal x="70" y="0" orientation="e" uuid="{95077485-bf14-4309-874b-ed79553b2b1e}" name="2" type="Generic" />
+    <dynamic_text x="5" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2c71831d-34d1-49e0-8073-dd39dc3ace47}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

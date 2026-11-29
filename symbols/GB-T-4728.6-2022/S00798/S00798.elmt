@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="32" height="40" hotspot_x="16" hotspot_y="20" type="element" link_type="simple" version="0.100.0">
+<definition width="16" height="24" hotspot_x="12" hotspot_y="12" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{48094cb5-89ed-4e0b-bf6e-5fd50e7f1376}" />
   <names>
     <name lang="zh">六个独立绕组</name><name lang="en">Six separate windings</name></names>
@@ -15,12 +15,12 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29–30 px；竖线长 63 px ≈ 20 单位（点阵行 2→行 4）；“6”字框 18×27 px ≈ 6×9 单位，中心约在竖线右 9 单位、与竖线中点同高。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为一根竖线与右侧数字“6”，无端口标记；QET 适配在竖线两端各设一端口（端口 1 朝北、2 朝南），导线由上下接入。“6”为自绘弧线＋圆候选表达，非标准字号声明。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="10" y1="10" x2="10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="16" y="16" width="6" height="6" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <circle x="16" y="19" diameter="6" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="10" y="10" orientation="n" uuid="{5ceb95d2-4c57-4ddf-b0e6-f80d99df754d}" name="1" type="Generic" />
-    <terminal x="10" y="30" orientation="s" uuid="{a81da082-f33b-43b4-9915-d76d99662ccc}" name="2" type="Generic" />
-    <dynamic_text x="21" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{99043e51-d173-4aea-ac3f-ff495175c67a}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="-10" y1="-10" x2="-10" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="-4" y="-4" width="6" height="6" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <circle x="-4" y="-1" diameter="6" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-10" y="-10" orientation="n" uuid="{5ceb95d2-4c57-4ddf-b0e6-f80d99df754d}" name="1" type="Generic" />
+    <terminal x="-10" y="10" orientation="s" uuid="{a81da082-f33b-43b4-9915-d76d99662ccc}" name="2" type="Generic" />
+    <dynamic_text x="1" y="-58" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{99043e51-d173-4aea-ac3f-ff495175c67a}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

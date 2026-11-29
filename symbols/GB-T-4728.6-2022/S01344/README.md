@@ -22,4 +22,4 @@
 
 - 将 S01344.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.6-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S01344.elmt` SHA256：`de8c8d7044a2eceb308d6af4bc85ba46b5dd414a61e7efedc3ee364b2d83248b`
+- `S01344.elmt` SHA256：`6fa721183695b966d3f0f0a75f73589f0d8de1cb8bc00a03cf7e271025bcdf97`

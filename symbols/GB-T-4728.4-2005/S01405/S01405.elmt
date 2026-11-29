@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="49" height="23" hotspot_x="24" hotspot_y="11">
+<definition version="0.100.0" type="element" link_type="terminal" width="53" height="27" hotspot_x="26" hotspot_y="13">
     <uuid uuid="{7e6c0b25-e48d-4192-8de2-7e9527db7a4c}"/>
     <names>
         <name lang="zh">压电效应</name>
@@ -25,10 +25,10 @@
 几何：矩形框 (0,2.5)-(48.5,20)，48.5×17.5 单位（实测外缘中心线 x 1162.5-1307.5 px、y 1707-1759.5 px）；上横杠 (11,0)-(37.5,0)（实测 y 1699.5 px、x 1195-1275 px）；下横杠 (11,22.5)-(37.5,22.5)（实测 y 1767.5 px、x 1196-1275 px）；两杠均以矩形中心 x=24.25 对称；几何范围 48.5×22.5，定义框 49×23（QET 0.90 定义宽/高须为整数，见 TEST 记录）。
 端口适配：原文图形无引线、无连接点，为限定符号（修饰件），零端子；不设端口。</informations>
     <description>
-        <rect x="0" y="2.5" width="48.5" height="17.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="11" y1="0" x2="37.5" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="11" y1="22.5" x2="37.5" y2="22.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a6b21b40-9f20-429c-a9c5-44c8a5934daa}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <rect x="-24" y="-8.5" width="48.5" height="17.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-13" y1="-11" x2="13.5" y2="-11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-13" y1="11.5" x2="13.5" y2="11.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-24" y="-25" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a6b21b40-9f20-429c-a9c5-44c8a5934daa}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="48" height="62" hotspot_x="24" hotspot_y="31" type="element" link_type="simple" version="0.100.0">
+<definition width="32" height="46" hotspot_x="13" hotspot_y="22" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{d865557f-634a-49d1-8a5f-6f695ddf5c25}" />
   <names>
     <name lang="zh">预调电容器</name>
@@ -25,15 +25,15 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 30 px；极板 (-10,-2)-(10,-2)、(-10,2)-(10,2)（20 宽，间距 4）；引线 x=0 至 y=±21；预调斜线 (-11,10)-(13,-13)，端部短横 (10,-16)-(16.5,-10)（与斜线垂直）。条目始于 PDF 第 10 页，元数据续于 PDF 第 11 页（印刷第 7 页）。QET 比例：1 点阵距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为两横极板＋上下竖引线＋一斜线（端部带垂直短横），无端口标记、无接点圆点；QET 适配在上下引线端设端口（1=(0,-21) n，2=(0,21) s），导线由对应方向接入。斜线斜率约 -1，短横与之垂直。</informations>
   <description>
-    <line x1="14" y1="29" x2="34" y2="29" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="14" y1="33" x2="34" y2="33" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="24" y1="10" x2="24" y2="29" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="24" y1="33" x2="24" y2="52" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="13" y1="41" x2="37" y2="18" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="34" y1="15" x2="40.5" y2="21" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="24" y="10" orientation="n" uuid="{2b558adf-1a42-4dd5-b9a6-195e7be8e6a9}" name="1" type="Generic" />
-    <terminal x="24" y="52" orientation="s" uuid="{2c5cdfca-4f9c-48c3-911f-6422f21204d1}" name="2" type="Generic" />
-    <dynamic_text x="24" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{50ec7806-6079-4333-afab-ec544f2cb7cc}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="-10" y1="-1" x2="10" y2="-1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-10" y1="3" x2="10" y2="3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-20" x2="0" y2="-1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="3" x2="0" y2="22" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-11" y1="11" x2="13" y2="-12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="10" y1="-15" x2="16.5" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="0" y="-20" orientation="n" uuid="{2b558adf-1a42-4dd5-b9a6-195e7be8e6a9}" name="1" type="Generic" />
+    <terminal x="0" y="22" orientation="s" uuid="{2c5cdfca-4f9c-48c3-911f-6422f21204d1}" name="2" type="Generic" />
+    <dynamic_text x="0" y="-68" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{50ec7806-6079-4333-afab-ec544f2cb7cc}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

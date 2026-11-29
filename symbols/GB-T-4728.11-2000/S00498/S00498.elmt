@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="38" height="9" hotspot_x="19" hotspot_y="5">
+<definition version="0.100.0" type="element" link_type="terminal" width="40" height="11" hotspot_x="20" hotspot_y="6">
     <uuid uuid="{6d31e8b4-2e5e-4356-a253-aa0660a791c6}"/>
     <names>
         <name lang="zh">直通段，一般符号</name>
@@ -21,10 +21,10 @@
 几何：横线实测 x931..1045，y2784..2789；端短划竖向约 y2776..2799，x 约 931..936 / 1040..1044。QET 落位：横线 (1,4)-(37,4)，短划 (1,1)-(1,8)、(37,1)-(37,8)。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。干线段端部的短划为符号组成部分，不设端子。</informations>
     <description>
-        <line x1="1" y1="4" x2="37" y2="4" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="1" y1="1" x2="1" y2="8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="37" y1="1" x2="37" y2="8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{5942422c-9f9b-4987-8622-772a830687c5}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-18" y1="-1" x2="18" y2="-1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-18" y1="-4" x2="-18" y2="3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="18" y1="-4" x2="18" y2="3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-19" y="-19" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{5942422c-9f9b-4987-8622-772a830687c5}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

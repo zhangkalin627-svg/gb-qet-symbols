@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="34" height="36" hotspot_x="17" hotspot_y="18" type="element" link_type="simple" version="0.100.0">
+<definition width="18" height="19" hotspot_x="9" hotspot_y="10" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{b7a4c05a-0fd1-4636-8e95-3278cbe825a3}" />
   <names>
     <name lang="zh">无自动返回功能</name>
@@ -25,8 +25,8 @@
 端口适配：原文图形为限定符号（圆），无引线、无端口标记；QET 未设端口（与 S00327 同例）；仅作限定符号使用，须与其他符号组合。零端子：本件为限定符号（纯图形符号），原图无连接点，不设端口，不参与网表。
 </informations>
   <description>
-    <ellipse x="10.5" y="10" width="13" height="15" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
-    <dynamic_text x="22" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{70fe3849-42cb-4afc-81b1-7a5f0a6ac8ee}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <ellipse x="-6.5" y="-8" width="13" height="15" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+    <dynamic_text x="5" y="-56" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{70fe3849-42cb-4afc-81b1-7a5f0a6ac8ee}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

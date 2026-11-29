@@ -22,4 +22,4 @@
 
 - 将 S01365.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.6-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S01365.elmt` SHA256：`a1d923451c65b10cdd533e2a936d47a3876a9b5a647b9dc229f575ac45d60d19`
+- `S01365.elmt` SHA256：`5b8c0aef5ce3a6330ecda364a744570451cf7fe2b0b0b32e9b3958984bdaa44e`

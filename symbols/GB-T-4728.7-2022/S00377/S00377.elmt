@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="44" height="80" hotspot_x="30" hotspot_y="40" type="element" link_type="simple" version="0.100.0">
+<definition width="27" height="64" hotspot_x="14" hotspot_y="32" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{a67cc73e-6d00-4dad-a04c-5b49f9367a41}" />
   <names>
     <name lang="zh">静态（半导体）接触器</name>
@@ -23,14 +23,14 @@
 实测几何（300 dpi 原页量取）：点阵间距约 29.6 px；上引线 (30,10)-(30,30.5)，下有断口（30.5-48）；左半圆弧 (24.5,20,11,10.5,start=90,angle=180)，附于上引线左侧、端点 (30,20)/(30,30.5)；横杠 (20,50)-(40.5,50)，竖柄 (30,50)-(30,70)，斜臂 (18.5,27.5)-(30,50) 交于横杠中点。定义框 44x80，热点 (30,40)。
 端口适配：原文图形为上下两根引线＋左半圆＋横杠＋斜臂；QET 适配在两根引线外端各设一端口（1=(30,10) n、2=(30,70) s），导线由对应方向接入；横杠两端不设端口（非接点）；斜臂上端不接线（与上引线有断口，按原图保留）。端口按从上到下顺序编号 1-2。</informations>
   <description>
-    <line x1="30" y1="10" x2="30" y2="30.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="24.5" y="20" width="11" height="10.5" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="20" y1="50" x2="40.5" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="50" x2="30" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="18.5" y1="27.5" x2="30" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="30" y="10" orientation="n" uuid="{f9c479ce-f87b-44fa-9680-585d3e008d75}" name="1" type="Generic" />
-    <terminal x="30" y="70" orientation="s" uuid="{7c35085e-47e1-429a-b619-fcf35ed61fcc}" name="2" type="Generic" />
-    <dynamic_text x="35" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{f128baa3-0f3a-4541-8090-07399e28adc9}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="0" y1="-30" x2="0" y2="-9.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="-5.5" y="-20" width="11" height="10.5" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-10" y1="10" x2="10.5" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="10" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-11.5" y1="-12.5" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="0" y="-30" orientation="n" uuid="{f9c479ce-f87b-44fa-9680-585d3e008d75}" name="1" type="Generic" />
+    <terminal x="0" y="30" orientation="s" uuid="{7c35085e-47e1-429a-b619-fcf35ed61fcc}" name="2" type="Generic" />
+    <dynamic_text x="5" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{f128baa3-0f3a-4541-8090-07399e28adc9}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

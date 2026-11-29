@@ -22,4 +22,4 @@
 
 尺寸单位为 QET 画布单位。量取记录见 group-B/measure/S00330.md。
 
-- `S00330.elmt` SHA256：`6cd1672cf9176be9370e2fffd9d444cc2eb78afce9d29f014a27fb04dc188062`
+- `S00330.elmt` SHA256：`1c01468d10e5e0899f8e5aa418705fe1294164e6b7b5bbf9bccbc9e5eb4f7f20`

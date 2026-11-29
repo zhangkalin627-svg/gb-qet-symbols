@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="60" height="60" hotspot_x="30" hotspot_y="30" type="element" link_type="simple" version="0.100.0">
+<definition width="44" height="44" hotspot_x="22" hotspot_y="22" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{2474e5f9-ad33-4471-9a5a-18b184aa06e8}" />
   <names>
     <name lang="zh">直流/直流变换器</name>
@@ -23,13 +23,13 @@
 几何比例（实测，300 dpi 渲染，另以 PDF 内嵌原图核对）：点阵间距约 29.5 px；正方形框 (10,10)–(50,50)，40×40 单位（原图框 x31–151、y31–151）；对角线 (10,50)–(50,10)；左上区实线 (15,15)–(35.5,15)（原图 y45–48、x46–107），左上区虚线 y=20、x=14.5–35.5（原图 y60–62，3 段 x45–59、69–82、93–108），用 QET dashed 样式整段画出；右下区实线 (24.5,40)–(45,40)（原图 y120–122、x75–136），右下区虚线 y=45、x=24.5–45.5（原图 y134–136，3 段 x75–88、98–112、123–137），用 QET dashed 样式整段画出。尺寸单位为 QET 画布单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为正方形框、对角线、左上实线＋虚线、右下实线＋虚线；QET 适配不设端口（原文无连接点，不发明端子）；虚线用 QET dashed 样式整段画出。</informations>
   <description>
-    <rect x="10" y="10" width="40" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="50" x2="50" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="15" y1="15" x2="35.5" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="14.5" y1="20" x2="35.5" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="24.5" y1="40" x2="45" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="24.5" y1="45" x2="45.5" y2="45" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false" />
-    <dynamic_text x="35" y="-48" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a2a230ef-0c8d-438e-ab1f-026f15399405}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <rect x="-20" y="-20" width="40" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-20" y1="20" x2="20" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-15" y1="-15" x2="5.5" y2="-15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-15.5" y1="-10" x2="5.5" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-5.5" y1="10" x2="15" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-5.5" y1="15" x2="15.5" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false" />
+    <dynamic_text x="5" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a2a230ef-0c8d-438e-ab1f-026f15399405}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

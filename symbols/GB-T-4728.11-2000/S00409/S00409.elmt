@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="130" height="19" hotspot_x="65" hotspot_y="9">
+<definition version="0.100.0" type="element" link_type="terminal" width="134" height="23" hotspot_x="67" hotspot_y="11">
     <uuid uuid="{8c1781f6-136f-4158-894e-e6cd5713046c}"/>
     <names>
         <name lang="zh">架空线路</name>
@@ -21,9 +21,9 @@
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。
 第 3 章“线路”。</informations>
     <description>
-        <line x1="0" y1="9" x2="130" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <circle x="57" y="0" diameter="19" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{69e5be25-edac-47c6-82d6-558ef6aa6fa5}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-65" y1="0" x2="65" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <circle x="-8" y="-9" diameter="19" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-65" y="-23" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{69e5be25-edac-47c6-82d6-558ef6aa6fa5}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="40" height="40" hotspot_x="20" hotspot_y="20" type="element" link_type="simple" version="0.100.0">
+<definition width="14" height="4" hotspot_x="2" hotspot_y="2" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{f9f3db83-926a-436d-ac97-377f26333352}" />
   <names>
     <name lang="zh">隔离器功能</name>
@@ -23,10 +23,10 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.5 px；水平短线：y31–34 px（中心约 32.5）、x46–78 px → QET 线 (15,20)-(25,20)，长约 32 px ≈ 10.8 单位，取 10 单位。点阵间距约 29.5 px；点阵列 x=62、点阵行 y=32 对应 QET (20,20)。
 端口适配：原文图形为一条水平短线（概念要素／限定符号，无引线、无端口标记）；QET 适配在线两端各设一端口（1=(15,20) w、2=(25,20) e），导线由对应方向接入；接线沿水平方向（A.2 e → B.1 w）。端口为 QET 适配，不是标准图形的组成部分。</informations>
   <description>
-    <line x1="15" y1="20" x2="25" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="15" y="20" orientation="w" uuid="{00b1521e-2b00-465b-967e-efa069c1df19}" name="1" type="Generic" />
-    <terminal x="25" y="20" orientation="e" uuid="{325ccd2c-ad58-4c56-9e2a-f33b9f6d6ac5}" name="2" type="Generic" />
-    <dynamic_text x="25" y="-48" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{64ca18e6-23a2-4a91-94f0-c959b0bdcc9d}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="0" y1="0" x2="10" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="0" y="0" orientation="w" uuid="{00b1521e-2b00-465b-967e-efa069c1df19}" name="1" type="Generic" />
+    <terminal x="10" y="0" orientation="e" uuid="{325ccd2c-ad58-4c56-9e2a-f33b9f6d6ac5}" name="2" type="Generic" />
+    <dynamic_text x="10" y="-68" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{64ca18e6-23a2-4a91-94f0-c959b0bdcc9d}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

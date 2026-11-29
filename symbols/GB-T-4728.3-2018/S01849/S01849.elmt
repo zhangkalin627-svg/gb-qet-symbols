@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="68" height="84" hotspot_x="34" hotspot_y="42" type="element" link_type="simple" version="0.100.0">
+<definition width="54" height="71" hotspot_x="27" hotspot_y="35" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{cc1ba163-88ea-4e97-8034-493d1f332def}" />
   <names>
     <name lang="zh">活动连接，活动可拆卸</name><name lang="en">Live connectable, live disconnectable</name></names>
@@ -15,7 +15,7 @@
 几何比例（实测，300 dpi 渲染）：2018 版点阵间距约 59 px，1 单位≈1.743 px（59.25 px/格；4728.3 批既定口径）；两个全等空心等边三角形，竖向错开 24 单位——外 (34,9),(9,52),(59,52)（底 50、高 43），内 (34,33),(9,76),(59,76)；内三角边穿过外三角底边。QET 比例：1 网格距 = 34 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为独立限定符号，本身无连线、无端口标记；本件零端子（独立限定符号，本身无连线；库内 225 件无端子先例）。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <polygon x1="34" y1="9" x2="9" y2="52" x3="59" y3="52" closed="true" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <polygon x1="34" y1="33" x2="9" y2="76" x3="59" y3="76" closed="true" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-  <dynamic_text x="39" y="-54" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{eecfd7c7-9aa3-458b-ab97-a4590cfe93d2}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular"><text /><info_name>label</info_name></dynamic_text></description>
+    <polygon x1="0" y1="-33" x2="-25" y2="10" x3="25" y3="10" closed="true" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <polygon x1="0" y1="-9" x2="-25" y2="34" x3="25" y3="34" closed="true" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+  <dynamic_text x="5" y="-96" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{eecfd7c7-9aa3-458b-ab97-a4590cfe93d2}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular"><text /><info_name>label</info_name></dynamic_text></description>
 </definition>

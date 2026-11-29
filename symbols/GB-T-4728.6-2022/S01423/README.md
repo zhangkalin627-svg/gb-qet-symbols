@@ -22,4 +22,4 @@
 
 - 将 S01423.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.6-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S01423.elmt` SHA256：`25beda935864bf25fc08886e39599e2fbe65898eeac1ac5389be6b0bfc5581ea`
+- `S01423.elmt` SHA256：`8f6342277a8d9e57eeca63638f32bd2887785a98125b04057e0c9a8dd29d133b`

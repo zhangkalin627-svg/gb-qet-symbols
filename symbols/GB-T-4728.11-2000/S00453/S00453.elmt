@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="21" height="21" hotspot_x="10" hotspot_y="10">
+<definition version="0.100.0" type="element" link_type="terminal" width="25" height="25" hotspot_x="22" hotspot_y="22">
     <uuid uuid="{26905945-0f19-4f6a-be79-e7346bfab9f7}"/>
     <names>
         <name lang="zh">盒</name>
@@ -21,8 +21,8 @@
 几何：空心圆外径 21 单位，（0,0）至（21,21），实测约 63 px × 65 px。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <circle x="-10" y="-10" diameter="21" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{cffa4328-3994-4e59-9528-8b72c1bdeebd}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <circle x="-20" y="-20" diameter="21" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="-10" y="-24" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{cffa4328-3994-4e59-9528-8b72c1bdeebd}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

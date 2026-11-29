@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="40" height="40" hotspot_x="20" hotspot_y="20" type="element" link_type="simple" version="0.100.0">
+<definition width="16" height="16" hotspot_x="8" hotspot_y="8" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{b35bef78-16f7-41a8-b4a3-b0b887142d55}" />
   <names>
     <name lang="zh">自动释放功能</name>
@@ -24,12 +24,12 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.5 px；实心方块：包围盒 x46–78、y16–48 px（32×32 px），中心 (62,32)，32 px ≈ 10.8 单位，取 11 单位 → QET 实心 rect (14.5,14.5,11,11)。点阵间距约 29.5 px；点阵列 x=62、点阵行 y=32 对应 QET (20,20)。
 端口适配：原文图形为一个实心方块（概念要素／限定符号，无引线、无端口标记）；备注：自动释放功能由内置的测量继电器或脱扣器启动。QET 适配在方块四边中点各设一端口（1=(20,14.5) n、2=(20,25.5) s、3=(14.5,20) w、4=(25.5,20) e），导线由对应方向接入。端口为 QET 适配，不是标准图形的组成部分。</informations>
   <description>
-    <rect x="14.5" y="14.5" width="11" height="11" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
-    <terminal x="20" y="14.5" orientation="n" uuid="{a62aa96b-1c42-4e94-abae-3dc5d1d868ea}" name="1" type="Generic" />
-    <terminal x="20" y="25.5" orientation="s" uuid="{b8eb6c3a-cf38-417d-b06a-39b229d0f543}" name="2" type="Generic" />
-    <terminal x="14.5" y="20" orientation="w" uuid="{5808aa51-e2a5-4d64-804a-f352cf05fcf9}" name="3" type="Generic" />
-    <terminal x="25.5" y="20" orientation="e" uuid="{2b1dc035-747c-495d-8925-82e59b790d03}" name="4" type="Generic" />
-    <dynamic_text x="25" y="-48" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{afd08e3f-4e0d-4d28-a41e-12684d96ce24}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <rect x="-5.5" y="-5.5" width="11" height="11" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+    <terminal x="0" y="-5.5" orientation="n" uuid="{a62aa96b-1c42-4e94-abae-3dc5d1d868ea}" name="1" type="Generic" />
+    <terminal x="0" y="5.5" orientation="s" uuid="{b8eb6c3a-cf38-417d-b06a-39b229d0f543}" name="2" type="Generic" />
+    <terminal x="-5.5" y="0" orientation="w" uuid="{5808aa51-e2a5-4d64-804a-f352cf05fcf9}" name="3" type="Generic" />
+    <terminal x="5.5" y="0" orientation="e" uuid="{2b1dc035-747c-495d-8925-82e59b790d03}" name="4" type="Generic" />
+    <dynamic_text x="5" y="-68" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{afd08e3f-4e0d-4d28-a41e-12684d96ce24}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

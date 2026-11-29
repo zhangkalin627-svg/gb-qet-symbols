@@ -24,4 +24,4 @@
 
 尺寸单位为 QET 画布单位。量取记录见 group-B/measure/S00873.md。
 
-- `S00873.elmt` SHA256：`a49c8c33618be59dc01d36c7a73d8f1877c3e4eafc166d50a19a4f85e5a21fdd`
+- `S00873.elmt` SHA256：`b845bc63995f58d068221e06e36bb46333408239a09dc90802f1838af22c8ea4`

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="96" height="80" hotspot_x="48" hotspot_y="40" type="element" link_type="master" version="0.100.0">
+<definition width="79" height="64" hotspot_x="42" hotspot_y="32" type="element" link_type="master" version="0.100.0">
   <uuid uuid="{de4d4bb6-73e0-457b-9c19-a0eda2ceef5e}" />
   <names>
     <name lang="zh">机械谐振继电器线圈</name>
@@ -22,15 +22,15 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.6 px；矩形框 (10,30)-(50,50)，40×20 单位；上下两根引线各长 20 单位：(30,10)-(30,30)、(30,50)-(30,70)；矩形右缘中线 y=40 处向右一根水平线 (50,40)-(85,40)（实测原生位图线端 x 255 px，合 QET 85.6；300 dpi 渲染合 85.1，取 85）；线上竖直正弦谐振标记由两段弧画出：右凸弧 (60,32,7,8,start=270,angle=180)、左凸弧 (60,40,7,8,start=90,angle=180)，标记 x 60–67、y 32–48、中心 (63.5,40)（实测原生位图标记 x 179–199 px、y 96–145 px，合 QET 60–66.6、31.9–48.1）；总高 80 单位 = 8 网格距，总宽 96 单位（定义框 96，热点 x=48 为整数，右留边 11 单位）。注：原生位图水平线在点阵列 x≈60、70 处各有约 1 单位微断口（源位图线段接缝），300 dpi 渲染上线连续不断，本件按连续线画出。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为矩形框＋上下两根引线＋右向水平线＋线上竖直谐振标记；QET 适配在两根引线外端各设一端口（1=(30,10) n、2=(30,70) s），导线由对应方向接入；右向水平线末端不设端口（谐振标记线，非连接点，不发明端子）。端口按从上到下顺序编号 1–2。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <rect x="10" y="30" width="40" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="50" y1="40" x2="85" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="60" y="32" width="7" height="8" start="270" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="60" y="40" width="7" height="8" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="10" x2="30" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="50" x2="30" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="30" y="10" orientation="n" uuid="{d364ec92-6783-4678-a726-5f2430a0b016}" name="1" type="Generic" />
-    <terminal x="30" y="70" orientation="s" uuid="{3ca83642-c9f8-4287-9166-c5046b3200dd}" name="2" type="Generic" />
-    <dynamic_text x="53" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{0e9ee4a6-6330-416c-b645-9f18c2964e02}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <rect x="-40" y="-10" width="40" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="0" x2="35" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="10" y="-8" width="7" height="8" start="270" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="10" y="0" width="7" height="8" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-20" y1="-30" x2="-20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-20" y1="10" x2="-20" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-20" y="-30" orientation="n" uuid="{d364ec92-6783-4678-a726-5f2430a0b016}" name="1" type="Generic" />
+    <terminal x="-20" y="30" orientation="s" uuid="{3ca83642-c9f8-4287-9166-c5046b3200dd}" name="2" type="Generic" />
+    <dynamic_text x="3" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{0e9ee4a6-6330-416c-b645-9f18c2964e02}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

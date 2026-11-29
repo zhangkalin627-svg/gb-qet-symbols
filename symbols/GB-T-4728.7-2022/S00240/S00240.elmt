@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="36" height="80" hotspot_x="18" hotspot_y="40" type="element" link_type="slave" version="0.100.0">
+<definition width="20" height="64" hotspot_x="8" hotspot_y="32" type="element" link_type="slave" version="0.100.0">
   <uuid uuid="{e02278d9-7ad9-4c21-a1cc-988cc7b077f8}" />
   <names>
     <name lang="zh">滞后闭合的动合触点</name>
@@ -26,13 +26,13 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.6 px；定触竖线 x=105（QET 26），y 50–107（QET 10–30）；动臂为折线：左端 (58,107)–峰点 (72,98)–下端 (104,163)（QET (10,30)–(15,27)–(26,49)；峰点为动臂顶端，主斜段斜率 1/2，尖端段自峰点向左下，斜率约 -1.6，远离定触线）；下竖线 x=105（QET 26），y 163–225（QET 49–70）。QET 比例：1 点阵距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为一根定触竖线＋一折线动臂（尖端自峰点向左下垂，远离定触线）＋一下端竖线，无端口标记、无接点圆点；QET 适配在定触竖线顶端设一端口（1=(26,10) n），在下端竖线底端设一端口（2=(26,70) s），导线由对应方向接入。尖端下垂为滞后闭合的标志（与 S00239 尖端上翘相区别），已按原页实测绘制。</informations>
   <description>
-    <line x1="26" y1="10" x2="26" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="30" x2="15" y2="27" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="15" y1="27" x2="26" y2="49" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="26" y1="49" x2="26" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="26" y="10" orientation="n" uuid="{a4deb9df-dbe3-441e-8ff9-2fdf1ad244ed}" name="1" type="Generic" />
-    <terminal x="26" y="70" orientation="s" uuid="{6b7ea0ec-854b-4b7a-ab88-25213251fb0b}" name="2" type="Generic" />
-    <dynamic_text x="23" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{91b0ebaa-bc6d-4525-8d1b-648f6ac59f60}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="10" y1="-30" x2="10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-6" y1="-10" x2="-1" y2="-13" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-1" y1="-13" x2="10" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="10" y1="9" x2="10" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="10" y="-30" orientation="n" uuid="{a4deb9df-dbe3-441e-8ff9-2fdf1ad244ed}" name="1" type="Generic" />
+    <terminal x="10" y="30" orientation="s" uuid="{6b7ea0ec-854b-4b7a-ab88-25213251fb0b}" name="2" type="Generic" />
+    <dynamic_text x="7" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{91b0ebaa-bc6d-4525-8d1b-648f6ac59f60}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

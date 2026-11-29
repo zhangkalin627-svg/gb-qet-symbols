@@ -20,4 +20,4 @@
 
 尺寸单位为 QET 画布单位。量取记录见 group-B/measure/S00329.md。
 
-- `S00329.elmt` SHA256：`5da29afa7332b93253b792adf2e2cf6c9f00fd13ef0fc85c5d7203a509f6619a`
+- `S00329.elmt` SHA256：`9ef652b58437613cc76c8b0222460d4b065d0c2d743c94a06e83cc44695bc4cd`

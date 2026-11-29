@@ -22,4 +22,4 @@
 
 - 将 S00231.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00231.elmt` SHA256：`6c768e92b5cde012aacab18e6cd020a2698690e90f60d577dd250d48e5a5b1a9`
+- `S00231.elmt` SHA256：`0a0ec9ccace750bdc4ebed14095db455d821a8755919297000bfd0dc9fc8ebc9`

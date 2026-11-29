@@ -8,7 +8,7 @@ AI协助制作的独立重画件。制作：Muse；独立复核另行执行。�
 - 变体：示出三个馈线支路（原页说明）。
 - 复核原件：PDF第12页（印刷第6页）；PDF SHA256：`fdb46c41061812b26638da5edf03b18664b1120cb952396ceb7ad3e871982ffa`。
 - 本目录仅提供重画符号与说明，不提供标准原文或原页截图。
-- `S00431.elmt` SHA256：`351b0c38577aaa5dbd473b7d215e7a9ec092c946930e159c14bbb5a476d04a30`；definition UUID `{59853297-0911-4d48-9bd7-1eee4d3794db}`；版本 0.100.0。
+- `S00431.elmt` SHA256：`bb77652a9ed5fac683f75e2b4144d5cb64d48fc29625c9b77359ebeeca3f5e65`；definition UUID `{59853297-0911-4d48-9bd7-1eee4d3794db}`；版本 0.100.0。
 
 ## 原页图形与QET适配
 

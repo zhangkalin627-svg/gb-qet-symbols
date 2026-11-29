@@ -1,4 +1,4 @@
-<definition width="408" link_type="simple" version="0.5" hotspot_x="204" height="136" hotspot_y="68" type="element">
+<definition width="142" link_type="simple" version="0.5" hotspot_x="70" height="18" hotspot_y="9" type="element">
     <uuid uuid="{93a70d7d-c74e-4df8-9501-94a5f2fad41c}"/>
     <names>
         <name lang="zh">软连接</name>
@@ -6,12 +6,16 @@
     </names>
     <informations>GB/T 4728.3-2005 | 03-01-06 | 印刷 p3 / PDF 7 | 练习件(公开标准) | 来源 GB-T-4728.3-2005.pdf SHA-256 fef755f2984a01889dfd6ad2c417751e52a1b1d99f863596dc546dd7107a7b9d | 作者 Hermes | 2026-11-17 | PDF图面：水平线段长12格(408)，中段为S形三半圆（∩∪∩，各 35×36），先上拱、再下凹、再上拱，两端与水平段相接 | 尺寸单位=QET画布单位；标准未给定mm尺寸，本件数值不是标准规定值 | 2026-11-17 改正：已撤回的单位换算说明已删除（卡林 16:58 决定）。 | 2026-11-19 修理：补第三段弧（∩∪ 改为 ∩∪∩，三弧各 35×36、x=152/187/222、y=50）；左线 0→152、右线 257→408（原 S 段窄 35%；卡林 2026-11-17 定逐件修；原页 4728.3-2005 p7，300 dpi 实测）。</informations>
     <description>
-        <line x1="0" y1="68" x2="152" y2="68" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="257" y1="68" x2="408" y2="68" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <arc start="0" x="152" y="50" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" width="35" height="36"/>
-        <arc start="180" x="187" y="50" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" width="35" height="36"/>
-        <arc start="0" x="222" y="50" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" width="35" height="36"/>
-        <terminal uuid="{b947e6fe-bb3e-40b9-95f4-ae4cb0000a88}" name="1" x="0" y="68" orientation="w" type="Generic"/>
-        <terminal uuid="{a6d4aadb-1ea8-4fce-b6b3-ed976c845f61}" name="2" x="408" y="68" orientation="e" type="Generic"/>
-    </description>
+        <line x1="-67.31" y1="0" x2="-16.15" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="19.18" y1="0" x2="70" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <arc start="0" x="-16.15" y="-6.06" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" width="11.78" height="12.12"/>
+        <arc start="180" x="-4.37" y="-6.06" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" width="11.78" height="12.12"/>
+        <arc start="0" x="7.4" y="-6.06" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" width="11.78" height="12.12"/>
+        <terminal uuid="{b947e6fe-bb3e-40b9-95f4-ae4cb0000a88}" name="1" x="-67.31" y="0" orientation="w" type="Generic"/>
+        <terminal uuid="{a6d4aadb-1ea8-4fce-b6b3-ed976c845f61}" name="2" x="70" y="0" orientation="e" type="Generic"/>
+        <dynamic_text x="0" y="-16" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{63478092-7435-46f0-bcde-20989896b5bb}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+      <text />
+      <info_name>label</info_name>
+    </dynamic_text>
+  </description>
 </definition>

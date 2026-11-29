@@ -8,7 +8,7 @@ AI协助制作的独立重画件。制作：Muse；独立复核另行执行。�
 - 变体：亦称串联出线端（原页说明“串联出线端”）。
 - 复核原件：PDF第13页（印刷第7页）；PDF SHA256：`fdb46c41061812b26638da5edf03b18664b1120cb952396ceb7ad3e871982ffa`。
 - 本目录仅提供重画符号与说明，不提供标准原文或原页截图。
-- `S00439.elmt` SHA256：`ba26f2fb3513b39c25cf3bad3066e4d193b72ba9da61d76ff7de251bbfdfda92`；definition UUID `{5940e15d-630b-4e3c-99d3-ff168159c46c}`；版本 0.100.0。
+- `S00439.elmt` SHA256：`4e8eceaca777a142f36e50de3b3f05842f410344904c9e7f032e6458ae7ab010`；definition UUID `{5940e15d-630b-4e3c-99d3-ff168159c46c}`；版本 0.100.0。
 
 ## 原页图形与QET适配
 

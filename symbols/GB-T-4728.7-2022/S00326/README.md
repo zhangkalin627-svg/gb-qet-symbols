@@ -23,4 +23,4 @@
 
 - 将 S00326.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00326.elmt` SHA256：`6af1c795f80dfefc7bb34094e3a6f555bf3239629846c050e28b5c9fa7089ba3`
+- `S00326.elmt` SHA256：`865e747b9b5c68b701fb9dbc06b9e042ea686e4179c7b3ad2afe0e9110b3c04c`

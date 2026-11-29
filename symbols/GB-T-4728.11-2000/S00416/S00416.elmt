@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="130" height="25" hotspot_x="65" hotspot_y="13">
+<definition version="0.100.0" type="element" link_type="terminal" width="134" height="34" hotspot_x="67" hotspot_y="20">
     <uuid uuid="{a13347a3-c21c-4c30-bf94-f6243050ed48}"/>
     <names>
         <name lang="zh">具有旁路的充气或注油堵头的线路</name>
@@ -21,10 +21,10 @@
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。
 第 3 章“线路”。竖线下端止于杯底的判定：原页竖线与杯底在像素上连通，竖线绘至杯底；若实为仅至杯中，属 1 单位内差异，待独立核对。</informations>
     <description>
-        <line x1="0" y1="10" x2="130" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="64" y1="0" x2="64" y2="25" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <arc x="49" y="-5" width="30" height="30" start="180" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{3b5e7b0a-72d1-4669-86c6-736ec4b1ea51}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-65" y1="-3" x2="65" y2="-3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-1" y1="-13" x2="-1" y2="12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <arc x="-16" y="-18" width="30" height="30" start="180" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-65" y="-27" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{3b5e7b0a-72d1-4669-86c6-736ec4b1ea51}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

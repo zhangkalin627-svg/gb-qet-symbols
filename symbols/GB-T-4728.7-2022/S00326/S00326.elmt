@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="60" height="80" hotspot_x="30" hotspot_y="40" type="element" link_type="master" version="0.100.0">
+<definition width="44" height="64" hotspot_x="22" hotspot_y="32" type="element" link_type="master" version="0.100.0">
   <uuid uuid="{b3f51f2a-51c2-4ae5-a3af-d5d96b1524cd}" />
   <names>
     <name lang="zh">电子继电器的驱动器件</name>
@@ -22,15 +22,15 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.6 px；矩形框 (10,30)-(50,50)，40×20 单位；格内左向箭头标记：横杆 (22,40)-(30,40)，箭头两翼 (30,40)-(37,32)、(30,40)-(37,47)（实测原生位图翼尖 x 112–114 px、y 98 px 与 143 px，合 QET 37.2、32.1 与 47.3，取 37、32 与 47）；两根引线各长 20 单位：(30,10)-(30,30)、(30,50)-(30,70)；总高 80 单位，总宽 60 单位。尺寸单位为 QET 画布单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为矩形框＋格内左向箭头标记（S00125）＋上下两根引线；QET 适配在两根引线外端各设一端口（1=(30,10) n、2=(30,70) s），导线由对应方向接入。</informations>
   <description>
-    <rect x="10" y="30" width="40" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="22" y1="40" x2="30" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="40" x2="37" y2="32" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="40" x2="37" y2="47" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="10" x2="30" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="50" x2="30" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="30" y="10" orientation="n" uuid="{ba92fb99-95a2-4152-8d89-4e8e1abf3e40}" name="1" type="Generic" />
-    <terminal x="30" y="70" orientation="s" uuid="{89b9577b-fddb-4d5f-a52f-bf997e18aada}" name="2" type="Generic" />
-    <dynamic_text x="35" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{8a7350af-ca30-4ac5-ab25-2528e4dd6f2a}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <rect x="-20" y="-10" width="40" height="20" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-8" y1="0" x2="0" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="0" x2="7" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="0" x2="7" y2="7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-30" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="10" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="0" y="-30" orientation="n" uuid="{ba92fb99-95a2-4152-8d89-4e8e1abf3e40}" name="1" type="Generic" />
+    <terminal x="0" y="30" orientation="s" uuid="{89b9577b-fddb-4d5f-a52f-bf997e18aada}" name="2" type="Generic" />
+    <dynamic_text x="5" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{8a7350af-ca30-4ac5-ab25-2528e4dd6f2a}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

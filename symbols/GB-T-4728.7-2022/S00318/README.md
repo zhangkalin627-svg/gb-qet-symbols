@@ -23,4 +23,4 @@
 
 - 将 S00318.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00318.elmt` SHA256：`19baa7227864dedf9ac77a9c7fb7c54a05fc2afde4344854f71c59199f7fa336`
+- `S00318.elmt` SHA256：`9e40487a564ec181927fced50ed71139bd6a10ab5d383f333773031b154449c0`

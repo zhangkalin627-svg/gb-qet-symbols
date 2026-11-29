@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="60" height="100" hotspot_x="30" hotspot_y="50" type="element" link_type="simple" version="0.100.0">
+<definition width="46" height="84" hotspot_x="23" hotspot_y="42" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{bb860583-47fd-473d-a8a5-34cb98ec75be}" />
   <names>
     <name lang="zh">有热元件的气体放电管</name>
@@ -23,18 +23,18 @@
 端口适配：原文图形为圆内双金属片热元件＋右侧实心圆点的气体放电管，上下引线，无端口标记；QET 适配在上下引线端头各设一端口（n/s，端口 1/2），导线由上下接入。圆、折线、实心圆点不增加电气端口。点阵背景为参考栅格，未绘入元件。坐标说明：几何坐标按原页 300 dpi 实测映射到 QET 单位，未做网格舍入；强制取整会改动已实测的端点和弧径（偏差 ≤0.25 单位），故保留实测值。
 </informations>
   <description>
-    <line x1="30" y1="10" x2="30" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="58" x2="30" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <circle x="9.5" y="29.5" diameter="41" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="19" y1="37.5" x2="23.5" y2="47" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="23.5" y1="47" x2="18.5" y2="50.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="18.5" y1="50.5" x2="21" y2="56" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="21" y1="56" x2="26.5" y2="53" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="26.5" y1="53" x2="30" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <circle x="38.25" y="58.5" diameter="3.5" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
-    <terminal x="30" y="10" orientation="n" uuid="{7007dfb7-9490-4a14-89a4-a472ddd09bac}" name="1" type="Generic" />
-    <terminal x="30" y="90" orientation="s" uuid="{30626cbf-b71f-4674-9792-d234f16a4398}" name="2" type="Generic" />
-    <dynamic_text x="35" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{cc2ffb91-bb85-4a34-9307-7113538154c8}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="0" y1="-40" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="8" x2="0" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <circle x="-20.5" y="-20.5" diameter="41" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-11" y1="-12.5" x2="-6.5" y2="-3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-6.5" y1="-3" x2="-11.5" y2="0.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-11.5" y1="0.5" x2="-9" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-9" y1="6" x2="-3.5" y2="3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-3.5" y1="3" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <circle x="8.25" y="8.5" diameter="3.5" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+    <terminal x="0" y="-40" orientation="n" uuid="{7007dfb7-9490-4a14-89a4-a472ddd09bac}" name="1" type="Generic" />
+    <terminal x="0" y="40" orientation="s" uuid="{30626cbf-b71f-4674-9792-d234f16a4398}" name="2" type="Generic" />
+    <dynamic_text x="5" y="-88" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{cc2ffb91-bb85-4a34-9307-7113538154c8}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

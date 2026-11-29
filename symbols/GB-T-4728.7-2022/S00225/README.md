@@ -24,4 +24,4 @@
 
 - 将 S00225.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00225.elmt` SHA256：`aa7a8a3a52fdc92b6e9f60b705a4704352fa7fa35c6f3d5077233ce5ee4d60da`
+- `S00225.elmt` SHA256：`f61f0e4dcacf6bdc10e75b9d1bd34c58de8a5c1711efb9abcecf9f52e794e1ea`

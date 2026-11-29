@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="80" height="60" hotspot_x="40" hotspot_y="30" type="element" link_type="simple" version="0.100.0">
+<definition width="64" height="44" hotspot_x="32" hotspot_y="22" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{9f8512d7-dc6d-45af-bddf-ac1c417c86a2}" />
   <names>
     <name lang="zh">零电压继电器</name>
@@ -24,9 +24,9 @@
 几何比例（实测，300 dpi 渲染）：矩形框外缘 x675–856、y968–1089 px，边框中心线左 676.5、右 854.5、上 969.5、下 1087.5 px，合 59.3×39.3 单位，取 60×40 单位，边框厚 4 px；框内 U=0：x738–791、y1015–1036 px（53×21 px≈18×7 单位），U x738–756、= x758–773（两横 y1025–1026 与 y1031–1032）、0 x777–791。两侧点阵竖线（x645–649、x882–887 px）为点阵背景，未绘入。QET：矩形 (10,10)-(70,50)；文本 U=0 于 (31,26)，字号 10；定义框 80×60，热点 (40,30)。
 端口适配：原文图形为矩形框＋框内 U=0，无引线、无端口标记；QET 适配不设端口（原图无连接点，增设端口属发明连接点），本件为纯图形符号，可放置于图面，不参与网表接线。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <rect x="10" y="10" width="60" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <text text="U=0" x="31" y="26" size="10" />
-    <dynamic_text x="45" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a42fd1dc-b672-4e22-80b9-1c7778e4960c}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <rect x="-30" y="-20" width="60" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <text text="U=0" x="-9" y="-4" size="10" />
+    <dynamic_text x="5" y="-68" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a42fd1dc-b672-4e22-80b9-1c7778e4960c}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

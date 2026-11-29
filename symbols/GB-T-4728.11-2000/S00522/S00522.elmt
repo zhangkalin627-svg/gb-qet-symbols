@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="152" height="34" hotspot_x="76" hotspot_y="17">
+<definition version="0.100.0" type="element" link_type="terminal" width="153" height="35" hotspot_x="77" hotspot_y="18">
     <uuid uuid="{6be11bf3-2d1f-466e-8b3d-8836250c72b9}"/>
     <names>
         <name lang="zh">带有几路分支的直通段，示出四路分支器，上下各两路</name>
@@ -21,18 +21,18 @@
 几何：主线 x124-571 y90；四圆圆心 x187/293/399/485 y90，直径约 36 px（圆心间距前两档约 106 px，末档约 86 px，扫描页本身不均匀）；上支线 x187/399 y44-72，下支线 x293/485 y108-137；端档 x125/569 y77-103。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <line x1="1" y1="16" x2="150" y2="16" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="1" y1="12" x2="1" y2="21" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="149" y1="12" x2="149" y2="21" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <circle x="16" y="10" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <circle x="51" y="10" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <circle x="87" y="10" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <circle x="115" y="10" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="22" y1="1" x2="22" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="93" y1="2" x2="93" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="57" y1="22" x2="57" y2="32" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="121" y1="22" x2="121" y2="32" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{66183161-009a-4031-ac4b-9fb394723737}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-75" y1="-1" x2="74" y2="-1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-75" y1="-5" x2="-75" y2="4" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="73" y1="-5" x2="73" y2="4" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <circle x="-60" y="-7" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <circle x="-25" y="-7" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <circle x="11" y="-7" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <circle x="39" y="-7" diameter="12" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-54" y1="-16" x2="-54" y2="-7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="17" y1="-15" x2="17" y2="-7" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-19" y1="5" x2="-19" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="45" y1="5" x2="45" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-76" y="-31" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{66183161-009a-4031-ac4b-9fb394723737}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

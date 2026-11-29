@@ -27,4 +27,4 @@
 第二路独立核对未完成；未与 IEC 60617 原库逐项核对；尺寸为 QET 适配值，不宣称标准绝对毫米或公差。
 测试记录见 TEST-S00835.md。
 
-`S00835.elmt` SHA256：`adee70190ee79dc3645cc77cfcd6d60baa4e9673e7f09796f4c67ea1e93cd6f5`（6787 字节）
+`S00835.elmt` SHA256：`2735ffce205cd3facd5c7c5b53425bed97043844bfbbfe169b80e62c3022ecd8`（6784 字节）

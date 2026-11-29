@@ -24,4 +24,4 @@
 ## 未测范围
 
 第二路独立核对未完成；未与 IEC 60617 原库逐项核对；QET 实测与导出见 TEST 记录。
-- `S00363.elmt` SHA256：`fa4c6e30aa824159a1d6e1cc4fc11f2bef41edd1612904f79d3ef1ac78f06346`
+- `S00363.elmt` SHA256：`71859d9bc689be9b42e0b60f4a7746d948d2a180d4d9ec6f8cd1fe2ed6cc8f28`

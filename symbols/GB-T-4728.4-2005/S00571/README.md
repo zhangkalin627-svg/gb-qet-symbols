@@ -23,4 +23,4 @@
 
 - 将 S00571.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.4-2005 历史版符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00571.elmt` SHA256：`1d9909fa3bea250cbe21abf459c3e04371e0c772ebc28c2205dae10a3f753048`
+- `S00571.elmt` SHA256：`2090601bb2e12083b01edbdccfd2ff511021f82be1621872ae7812a558133562`

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="60" height="80" hotspot_x="30" hotspot_y="40" type="element" link_type="simple" version="0.100.0">
+<definition width="21" height="64" hotspot_x="14" hotspot_y="32" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{d54b8732-0e66-4d9c-9eef-30b0a821216c}" />
   <names>
     <name lang="zh">带自动释放功能的负荷隔离开关</name>
@@ -23,15 +23,15 @@
 端口适配：原文图形为上引线＋固定端横杠与空心圆、下方动触刀斜线（带旋转实心方块自动释放限定符）及下引线，无端口标记；QET 适配在上下引线端头各设一端口（n/s，端口 1/2），导线由上下接入。实心方块限定符不增加电气端口。点阵背景为参考栅格，未绘入元件。坐标说明：几何坐标按原页 300 dpi 实测映射到 QET 单位，未做网格舍入；强制取整会改动已实测的端点和弧径（偏差 ≤0.25 单位），故保留实测值。
 </informations>
   <description>
-    <line x1="30" y1="10" x2="30" y2="22" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="26" y1="22" x2="34" y2="22" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <circle x="25.5" y="21.5" diameter="9" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="18" y1="26" x2="30" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="50" x2="30" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <polygon x1="23.8" y1="36.5" x2="26.8" y2="42.6" x3="21.2" y3="45.6" x4="18.2" y4="40.2" closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true" />
-    <terminal x="30" y="10" orientation="n" uuid="{4743c4c0-db43-4077-b4b2-06d34b4a6c7f}" name="1" type="Generic" />
-    <terminal x="30" y="70" orientation="s" uuid="{12cac53a-cb30-4bc8-8283-00da50a24450}" name="2" type="Generic" />
-    <dynamic_text x="35" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2938fd36-2a0d-44e8-99d0-669e1f2c15f2}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="0" y1="-30" x2="0" y2="-18" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-4" y1="-18" x2="4" y2="-18" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <circle x="-4.5" y="-18.5" diameter="9" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-12" y1="-14" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="10" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <polygon x1="-6.2" y1="-3.5" x2="-3.2" y2="2.6" x3="-8.8" y3="5.6" x4="-11.8" y4="0.2" closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="true" />
+    <terminal x="0" y="-30" orientation="n" uuid="{4743c4c0-db43-4077-b4b2-06d34b4a6c7f}" name="1" type="Generic" />
+    <terminal x="0" y="30" orientation="s" uuid="{12cac53a-cb30-4bc8-8283-00da50a24450}" name="2" type="Generic" />
+    <dynamic_text x="5" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2938fd36-2a0d-44e8-99d0-669e1f2c15f2}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

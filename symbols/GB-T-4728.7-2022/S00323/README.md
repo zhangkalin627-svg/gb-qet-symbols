@@ -25,4 +25,4 @@
 
 - 将 S00323.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00323.elmt` SHA256：`755ce13a69b5daf74619c7ccd2430781af639f2646f8b5b33e20a21d9c9f9bac`
+- `S00323.elmt` SHA256：`c28cad9fd1530c34df59fc55f83caeec9fb52ffeed60af652429dd9ad2ff04c6`

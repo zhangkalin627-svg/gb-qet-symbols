@@ -23,4 +23,4 @@
 
 - 将 S00566.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.4-2005 历史版符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00566.elmt` SHA256：`6b1996435d8fc57c151971de0382b0223bdac04971eab6fcda7e7b0709fd5218`
+- `S00566.elmt` SHA256：`8408ef1fc3534c1051f9b86bb49fe8bfb1a491b31e0c1aa6d27eb43a44868153`

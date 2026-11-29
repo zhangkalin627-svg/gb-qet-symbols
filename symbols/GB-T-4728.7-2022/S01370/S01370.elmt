@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="50" height="40" hotspot_x="25" hotspot_y="20" type="element" link_type="simple" version="0.100.0">
+<definition width="54" height="44" hotspot_x="27" hotspot_y="22" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{8efca384-c4d3-4e09-95f7-c06d059b9025}" />
   <names>
     <name lang="zh">带自动释放的启动器</name>
@@ -22,11 +22,11 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.6 px；外框正方形 (0,0)-(40,40)，40×40 单位；框内倒 V 形（等腰三角形）(2,1)-(20,11)-(49,1)，顶点 (20,11)、左右端在框顶缘附近；右上实心黑块 (39,0)-(50,8)，11×8 单位，左缘与外框右缘重合、向框外伸出 10 单位；无引线；总高 40 单位，总宽 50 单位。注：倒 V 形右臂画至 (49,1)、末端被实心黑块覆盖（图面只见右臂至黑块左缘），故描述中黑块须在倒 V 形之后绘制；黑块下缘另有一条竖线为外框右缘 (40,0)-(40,40) 的一部分，非独立图形。尺寸单位为 QET 画布单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为单个正方形框＋框内倒 V 形＋右上实心黑块，无引线；QET 适配不设端口（原文无连接点，不发明端子）。</informations>
   <description>
-    <rect x="0" y="0" width="40" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="2" y1="1" x2="20" y2="11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="20" y1="11" x2="49" y2="1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <rect x="39" y="0" width="11" height="8" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
-    <dynamic_text x="30" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{75e36d3a-7c9d-49df-ba82-26cb118f5053}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <rect x="-25" y="-20" width="40" height="40" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-23" y1="-19" x2="-5" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-5" y1="-9" x2="24" y2="-19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <rect x="14" y="-20" width="11" height="8" rx="0" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+    <dynamic_text x="5" y="-58" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{75e36d3a-7c9d-49df-ba82-26cb118f5053}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

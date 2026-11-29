@@ -22,4 +22,4 @@
 
 - 将 S00234.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00234.elmt` SHA256：`c452bc6a6fb3b282ae2148ba4c9bc36b10069222cf4dc33a0e7b12a3bf6e5784`
+- `S00234.elmt` SHA256：`617d9915db833514e6b9c7252527a345caf67a64a19897aa61f244d9c2acc13d`

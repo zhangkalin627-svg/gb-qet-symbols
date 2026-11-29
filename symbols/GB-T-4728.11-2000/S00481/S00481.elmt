@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="46" height="18" hotspot_x="23" hotspot_y="9">
+<definition version="0.100.0" type="element" link_type="terminal" width="48" height="19" hotspot_x="24" hotspot_y="9">
     <uuid uuid="{02848a5e-5065-4d0f-83f1-72acb55503b0}"/>
     <names>
         <name lang="zh">照明引出线位置</name>
@@ -20,10 +20,10 @@
 几何：水平线 (280,394) 于 y48，线长约 114 px；右端 X 对角线 (367,28)-(412,72)，中心 (390,49)，半边约 22 px；外框 135x47 px。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <line x1="1" y1="9" x2="38" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="30" y1="2" x2="45" y2="17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="45" y1="2" x2="30" y2="17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{fa7790f1-9c3f-4c9f-ac32-80f9ef483787}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-22" y1="0" x2="15" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="7" y1="-7" x2="22" y2="8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="22" y1="-7" x2="7" y2="8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-23" y="-23" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{fa7790f1-9c3f-4c9f-ac32-80f9ef483787}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

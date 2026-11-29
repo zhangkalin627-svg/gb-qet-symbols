@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="30" height="30" hotspot_x="15" hotspot_y="15" type="element" link_type="simple" version="0.100.0">
+<definition width="14" height="14" hotspot_x="2" hotspot_y="2" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{9486879b-d728-4157-9856-1e1a6059146a}" />
   <names>
     <name lang="zh">两相绕组</name><name lang="en">Two-phase winding</name></names>
@@ -15,11 +15,11 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29–31 px；L 形：竖线长 32 px、横线长 34 px，均约 1 网格距（实测较 10 单位长约 1 单位，为线端量测余量，取 10 单位）；拐角位于点阵列 3、行 3。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为 L 形折线（竖线下接右向横线），无端口标记；QET 适配在竖线上端与横线右端各设一端口（端口 1 朝北、2 朝东），导线由相应方向接入。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="10" y1="10" x2="10" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="20" x2="20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="10" y="10" orientation="n" uuid="{408fc2b2-98a1-4714-9f50-1c07eb342987}" name="1" type="Generic" />
-    <terminal x="20" y="20" orientation="e" uuid="{f8a5b716-c2a0-4eca-9c94-6808f7ca72c9}" name="2" type="Generic" />
-    <dynamic_text x="20" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{1cf3f6bf-f9c5-4ed7-9e1c-df77a5754233}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="0" y1="0" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="10" x2="10" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="0" y="0" orientation="n" uuid="{408fc2b2-98a1-4714-9f50-1c07eb342987}" name="1" type="Generic" />
+    <terminal x="10" y="10" orientation="e" uuid="{f8a5b716-c2a0-4eca-9c94-6808f7ca72c9}" name="2" type="Generic" />
+    <dynamic_text x="10" y="-48" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{1cf3f6bf-f9c5-4ed7-9e1c-df77a5754233}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

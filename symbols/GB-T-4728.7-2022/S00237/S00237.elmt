@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="33" height="80" hotspot_x="17" hotspot_y="40" type="element" link_type="slave" version="0.100.0">
+<definition width="17" height="64" hotspot_x="13" hotspot_y="32" type="element" link_type="slave" version="0.100.0">
   <uuid uuid="{77f2e6ac-1b5e-47e7-b6b4-076bf326f4b2}" />
   <names>
     <name lang="zh">释放时的过渡动合触点</name>
@@ -25,13 +25,13 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.6 px；竖线 x=90（QET 21），y 31–92（QET 10–30）；右单侧箭羽 (98,75)–(90,92)（QET (23,25)–(21,30)，仅右侧一羽，箭头向下）；斜臂 (58,83)–(90,150)（QET (10,27)–(21,50)，斜率 1/2）；下竖线 x=90（QET 21），y 150–210（QET 50–70）。QET 比例：1 点阵距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为一根带右单侧箭羽的竖线＋一斜臂＋一下端竖线，无端口标记、无接点圆点；QET 适配在竖线顶端设一端口（1=(21,10) n），在下端竖线底端设一端口（2=(21,70) s），导线由对应方向接入。箭羽仅右侧一羽（与 S00236 左单侧、S00238 双侧相区别），已按原页实测绘制。</informations>
   <description>
-    <line x1="21" y1="10" x2="21" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="23" y1="25" x2="21" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="27" x2="21" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="21" y1="50" x2="21" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="21" y="10" orientation="n" uuid="{31dbcfda-2a9d-4736-bfe0-20f8431f0cf5}" name="1" type="Generic" />
-    <terminal x="21" y="70" orientation="s" uuid="{17c8cdcd-bd1a-4edc-b403-a0b1f5d1e86c}" name="2" type="Generic" />
-    <dynamic_text x="22" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{8cd80d61-47c4-47da-b589-159ae313ba2b}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="0" y1="-30" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="2" y1="-15" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-11" y1="-13" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="10" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="0" y="-30" orientation="n" uuid="{31dbcfda-2a9d-4736-bfe0-20f8431f0cf5}" name="1" type="Generic" />
+    <terminal x="0" y="30" orientation="s" uuid="{17c8cdcd-bd1a-4edc-b403-a0b1f5d1e86c}" name="2" type="Generic" />
+    <dynamic_text x="1" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{8cd80d61-47c4-47da-b589-159ae313ba2b}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

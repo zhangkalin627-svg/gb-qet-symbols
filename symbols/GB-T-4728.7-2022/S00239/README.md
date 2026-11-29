@@ -25,4 +25,4 @@
 
 - 将 S00239.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00239.elmt` SHA256：`c7bd4e9fd26048d03b83a2d936b09624b025989fe767337b9139c7736e567091`
+- `S00239.elmt` SHA256：`3acb5d3df2638d7d123fbfa6a4e8449788b4cc01688a25fc7ba4b2f22fd51da3`

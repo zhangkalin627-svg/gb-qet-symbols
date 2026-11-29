@@ -8,7 +8,7 @@ AI协助制作的独立重画件。制作：Muse；独立复核另行执行。�
 - 变体：示例（原页说明“示例：镁保护阳极”；保护阳极本体见 11-04-08；“Mg”标注见待核限制）
 - 复核原件：PDF第11页（印刷第5页）；PDF SHA256：`fdb46c41061812b26638da5edf03b18664b1120cb952396ceb7ad3e871982ffa`。
 - 本目录仅提供重画符号与说明，不提供标准原文或原页截图。
-- `S00427.elmt` SHA256：`81f91ed88d8368fac166d0ca57cccf14bb1459461bcbcdcd015fe07c8055748f`；definition UUID `{670904c7-95dd-4f85-aa81-18a82ddb19c7}`；版本 0.100.0。
+- `S00427.elmt` SHA256：`f01aa495eae6fb0dc80143af17719d2da1afb0d1424f6dd8082ddee7c0c9f769`；definition UUID `{670904c7-95dd-4f85-aa81-18a82ddb19c7}`；版本 0.100.0。
 
 ## 原页图形与QET适配
 

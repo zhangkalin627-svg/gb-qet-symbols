@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="160" height="140" hotspot_x="80" hotspot_y="70" type="element" link_type="simple" version="0.100.0">
+<definition width="144" height="124" hotspot_x="72" hotspot_y="62" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{d28daea3-826d-4003-b977-e862ccb7f9c5}" />
   <names>
     <name lang="zh">复合开关，薄片式</name>
@@ -23,27 +23,27 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.6 px；整体沿 x 平移 +10；矩形框 (30,30)-(130,110)，100×80 单位；六根端子引线各长 20 单位：A (50,10)-(50,30)、B (110,10)-(110,30) 顶端，C (70,110)-(70,130) 底端，D (10,70)-(30,70) 左端（实测左端在原生图像边缘，取 Qx≈0，长 20，与其余五根一致），E (130,50)-(150,50)、F (130,90)-(150,90) 右端；内字形与 S00280 同式、平移 (+20,+20)：横线 (50,75)-(110,75)，上竖 (60,44)-(60,60)（实测 43.7–60.0），下竖 (60,64)-(60,80)（实测 64.0–79.9），L 形下折 (50,75)-(50,95)（实测 74.8–94.8）；总高 140 单位 = 14 网格距，总宽 160 单位 = 16 网格距。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为矩形框＋六根端子引线＋内字形的薄片式复合开关，无端口标记；QET 适配在六根引线外端各设一端口（A=1、B=2 顶端 n，C=3 底端 s，D=4 左端 w，E=5、F=6 右端 e），导线由对应方向接入。字母 A–F 与“18”字符按备注不属于符号，未绘入；端口按字母顺序编号 1–6。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="30" y1="30" x2="130" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="130" y1="30" x2="130" y2="110" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="130" y1="110" x2="30" y2="110" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="110" x2="30" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="50" y1="10" x2="50" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="110" y1="10" x2="110" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="70" y1="110" x2="70" y2="130" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="70" x2="30" y2="70" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="130" y1="50" x2="150" y2="50" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="130" y1="90" x2="150" y2="90" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="50" y1="75" x2="110" y2="75" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="60" y1="44" x2="60" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="60" y1="64" x2="60" y2="80" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="50" y1="75" x2="50" y2="95" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="50" y="10" orientation="n" uuid="{fe19be7c-1dfc-42ba-91dc-d4f055cc299b}" name="1" type="Generic" />
-    <terminal x="110" y="10" orientation="n" uuid="{976c3979-06f5-4024-914c-04f7e1e5b943}" name="2" type="Generic" />
-    <terminal x="70" y="130" orientation="s" uuid="{76035b16-661f-42e8-86ab-8f3e70d5827b}" name="3" type="Generic" />
-    <terminal x="10" y="70" orientation="w" uuid="{901f4875-230b-453d-a2ea-1dbd93c61b69}" name="4" type="Generic" />
-    <terminal x="150" y="50" orientation="e" uuid="{e5fbbc4f-3ab8-40ab-8374-f27ef7593cd9}" name="5" type="Generic" />
-    <terminal x="150" y="90" orientation="e" uuid="{0680ae33-b631-4571-a0f1-85222fd1e407}" name="6" type="Generic" />
-    <dynamic_text x="85" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{7a2b05a2-338b-432a-a3ff-8012bd5cd46b}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="-50" y1="-40" x2="50" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="50" y1="-40" x2="50" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="50" y1="40" x2="-50" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-50" y1="40" x2="-50" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-30" y1="-60" x2="-30" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="30" y1="-60" x2="30" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-10" y1="40" x2="-10" y2="60" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-70" y1="0" x2="-50" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="50" y1="-20" x2="70" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="50" y1="20" x2="70" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-30" y1="5" x2="30" y2="5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-20" y1="-26" x2="-20" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-20" y1="-6" x2="-20" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-30" y1="5" x2="-30" y2="25" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-30" y="-60" orientation="n" uuid="{fe19be7c-1dfc-42ba-91dc-d4f055cc299b}" name="1" type="Generic" />
+    <terminal x="30" y="-60" orientation="n" uuid="{976c3979-06f5-4024-914c-04f7e1e5b943}" name="2" type="Generic" />
+    <terminal x="-10" y="60" orientation="s" uuid="{76035b16-661f-42e8-86ab-8f3e70d5827b}" name="3" type="Generic" />
+    <terminal x="-70" y="0" orientation="w" uuid="{901f4875-230b-453d-a2ea-1dbd93c61b69}" name="4" type="Generic" />
+    <terminal x="70" y="-20" orientation="e" uuid="{e5fbbc4f-3ab8-40ab-8374-f27ef7593cd9}" name="5" type="Generic" />
+    <terminal x="70" y="20" orientation="e" uuid="{0680ae33-b631-4571-a0f1-85222fd1e407}" name="6" type="Generic" />
+    <dynamic_text x="5" y="-108" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{7a2b05a2-338b-432a-a3ff-8012bd5cd46b}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

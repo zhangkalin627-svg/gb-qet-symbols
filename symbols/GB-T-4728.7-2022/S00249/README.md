@@ -8,7 +8,7 @@
 - 名称：自动返回的动合触点 / Make contact, automatic return
 - 标识：S00249；发布号 07-06-01；状态：废除———仅供参考；发布日期：2001-07-01
 - 来源 PDF：GB-T_4728.7-2022.pdf（SHA256：e88149f955f677b79644046c3056ad8b297dcdea5dde4bf69862b6e89a1f5fd9）；印刷页 80；PDF 页 86
-- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：ee6da40711bebcfc5bec0960d287086726b0fb386bf0d5f3721321b5cc33e605；QET 0.90 实测
+- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：e2bc26bdd7cbafedfe2dd68871c5b022dabdd3ff463ef1822e7f24379ed5c59f；QET 0.90 实测
 - 仓库类别：symbols/GB-T-4728.7-2022/S00249/S00249.elmt
 
 ## 原页图形与 QET 适配
@@ -30,4 +30,4 @@
 
 将 `S00249.elmt` 放入 QET 元件库的 `symbols/GB-T-4728.7-2022/S00249/`，在 QET 中打开即可使用。
 
-`S00249.elmt` SHA256：`ee6da40711bebcfc5bec0960d287086726b0fb386bf0d5f3721321b5cc33e605`（3957 字节）
+`S00249.elmt` SHA256：`e2bc26bdd7cbafedfe2dd68871c5b022dabdd3ff463ef1822e7f24379ed5c59f`（4091 字节）

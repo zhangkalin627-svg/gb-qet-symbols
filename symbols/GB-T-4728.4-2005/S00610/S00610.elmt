@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="59" height="40" hotspot_x="30" hotspot_y="20">
+<definition version="0.100.0" type="element" link_type="terminal" width="63" height="44" hotspot_x="32" hotspot_y="22">
     <uuid uuid="{4d9bfbd5-186a-4052-a507-8b8148149bf8}"/>
     <names>
         <name lang="zh">同轴延迟线</name>
@@ -21,18 +21,18 @@
 几何：框 40×40；内条 (14,10)-(45,10)，端刻±4.5；小圆 Ø7（心 29,20）套于横导线；圆下短横 (23,23.5)-(35,23.5)；导线 (0,20)-(59,20) 穿框；元件 59×40。
 端口适配：端口 1(0,20)w、2(59,20)e（导线两端）。</informations>
     <description>
-        <rect x="9" y="0" width="40" height="40" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="14" y1="10" x2="45" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="14" y1="5.5" x2="14" y2="14.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="45" y1="5.5" x2="45" y2="14.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <ellipse x="25.5" y="16.5" width="7" height="7" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="23" y1="23.5" x2="35" y2="23.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="0" y1="20" x2="59" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2d2a2348-6663-4907-86ff-b1589077ff1c}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <rect x="-21" y="-20" width="40" height="40" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-16" y1="-10" x2="15" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-16" y1="-14.5" x2="-16" y2="-5.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="15" y1="-14.5" x2="15" y2="-5.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <ellipse x="-4.5" y="-3.5" width="7" height="7" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-7" y1="3.5" x2="5" y2="3.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-30" y1="0" x2="29" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-30" y="-34" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2d2a2348-6663-4907-86ff-b1589077ff1c}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
-        <terminal uuid="{5d52b8e2-b685-4a3b-b519-d4357fee9868}" name="1" x="0" y="20" orientation="w" type="Generic"/>
-        <terminal uuid="{57589af9-ec02-4952-9bf2-896174bc1b0f}" name="2" x="59" y="20" orientation="e" type="Generic"/>
+        <terminal uuid="{5d52b8e2-b685-4a3b-b519-d4357fee9868}" name="1" x="-30" y="0" orientation="w" type="Generic"/>
+        <terminal uuid="{57589af9-ec02-4952-9bf2-896174bc1b0f}" name="2" x="29" y="0" orientation="e" type="Generic"/>
     </description>
 </definition>

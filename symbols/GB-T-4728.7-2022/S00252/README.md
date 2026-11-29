@@ -8,7 +8,7 @@
 - 名称：一边有自动返回，另一边无自动返回的中间断开的转换触点 / Change-over contact with off-position, automatic return and stay put
 - 标识：S00252；发布号 07-06-04；状态：废除———仅供参考；发布日期：2001-07-01
 - 来源 PDF：GB-T_4728.7-2022.pdf（SHA256：e88149f955f677b79644046c3056ad8b297dcdea5dde4bf69862b6e89a1f5fd9）；印刷页 82；PDF 页 88
-- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：a2b3d96a8300003e757ef43be7a4349acda89cfc530279886c08ee09a419c0e4；QET 0.90 实测
+- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：cefcb30d8dc8cf3710d1329f6418d229fc015543f7b4b6ad33bc941b4e86b574；QET 0.90 实测
 - 仓库类别：symbols/GB-T-4728.7-2022/S00252/S00252.elmt
 
 ## 原页图形与 QET 适配
@@ -30,4 +30,4 @@
 
 将 `S00252.elmt` 放入 QET 元件库的 `symbols/GB-T-4728.7-2022/S00252/`，在 QET 中打开即可使用。
 
-`S00252.elmt` SHA256：`a2b3d96a8300003e757ef43be7a4349acda89cfc530279886c08ee09a419c0e4`（5244 字节）
+`S00252.elmt` SHA256：`cefcb30d8dc8cf3710d1329f6418d229fc015543f7b4b6ad33bc941b4e86b574`（5398 字节）

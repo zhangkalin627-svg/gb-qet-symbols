@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="21" height="21" hotspot_x="10" hotspot_y="10">
+<definition version="0.100.0" type="element" link_type="terminal" width="24" height="24" hotspot_x="12" hotspot_y="12">
     <uuid uuid="{4d36ea76-c645-461d-923c-a8e9e32c67dc}"/>
     <names>
         <name lang="zh">线路集中器</name>
@@ -21,10 +21,10 @@
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。
 第 4 章“其他”。本件为一般符号 11-04-04，示例 11-04-05（电线杆上的线路集中器）不在本件内。</informations>
     <description>
-        <circle x="0" y="0" diameter="20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="10" y1="5" x2="10" y2="16" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="5" y1="10" x2="16" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{9c6cf549-173b-4142-8dea-5af32174d519}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <circle x="-10" y="-10" diameter="20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="0" y1="-5" x2="0" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-5" y1="0" x2="6" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-10" y="-24" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{9c6cf549-173b-4142-8dea-5af32174d519}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

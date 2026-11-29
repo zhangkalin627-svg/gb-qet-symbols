@@ -22,4 +22,4 @@
 
 - 将 S01373.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S01373.elmt` SHA256：`c1265a1e565de64977871c884641b65e350559b86ff8c5bd07f721e353e4dcf0`
+- `S01373.elmt` SHA256：`2fd9808bfae47ab014e335ff1d696b29ee5a8d2663529e6a80f9f423539f8c55`

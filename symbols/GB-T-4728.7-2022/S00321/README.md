@@ -24,4 +24,4 @@
 
 - 将 S00321.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00321.elmt` SHA256：`a6ce35263e0a2e9a1223370e0374a639403fbfc83dbe7c46eb8e1b1fa38c139f`
+- `S00321.elmt` SHA256：`ecc0e97380b67ad38e050fe86ad7e4c914caec32b6483bf9583cee44ad796ce7`

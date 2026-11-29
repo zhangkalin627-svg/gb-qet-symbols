@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="20" height="10" hotspot_x="10" hotspot_y="5" type="element" link_type="simple" version="0.100.0">
+<definition width="24" height="14" hotspot_x="12" hotspot_y="7" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{69eb8c0c-6bda-41d7-9086-ae84d5fc456d}" />
   <names>
     <name lang="zh">电机绕组(区别换向或补偿功能)</name>
@@ -22,11 +22,11 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.5 px（1 点阵距 = 10 QET 单位）；点阵间距约 29.5 px；两拱：拱顶 y 47 px，拱脚 x 32、62、92 px，基线 y 62 px（点阵行）；每拱宽 30 px、高 15 px。QET 落位（基线中点为原点）：两上半圆 R 5 单位，圆心 (-5,0)、(5,0)，端点 (-10,0)、(0,0)、(10,0)。
 端口适配：原文图形为两连拱（半圆形绕组线），两自由端在基线两端；QET 适配在两端各设一端口（1=左端 s、2=右端 s，弧端切线竖直向下）。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <arc x="0" y="0" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="10" y="0" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="0" y="5" orientation="s" uuid="{38b4adb8-ccb6-4ab8-bf50-2d4002bef415}" name="1" type="Generic" />
-    <terminal x="20" y="5" orientation="s" uuid="{392da765-93c2-4c3b-bd23-b74b4f40257a}" name="2" type="Generic" />
-    <dynamic_text x="10" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a5563212-0257-4f4c-be92-701708eb53fe}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <arc x="-10" y="-5" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="0" y="-5" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-10" y="0" orientation="s" uuid="{38b4adb8-ccb6-4ab8-bf50-2d4002bef415}" name="1" type="Generic" />
+    <terminal x="10" y="0" orientation="s" uuid="{392da765-93c2-4c3b-bd23-b74b4f40257a}" name="2" type="Generic" />
+    <dynamic_text x="0" y="-43" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a5563212-0257-4f4c-be92-701708eb53fe}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

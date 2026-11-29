@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="30" height="30" hotspot_x="15" hotspot_y="15">
+<definition version="0.100.0" type="element" link_type="terminal" width="26" height="25" hotspot_x="13" hotspot_y="12">
     <uuid uuid="{3345e7bb-b418-4ac1-b0ae-836f94c9923e}"/>
     <names>
         <name lang="zh">灯</name>
@@ -20,10 +20,10 @@
 几何：圆直径约 64x61 px，圆心 (349,80)；交叉对角线连圆框角 (317,50)-(380,110)；外框 64x61 px。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <ellipse x="5" y="5" width="21" height="21" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="4" y1="5" x2="26" y2="25" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="26" y1="5" x2="4" y2="25" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{3a53b80a-d8cf-47e2-a0ca-0461dc213602}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <ellipse x="-10" y="-10" width="21" height="21" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-11" y1="-10" x2="11" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="11" y1="-10" x2="-11" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-15" y="-29" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{3a53b80a-d8cf-47e2-a0ca-0461dc213602}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

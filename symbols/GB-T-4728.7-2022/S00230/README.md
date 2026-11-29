@@ -22,4 +22,4 @@
 
 - 将 S00230.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00230.elmt` SHA256：`434a942e752787b2e070d9055da87cedfaf90d698536da5576b8525a1c8d43c3`
+- `S00230.elmt` SHA256：`e4cb0a3a980e64acb51b03ccb7f965bb7e991f32913aa0e39a96bf0e6caddce8`

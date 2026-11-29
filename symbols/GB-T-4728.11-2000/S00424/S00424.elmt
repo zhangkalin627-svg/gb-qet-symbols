@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="19" height="12" hotspot_x="10" hotspot_y="6">
+<definition version="0.100.0" type="element" link_type="terminal" width="24" height="24" hotspot_x="13" hotspot_y="12">
     <uuid uuid="{8ea0b3a1-27cc-47f5-9788-aa9640691a37}"/>
     <names>
         <name lang="zh">防电缆蠕动装置</name>
@@ -21,10 +21,10 @@
 几何：横线长 19（实测约 58 px，x 957–1015，y 约 2114）；竖线长 12（实测约 36 px，x 约 972，y 2096–2132）；右凸浅弧弦长 12（实测约 35 px，x 约 1009–1015，y 2097–2132），弧顶至弦约 2 单位（实测约 6 px）。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。该符号应标在入口“蠕动”侧（原页说明），本件只含符号图形。</informations>
     <description>
-        <line x1="5" y1="0" x2="5" y2="12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="0" y1="6" x2="19" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <arc x="-1" y="-4" width="20" height="20" start="323" angle="74" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{d0d0339f-62a5-408f-8fc2-357d41769251}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-5" y1="-6" x2="-5" y2="6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-10" y1="0" x2="9" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <arc x="-11" y="-10" width="20" height="20" start="323" angle="74" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-10" y="-20" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{d0d0339f-62a5-408f-8fc2-357d41769251}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

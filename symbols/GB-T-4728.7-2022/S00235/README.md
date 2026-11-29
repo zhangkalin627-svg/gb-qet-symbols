@@ -24,4 +24,4 @@
 
 - 将 S00235.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00235.elmt` SHA256：`f190fdf589facbb2754cb2765fa4941945290fc87ebea0cae9cafeb15fdc0cbe`
+- `S00235.elmt` SHA256：`8e82c96aaec989d834305752f2d67b5a4e9e8b22ff7eed8bbd0e1dee3daa1a6e`

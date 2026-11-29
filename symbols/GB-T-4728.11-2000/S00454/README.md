@@ -8,7 +8,7 @@ AI协助制作的独立重画件。制作：Muse；独立复核另行执行。�
 - 变体：无变体：原页说明栏“连接盒／接线盒”，本件按圆圈加中心实心圆点绘制。
 - 复核原件：PDF第15页（印刷第9页）；PDF SHA256：`fdb46c41061812b26638da5edf03b18664b1120cb952396ceb7ad3e871982ffa`。
 - 本目录仅提供重画符号与说明，不提供标准原文或原页截图。
-- `S00454.elmt` SHA256：`4f4b0245806f7fc164eff211bdc0f5549f66d74683d6d6727f60a684f31dfa71`；definition UUID `{b9edcfda-fc40-4c2b-a43e-d94cf88a15e2}`；版本 0.100.0。
+- `S00454.elmt` SHA256：`18c28972af9eef9d7286afa369a2403d076d21570a0701c119d3946a967a9740`；definition UUID `{b9edcfda-fc40-4c2b-a43e-d94cf88a15e2}`；版本 0.100.0。
 
 ## 原页图形与QET适配
 

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="60" height="80" hotspot_x="30" hotspot_y="40" type="element" link_type="simple" version="0.100.0">
+<definition width="44" height="65" hotspot_x="22" hotspot_y="32" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{a4f92d5c-1c06-4079-a484-9df453512c71}" />
   <names>
     <name lang="zh">保护用充气放电管</name>
@@ -23,15 +23,15 @@
 实测几何（300 dpi 原页量取）：点阵间距约 29.6 px；圆 (10.5,20.5,39,39)，中心 (30,40)、半径 19.5；竖线分两段：上段 (30,10)-(30,38)、下段 (30,42)-(30,70.5)，两箭头之间有断口（38-42）；向下实心三角 (27.5,32),(32,32),(30,38)，向上实心三角 (30,42),(27.5,49),(32,49)；实心圆点中心 (40,44.5)、直径 3.5。定义框 60x80，热点 (30,40)。
 端口适配：原文图形为圆＋竖线＋双向箭头＋圆点；QET 适配在竖线两端各设一端口（1=(30,10) n、2=(30,70.5) s），导线由对应方向接入；圆点无端口（标记，非接点）。端口按从上到下顺序编号 1-2。</informations>
   <description>
-    <ellipse x="10.5" y="20.5" width="39" height="39" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="10" x2="30" y2="38" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="30" y1="42" x2="30" y2="70.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <polygon x1="27.5" y1="32" x2="32" y2="32" x3="30" y3="38" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
-    <polygon x1="30" y1="42" x2="27.5" y2="49" x3="32" y3="49" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
-    <ellipse x="38" y="43" width="3.5" height="3.5" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
-    <terminal x="30" y="10" orientation="n" uuid="{3a0dfaae-c152-4c2b-a81a-f1f74e4ed840}" name="1" type="Generic" />
-    <terminal x="30" y="70.5" orientation="s" uuid="{400a918b-c79e-477a-a0f1-b99d42d8ab4b}" name="2" type="Generic" />
-    <dynamic_text x="35" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{5b9d9230-99d3-4af1-b4ed-f39e4f4397ae}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <ellipse x="-19.5" y="-19.5" width="39" height="39" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-30" x2="0" y2="-2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="2" x2="0" y2="30.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <polygon x1="-2.5" y1="-8" x2="2" y2="-8" x3="0" y3="-2" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+    <polygon x1="0" y1="2" x2="-2.5" y2="9" x3="2" y3="9" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+    <ellipse x="8" y="3" width="3.5" height="3.5" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+    <terminal x="0" y="-30" orientation="n" uuid="{3a0dfaae-c152-4c2b-a81a-f1f74e4ed840}" name="1" type="Generic" />
+    <terminal x="0" y="30.5" orientation="s" uuid="{400a918b-c79e-477a-a0f1-b99d42d8ab4b}" name="2" type="Generic" />
+    <dynamic_text x="5" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{5b9d9230-99d3-4af1-b4ed-f39e4f4397ae}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

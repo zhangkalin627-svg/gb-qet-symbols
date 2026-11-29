@@ -6,7 +6,7 @@
 - 名称：延时动合触点 / Make contact, delayed
 - 标识：S00247；发布号 07-05-05；状态：标准；发布日期：2001-07-01
 - 来源 PDF：GB-T_4728.7-2022.pdf（SHA256：e88149f955f677b79644046c3056ad8b297dcdea5dde4bf69862b6e89a1f5fd9）；印刷页 13；PDF 页 19
-- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：2021cbe769dab1fc8a40ce3bab8fd1cd1766244fe1d5cfb7a8aaedeecaefbe2d；QET 0.90 实测
+- 本件制作者：Muse；日期：2026-11-18；.elmt SHA256：808d93c12d18da2bd5dd7804cdc7fa71095aada78edb976e0c338b2fab3d4146；QET 0.90 实测
 - 仓库类别：symbols/GB-T-4728.7-2022/S00247/S00247.elmt
 
 ## 原页图形与 QET 适配
@@ -27,4 +27,4 @@
 
 将 `S00247.elmt` 放入 QET 元件库的 `symbols/GB-T-4728.7-2022/S00247/`，在 QET 中打开即可使用。
 
-`S00247.elmt` SHA256：`2021cbe769dab1fc8a40ce3bab8fd1cd1766244fe1d5cfb7a8aaedeecaefbe2d`（4445 字节）
+`S00247.elmt` SHA256：`808d93c12d18da2bd5dd7804cdc7fa71095aada78edb976e0c338b2fab3d4146`（4583 字节）

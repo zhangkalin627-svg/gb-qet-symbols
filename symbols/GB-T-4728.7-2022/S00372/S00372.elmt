@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<definition width="80" height="80" hotspot_x="40" hotspot_y="40" type="element" link_type="simple" version="0.100.0">
+<definition width="25" height="64" hotspot_x="18" hotspot_y="42" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{5953739b-1624-4098-bb16-e93b7f2a5eed}" />
   <names>
     <name lang="zh">双火花间隙</name>
@@ -21,14 +21,14 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.6 px；竖线 x 61..62 px，y 2..85 与 97..179 px；上三角底 y 65 px（x 56..68 px），尖 y 85 px；下三角尖 y 97 px，底 y 116 px（x 55..68 px）；两尖间距 12 px；横线 y 90..92 px，x 17..77 px。QET 落位：竖线 (40,0)-(40,27.5)、(40,32)-(40,59.5)；上三角 (38,21)、(42,21)、(40,27.5)；下三角 (40,32)、(38,38)、(42,38)；横线 (24.5,29.5)-(45,29.5)。
 端口适配：原文图形为竖线穿两实心三角（尖相对）加一根横穿间隙的横线；QET 适配在竖线两端各设一端口（1=(40,0) n、2=(40,59.5) s）；三角与横线不设端口。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="40" y1="0" x2="40" y2="27.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="40" y1="32" x2="40" y2="59.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <polygon x1="38" y1="21" x2="42" y2="21" x3="40" y3="27.5" closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
-    <polygon x1="40" y1="32" x2="38" y2="38" x3="42" y3="38" closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
-    <line x1="24.5" y1="29.5" x2="45" y2="29.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="40" y="0" orientation="n" uuid="{566619fd-17b0-4c2d-a257-16217c1459fa}" name="1" type="Generic" />
-    <terminal x="40" y="59.5" orientation="s" uuid="{d12bf309-ae53-483e-ac10-2120a9ca6501}" name="2" type="Generic" />
-    <dynamic_text x="40" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{ce67b62f-0c76-4f5f-b5e9-9cc38d0efdf1}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="0" y1="-40" x2="0" y2="-12.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-8" x2="0" y2="19.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <polygon x1="-2" y1="-19" x2="2" y2="-19" x3="0" y3="-12.5" closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+    <polygon x1="0" y1="-8" x2="-2" y2="-2" x3="2" y3="-2" closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" />
+    <line x1="-15.5" y1="-10.5" x2="5" y2="-10.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="0" y="-40" orientation="n" uuid="{566619fd-17b0-4c2d-a257-16217c1459fa}" name="1" type="Generic" />
+    <terminal x="0" y="19.5" orientation="s" uuid="{d12bf309-ae53-483e-ac10-2120a9ca6501}" name="2" type="Generic" />
+    <dynamic_text x="0" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{ce67b62f-0c76-4f5f-b5e9-9cc38d0efdf1}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

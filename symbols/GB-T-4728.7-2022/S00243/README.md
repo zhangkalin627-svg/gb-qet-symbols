@@ -26,4 +26,4 @@
 
 - 将 S00243.elmt 放入 QET 元件库对应目录即可使用；本件为 GB/T 4728.7-2022 符号的 QET 重画件，不含标准原文；MIT 许可（见 LICENSE）
 
-- `S00243.elmt` SHA256：`55a4abd9a1d6077c9099126df6cc3b391689e6e05489be3fcbc8abb224724eee`
+- `S00243.elmt` SHA256：`392c2aa64e851277ba4b4d20f5a8b4c0f8d9d69078217a924063c13f27729fe6`

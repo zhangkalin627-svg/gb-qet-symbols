@@ -1,4 +1,4 @@
-<definition width="204" link_type="simple" version="0.5" hotspot_x="102" height="136" hotspot_y="68" type="element">
+<definition width="122" link_type="simple" version="0.5" hotspot_x="60" height="84" hotspot_y="42" type="element">
     <uuid uuid="{30bea718-eea6-45b6-9554-d41a161160d8}"/>
     <names>
         <name lang="zh">导线的双T连接（形式1）</name>
@@ -6,11 +6,15 @@
     </names>
     <informations>GB/T 4728.3-2005 | 03-02-06 | p8-p9 / PDF 12 | 练习件(公开标准) | 来源 GB-T-4728.3-2005.pdf SHA-256 fef755f2984a01889dfd6ad2c417751e52a1b1d99f863596dc546dd7107a7b9d | 作者 Hermes | 2026-11-14 | v2 修订(2026-11-14): 支线对称化+长度按600dpi原图复测 | 测量: 格距59.5px(600dpi) 横干364px=6.12格, 上支距左端2.08格长2.02格, 下支距右端2.04格长1.98格 | 取整: 横干6格, 支线2格/4格, 各长2格 | 尺寸单位=QET画布单位(整数); 标准未给绝对mm尺寸, 不可认定1:1 | 旧版=238单位(7格)不对称, 见 50-v2 | 2026-11-17 改正：已撤回的单位换算说明已删除（卡林 16:58 决定）。</informations>
     <description>
-        <line x1="0" y1="68" x2="204" y2="68" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="68" y1="68" x2="68" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="136" y1="68" x2="136" y2="136" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <terminal uuid="{5cbc0fb2-d908-43b8-ac54-4a5fa314f7c8}" name="1" x="68" y="0" orientation="n" type="Generic"/><terminal uuid="{3980e3a9-7935-4f8a-84ce-a0d02f232b89}" name="2" x="0" y="68" orientation="w" type="Generic"/>
-        <terminal uuid="{809a772f-e35d-4cd3-89db-634ac2dc6772}" name="3" x="204" y="68" orientation="e" type="Generic"/>
-        <terminal uuid="{969f8a29-d6f9-4bf4-8292-01c5ce5bd319}" name="4" x="136" y="136" orientation="s" type="Generic"/>
-    </description>
+        <line x1="-60" y1="0" x2="60" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-20" y1="0" x2="-20" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="20" y1="0" x2="20" y2="40" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <terminal uuid="{5cbc0fb2-d908-43b8-ac54-4a5fa314f7c8}" name="1" x="-20" y="-40" orientation="n" type="Generic"/><terminal uuid="{3980e3a9-7935-4f8a-84ce-a0d02f232b89}" name="2" x="-60" y="0" orientation="w" type="Generic"/>
+        <terminal uuid="{809a772f-e35d-4cd3-89db-634ac2dc6772}" name="3" x="60" y="0" orientation="e" type="Generic"/>
+        <terminal uuid="{969f8a29-d6f9-4bf4-8292-01c5ce5bd319}" name="4" x="20" y="40" orientation="s" type="Generic"/>
+        <dynamic_text x="0" y="-56" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{4fa0b0f3-10d2-4b87-9643-2eb40cf126b1}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+      <text />
+      <info_name>label</info_name>
+    </dynamic_text>
+  </description>
 </definition>

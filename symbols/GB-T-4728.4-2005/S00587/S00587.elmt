@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="66" height="54" hotspot_x="33" hotspot_y="27" type="element" link_type="simple" version="0.100.0">
+<definition width="51" height="38" hotspot_x="22" hotspot_y="16" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{31850ba0-7c14-57a1-a52c-996ead62deb0}" />
   <names>
     <name lang="zh">带磁芯连续可变的电感器</name>
@@ -24,19 +24,19 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 30 px；4 个上半圆弧（弧径 10 单位），左右端腿至 +10 单位（实测腿底约 1539 px）；磁芯横线 y=-8（实测线心约 1487.5 px，基线点阵行约 1511 px 之上约 24 px），长 40 单位；斜箭头杆自 (-10,5) 至 (14,-21)（实测杆下端约 (1205,1525) px，45°），实心三角头顶点约 (14.5,-20.5)、底边两角约 (6.5,-16.5)、(11,-12)（实测头顶约 (1277,1449) px）；箭头右上方另有一条平行短划 (26.5,-23.5)-(21.5,-16.5)（实测约 (1314,1440)-(1298,1461) px，原样复现）；画布 66×54 单位（热点 (33,27)）；图形纵向 -23.5–10、横向 -20–26.5。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形无端口标记；端口 1(10,43.5)s；端口 2(50,43.5)s。这（些）连接点是 QET 适配，不是额外的标准图形。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <arc x="10" y="28.5" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="20" y="28.5" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="30" y="28.5" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <arc x="40" y="28.5" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="33.5" x2="10" y2="43.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="50" y1="33.5" x2="50" y2="43.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="10" y1="25.5" x2="50" y2="25.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="20" y1="38.5" x2="44" y2="12.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <polygon closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" x1="44.5" y1="13" x2="36.5" y2="17" x3="41" y3="21.5" />
-    <line x1="56.5" y1="10" x2="51.5" y2="17" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="10" y="43.5" orientation="s" uuid="{25341d2a-3071-536b-89d7-88c1322954d5}" name="1" type="Generic" />
-    <terminal x="50" y="43.5" orientation="s" uuid="{8f97a0ef-fd48-525c-8f3f-9e16002a0615}" name="2" type="Generic" />
-    <dynamic_text x="45" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{9c2f888c-e037-55c2-8530-8660e8126d28}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <arc x="-20" y="5" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="-10" y="5" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="0" y="5" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <arc x="10" y="5" width="10" height="10" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-20" y1="10" x2="-20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="20" y1="10" x2="20" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-20" y1="2" x2="20" y2="2" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-10" y1="15" x2="14" y2="-11" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <polygon closed="true" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false" x1="14.5" y1="-10.5" x2="6.5" y2="-6.5" x3="11" y3="-2" />
+    <line x1="26.5" y1="-13.5" x2="21.5" y2="-6.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-20" y="20" orientation="s" uuid="{25341d2a-3071-536b-89d7-88c1322954d5}" name="1" type="Generic" />
+    <terminal x="20" y="20" orientation="s" uuid="{8f97a0ef-fd48-525c-8f3f-9e16002a0615}" name="2" type="Generic" />
+    <dynamic_text x="15" y="-61.5" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{9c2f888c-e037-55c2-8530-8660e8126d28}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

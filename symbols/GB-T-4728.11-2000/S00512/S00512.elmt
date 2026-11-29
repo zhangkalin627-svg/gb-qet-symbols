@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="82" height="33" hotspot_x="41" hotspot_y="16">
+<definition version="0.100.0" type="element" link_type="terminal" width="82" height="33" hotspot_x="42" hotspot_y="17">
     <uuid uuid="{980e5ef7-4daa-4457-a89a-58acc07f87ad}"/>
     <names>
         <name lang="zh">衰减单元</name>
@@ -21,11 +21,11 @@
 几何：主线 x229-463 y108；梯形（截顶三角，尖向右）左竖边 x331 y36-97，右竖边 x364 y52-83，顶边 (331,36)-(364,52)，底边 (331,97)-(364,83)，浮于主线上方约 11 px；端档 x232/461 y93-124。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <line x1="1" y1="25" x2="79" y2="25" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="2" y1="20" x2="2" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="78" y1="20" x2="78" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <polygon x1="35" y1="1" x2="46" y2="6" x3="46" y3="17" x4="35" y4="21" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a420db88-dcb1-4867-9fc1-71ffdff5f2d0}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-40" y1="9" x2="38" y2="9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-39" y1="4" x2="-39" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="37" y1="4" x2="37" y2="14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <polygon x1="-6" y1="-15" x2="5" y2="-10" x3="5" y3="1" x4="-6" y4="5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-41" y="-30" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a420db88-dcb1-4867-9fc1-71ffdff5f2d0}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>

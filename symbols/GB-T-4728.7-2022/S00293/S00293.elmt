@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<definition width="24" height="33" hotspot_x="12" hotspot_y="16" type="element" link_type="simple" version="0.100.0">
+<definition width="28" height="30" hotspot_x="14" hotspot_y="15" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{7507151c-9c2d-4eed-9c00-8ac54d0f318f}" />
   <names>
     <name lang="zh">自由脱扣机构</name>
@@ -22,17 +22,17 @@
 几何比例（实测，300 dpi 渲染）：点阵间距约 29.5 px；正方形 (4,12)-(20,28)，16×16 单位；竖线 (12,7.5)-(12,32.5)，关于 y=20 对称（顶端实测 7.52、底端 32.24，取 7.5/32.5）；横线 (0,20)-(24,20)，左端在圆点下、取 0。总高 33 单位，总宽 24 单位。QET 比例：1 网格距 = 10 单位。点阵背景为参考栅格，未绘入元件。
 端口适配：原文图形为正方形＋竖线＋横线的自由脱扣机构（概念要素），无端口标记；QET 适配在四条线端各设一端口（1(12,7.5)n、2(12,32.5)s、3(0,20)w、4(24,20)e），以便在 S00294/S00295 等应用件中与机械联接线对接。端口为 QET 适配，不是标准图形的组成部分。点阵背景为参考栅格，未绘入元件。</informations>
   <description>
-    <line x1="4" y1="12" x2="20" y2="12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="20" y1="12" x2="20" y2="28" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="20" y1="28" x2="4" y2="28" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="4" y1="28" x2="4" y2="12" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="12" y1="7.5" x2="12" y2="32.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <line x1="0" y1="20" x2="24" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-    <terminal x="12" y="7.5" orientation="n" uuid="{7a674b15-3c9f-4070-bc22-faee65d60b3c}" name="1" type="Generic" />
-    <terminal x="12" y="32.5" orientation="s" uuid="{1cb5e249-2c46-444e-bb21-0f095a24417c}" name="2" type="Generic" />
-    <terminal x="0" y="20" orientation="w" uuid="{074ea094-da90-4564-9671-0b95d1cb77fc}" name="3" type="Generic" />
-    <terminal x="24" y="20" orientation="e" uuid="{9cacb31e-89c3-4c47-94ce-6bd3abbe554d}" name="4" type="Generic" />
-    <dynamic_text x="17" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a19fae20-0c14-42e7-8a04-eec5c15f7577}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+    <line x1="-8" y1="-8" x2="8" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="8" y1="-8" x2="8" y2="8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="8" y1="8" x2="-8" y2="8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-8" y1="8" x2="-8" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-12.5" x2="0" y2="12.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-12" y1="0" x2="12" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="0" y="-12.5" orientation="n" uuid="{7a674b15-3c9f-4070-bc22-faee65d60b3c}" name="1" type="Generic" />
+    <terminal x="0" y="12.5" orientation="s" uuid="{1cb5e249-2c46-444e-bb21-0f095a24417c}" name="2" type="Generic" />
+    <terminal x="-12" y="0" orientation="w" uuid="{074ea094-da90-4564-9671-0b95d1cb77fc}" name="3" type="Generic" />
+    <terminal x="12" y="0" orientation="e" uuid="{9cacb31e-89c3-4c47-94ce-6bd3abbe554d}" name="4" type="Generic" />
+    <dynamic_text x="5" y="-58" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{a19fae20-0c14-42e7-8a04-eec5c15f7577}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
       <text />
       <info_name>label</info_name>
     </dynamic_text>

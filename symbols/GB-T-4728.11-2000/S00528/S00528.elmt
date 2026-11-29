@@ -1,4 +1,4 @@
-<definition version="0.100.0" type="element" link_type="terminal" width="76" height="47" hotspot_x="38" hotspot_y="24">
+<definition version="0.100.0" type="element" link_type="terminal" width="80" height="60" hotspot_x="40" hotspot_y="25">
     <uuid uuid="{ad66d494-fd5f-4a7e-bb78-d2fb0d39ce57}"/>
     <names>
         <name lang="zh">固定分支带有保护触点的插座的直通段</name>
@@ -21,14 +21,14 @@
 几何：主横线 y=10，x=0-76，两端竖档 x=0、76，高 4-15；圆：椭圆 (29,1,18,18)，中心 (38,10)；竖线 x=38，y=19-37；横档 y=37、x=28-48；插座弧：上半圆弧 (28,37,20,20)，start=0、angle=180，顶 (38,37)、底端 y=47。实测（px）：主横线 y=1208、x=874-1102；圆外径约 50-53 px、中心 (988,1207)；竖线 x=987、y=1232-1290；横档 y=1286-1290、x=957-1017；弧廓逐行量取：y=1293 宽约 37 px、y=1310 宽约 58 px、y=1320 宽约 58 px（向下渐宽，属上半圆弧），弧高约 30 px。
 端口适配：原文为建筑安装平面布置符号，无端子、无引线；零端子件，QET 适配不设端子。</informations>
     <description>
-        <line x1="0" y1="10" x2="76" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="0" y1="4" x2="0" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="76" y1="4" x2="76" y2="15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <ellipse x="29" y="1" width="18" height="18" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
-        <line x1="38" y1="19" x2="38" y2="37" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <line x1="28" y1="37" x2="48" y2="37" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
-        <arc x="28" y="37" width="20" height="20" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
-        <dynamic_text x="0" y="-14" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{81a998fd-d3cd-44e6-9fd1-ab3d14bb53ba}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+        <line x1="-38" y1="-14" x2="38" y2="-14" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-38" y1="-20" x2="-38" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="38" y1="-20" x2="38" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <ellipse x="-9" y="-23" width="18" height="18" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" />
+        <line x1="0" y1="-5" x2="0" y2="13" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-10" y1="13" x2="10" y2="13" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <arc x="-10" y="13" width="20" height="20" start="0" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+        <dynamic_text x="-38" y="-38" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{81a998fd-d3cd-44e6-9fd1-ab3d14bb53ba}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
             <text></text>
             <info_name>label</info_name>
         </dynamic_text>
