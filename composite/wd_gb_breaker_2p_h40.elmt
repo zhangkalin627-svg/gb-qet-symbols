@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition width="52" height="40" hotspot_x="26" hotspot_y="20" type="element" link_type="simple" version="0.100.0">
+  <uuid uuid="{d1b43bd0-d983-5f61-b728-bbb1e09c2b1c}" />
+  <names><name lang="zh">2极断路器(页面比例 h40,GB S00287 画法)</name><name lang="en">2-pole circuit breaker (page-scale h40, GB S00287 style)</name></names>
+  <informations>GB/T 4728.7-2022 S00287 画法按源图 p31 页面比例:极距30、端子(±15,±20),斜触头跨轴+顶部短横+底部回线;源图两极间无联动线,故不画;适配件非标准尺寸;QET 0.90 实测</informations>
+  <description>
+    <line x1="-17" y1="-19" x2="-13" y2="-19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-20" y1="-19.5" x2="-10" y2="10.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-10" y1="10.5" x2="-15" y2="15.6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-15" y1="15.6" x2="-15" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="13" y1="-19" x2="17" y2="-19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="10" y1="-19.5" x2="20" y2="10.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="20" y1="10.5" x2="15" y2="15.6" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="15" y1="15.6" x2="15" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-15" y="-20" orientation="n" uuid="{ab35d12a-881b-505a-9c94-7f5e38b1e620}" name="1" type="Generic" />
+    <terminal x="-15" y="20" orientation="s" uuid="{982c0f2c-84b1-5160-bd21-51e25b6b6b75}" name="2" type="Generic" />
+    <terminal x="15" y="-20" orientation="n" uuid="{0148d29b-dfa7-5202-a27d-e963d297f8e9}" name="3" type="Generic" />
+    <terminal x="15" y="20" orientation="s" uuid="{7056cf64-1ec8-515f-b959-c0b695f5d12c}" name="4" type="Generic" />
+  </description></definition>

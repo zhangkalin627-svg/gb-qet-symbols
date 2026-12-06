@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition width="120" height="105" hotspot_x="40" hotspot_y="5" type="element" link_type="simple" version="0.100.0">
+  <uuid uuid="{6d4ddd85-61d6-547d-8093-2e4c51dfa8df}" />
+  <names><name lang="zh">三相加热元件(GB S00566 加热元件,三联)</name><name lang="en">3-phase heating element (GB S00566 style, triple)</name></names>
+  <informations>GB/T 4728.7-2022 S00566 加热元件 的矩形+分隔线画法,三相并联于同一框;含进线3端子与PE端子(外壳接地回线);QET 适配,尺寸按源图 p29;未对照标准原图核组合画法</informations>
+  <description>
+    <line x1="-20" y1="0" x2="-20" y2="75" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="0" x2="0" y2="75" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="20" y1="0" x2="20" y2="75" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-35" y1="75" x2="35" y2="75" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-35" y1="95" x2="35" y2="95" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-35" y1="75" x2="-35" y2="95" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="35" y1="75" x2="35" y2="95" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-15" y1="75" x2="-15" y2="95" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-5" y1="75" x2="-5" y2="95" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="5" y1="75" x2="5" y2="95" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="15" y1="75" x2="15" y2="95" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="65" y1="0" x2="65" y2="95" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="35" y1="95" x2="65" y2="95" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-20" y="0" orientation="n" uuid="{8d66caec-9dbc-522b-97a7-c034a47bf189}" name="1" type="Generic" />
+    <terminal x="0" y="0" orientation="n" uuid="{0eb454c9-cd09-519d-bac2-e299b4407e76}" name="2" type="Generic" />
+    <terminal x="20" y="0" orientation="n" uuid="{015a5ed9-56af-5a02-8555-d7e9c5478525}" name="3" type="Generic" />
+    <terminal x="65" y="0" orientation="n" uuid="{b1c82fc4-3253-5929-b078-854ead8eff9c}" name="PE" type="Generic" />
+  </description></definition>
