@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition width="70" height="64" hotspot_x="35" hotspot_y="32" type="element" link_type="simple" version="0.100.0">
+  <uuid uuid="{9e9bb0de-81c3-594d-b552-eec6ac2c1d28}" />
+  <names><name lang="zh">3极断路器(GB S00287并列)</name><name lang="en">3-pole circuit breaker (GB S00287)</name></names>
+  <informations>GB/T 4728.7-2022 S00287 断路器单极符号按极距20单位并列+虚线联动,组合件;QET 适配;极距按源图(p31 F3/F4=30)</informations>
+  <description>
+    <line x1="-20" y1="-30" x2="-20" y2="-15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-25" y1="-20" x2="-15" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-25" y1="-10" x2="-15" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-32.5" y1="-15" x2="-20" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-20" y1="10" x2="-20" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="-30" x2="0" y2="-15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-5" y1="-20" x2="5" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-5" y1="-10" x2="5" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-12.5" y1="-15" x2="0" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="0" y1="10" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="20" y1="-30" x2="20" y2="-15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="15" y1="-20" x2="25" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="15" y1="-10" x2="25" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="7.5" y1="-15" x2="20" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="20" y1="10" x2="20" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
+    <line x1="-26.25" y1="-2.5" x2="13.75" y2="-2.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false" />
+    <terminal x="-20" y="-30" orientation="n" uuid="{97fb3699-b3fb-51b6-a2eb-cfee5620838b}" name="1" type="Generic" />
+    <terminal x="-20" y="30" orientation="s" uuid="{323d316f-6a03-53e2-bb03-a0fc19c77e24}" name="2" type="Generic" />
+    <terminal x="0" y="-30" orientation="n" uuid="{8c93afd2-b390-5c4a-848c-6c9744ad279a}" name="3" type="Generic" />
+    <terminal x="0" y="30" orientation="s" uuid="{8f376f62-ab40-51f7-aea5-afe11d71a09e}" name="4" type="Generic" />
+    <terminal x="20" y="-30" orientation="n" uuid="{da71dc85-e738-5e7a-97c7-c53ed515a7fd}" name="5" type="Generic" />
+    <terminal x="20" y="30" orientation="s" uuid="{559844fa-02ec-54bd-ad76-5ca4a3d98404}" name="6" type="Generic" />
+  <dynamic_text x="30" y="-78" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{4d65b5a3-8b8a-56a9-9680-57bfc924d63b}" font="Sans Serif,9,-1,5,50,0,0,0,0,0">
+      <text />
+      <info_name>label</info_name>
+    </dynamic_text>
+  </description></definition>
