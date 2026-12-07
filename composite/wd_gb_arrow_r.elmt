@@ -1,0 +1,9 @@
+<definition version="0.100.0" type="element" link_type="simple" width="20" height="20" hotspot_x="10" hotspot_y="10">
+    <uuid uuid="{5c3a7e10-2b4d-5a6f-9d11-0a8e7b6c4d21}"/>
+    <names><name lang="zh">实心三角箭头(向右,页面比例)</name><name lang="en">Solid arrowhead pointing right (page-scale)</name></names>
+    <kindInformations><kindInformation name="type">generic</kindInformation><kindInformation name="function">arrowhead</kindInformation></kindInformations>
+    <informations>实心三角箭头 8.2x9pt(页面比例),原点在箭尖,无端子,无默认文字</informations>
+    <description>
+        <polygon x1="-10.93" y1="-6" x2="-10.93" y2="6" x3="0" y3="0" closed="true" antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black"/>
+    </description>
+</definition>
