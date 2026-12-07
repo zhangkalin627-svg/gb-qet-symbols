@@ -1,0 +1,14 @@
+<definition version="0.100.0" type="element" link_type="simple" width="80" height="54" hotspot_x="40" hotspot_y="27">
+    <uuid uuid="{600e7969-dd93-5b6c-b551-67c36105cafc}"/>
+    <names><name lang="zh">线圈方框(带 A1/A2,页面比例 52.5x33pt)</name><name lang="en">Coil box with A1/A2 (page-scale 52.5x33pt)</name></names>
+    <kindInformations><kindInformation name="type">coil</kindInformation><kindInformation name="function">coil_box</kindInformation></kindInformations>
+    <informations>线圈/继电器方框 52.5x33pt, 原点在方框中心, 上下端子(位于方框左部, 距左边7.6pt), 无默认文字(A1/A2 为自由文字), 标签=位号</informations>
+    <description>
+        <line x1="-35.00" y1="-22.00" x2="35.00" y2="-22.00" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="35.00" y1="-22.00" x2="35.00" y2="22.00" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="35.00" y1="22.00" x2="-35.00" y2="22.00" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-35.00" y1="22.00" x2="-35.00" y2="-22.00" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <terminal uuid="{21c68714-a564-5454-9696-bb8ad86e8540}" name="" x="-24.93" y="-22.00" orientation="n" type="Generic"/>
+        <terminal uuid="{09dfa472-e760-5fac-b84e-23d0473a5cb0}" name="" x="-24.93" y="22.00" orientation="s" type="Generic"/>
+    </description>
+</definition>
