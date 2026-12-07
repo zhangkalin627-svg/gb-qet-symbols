@@ -1,0 +1,13 @@
+<definition version="0.100.0" type="element" link_type="simple" width="20" height="40" hotspot_x="10" hotspot_y="20">
+    <uuid uuid="{5b1a7c20-3d4e-5f60-8a91-c2d3e4f50617}"/>
+    <names><name lang="zh">断路器单极触头(页面比例, GB S00287 画法)</name><name lang="en">Circuit-breaker single pole contact (page-scale, GB S00287 style)</name></names>
+    <kindInformations><kindInformation name="type">protection</kindInformation><kindInformation name="function">breaker_pole</kindInformation></kindInformations>
+    <informations>断路器一极:圆形触头+上下引线,几何按源图(圆径3.8pt,总高15pt);一个断路器由多个本件按极位排列,可配 wd_gb_q_trip;无默认文字;QET 0.90 实测</informations>
+    <description>
+        <line x1="0" y1="10" x2="0" y2="3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="0" y1="-10" x2="0" y2="-3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <ellipse x="-2.5" y="-2.5" width="5" height="5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <terminal uuid="{6c2b8d31-4e5f-5a71-9ba2-d3e4f5061728}" name="" x="0" y="-10" orientation="n" type="Generic"/>
+        <terminal uuid="{7d3c9e42-5f60-5b82-8cb3-e4f506172839}" name="" x="0" y="10" orientation="s" type="Generic"/>
+    </description>
+</definition>
