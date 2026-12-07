@@ -2,7 +2,7 @@
 <definition width="30" height="40" hotspot_x="15" hotspot_y="20" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{0e802735-cbde-52f8-87d6-585fe5e3fdf3}" />
   <names><name lang="zh">双绕组变压器(页面比例 h40,GB S00841 画法)</name><name lang="en">Two-winding transformer (page-scale h40, GB S00841 style)</name></names>
-  <informations>GB/T 4728.7-2022 S00841 画法按源图 p31 页面比例:圆径20、圆心距10、端子(±5,±15)贴圆边,左侧中线抽头短线;适配件非标准尺寸;QET 0.90 实测</informations>
+  <informations>GB/T 4728.7-2022 S00841 画法按页面比例:圆径20、圆心距10、端子(±5,±15)贴圆边,左侧中线抽头短线;适配件非标准尺寸;QET 0.90 实测</informations>
   <description>
     <ellipse x="-10" y="-15" width="20" height="20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <ellipse x="-10" y="-5" width="20" height="20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />

@@ -2,7 +2,7 @@
 <definition width="60" height="64" hotspot_x="30" hotspot_y="32" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{d6d54fbe-638a-50d7-82d0-950648788a78}" />
   <names><name lang="zh">2极断路器(GB S00287并列)</name><name lang="en">2-pole circuit breaker (GB S00287)</name></names>
-  <informations>GB/T 4728.7-2022 S00287 断路器单极符号按极距30单位并列+虚线联动,组合件;QET 适配;极距按源图(p31 F3/F4=30)</informations>
+  <informations>GB/T 4728.7-2022 S00287 断路器单极符号按极距30单位并列+虚线联动,组合件;QET 适配;极距30单位</informations>
   <description>
     <line x1="-15" y1="-30" x2="-15" y2="-15" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-20" y1="-20" x2="-10" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />

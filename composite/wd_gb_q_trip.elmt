@@ -2,7 +2,7 @@
     <uuid uuid="{8e4daf53-6071-5c93-9dc4-f5061728394a}"/>
     <names><name lang="zh">断路器脱扣记号(页面比例,三横一竖)</name><name lang="en">Circuit-breaker trip mark (page-scale)</name></names>
     <kindInformations><kindInformation name="type">protection</kindInformation><kindInformation name="function">breaker_trip</kindInformation></kindInformations>
-    <informations>断路器脱扣记号:竖线13.07+三条横线(16/10/4),原点=竖线上端;无端子无默认文字;几何按源图p34</informations>
+    <informations>断路器脱扣记号:竖线13.07+三条横线(16/10/4),原点=竖线上端;无端子无默认文字;几何按页面比例</informations>
     <description>
         <line x1="0" y1="0" x2="0" y2="13.07" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="-8" y1="-5.07" x2="8" y2="-5.07" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>

@@ -2,7 +2,7 @@
 <definition width="120" height="105" hotspot_x="40" hotspot_y="5" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{6d4ddd85-61d6-547d-8093-2e4c51dfa8df}" />
   <names><name lang="zh">三相加热元件(GB S00566 加热元件,三联)</name><name lang="en">3-phase heating element (GB S00566 style, triple)</name></names>
-  <informations>GB/T 4728.7-2022 S00566 加热元件 的矩形+分隔线画法,三相并联于同一框;含进线3端子与PE端子(外壳接地回线);QET 适配,尺寸按源图 p29;未对照标准原图核组合画法</informations>
+  <informations>GB/T 4728.7-2022 S00566 加热元件 的矩形+分隔线画法,三相并联于同一框;含进线3端子与PE端子(外壳接地回线);QET 适配,尺寸按页面比例;未对照标准原图核组合画法</informations>
   <description>
     <line x1="-20" y1="0" x2="-20" y2="75" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="0" y1="0" x2="0" y2="75" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />

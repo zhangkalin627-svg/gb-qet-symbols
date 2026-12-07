@@ -2,7 +2,7 @@
     <uuid uuid="{9f5eb064-7182-5da4-8ed5-06172839495b}"/>
     <names><name lang="zh">单极微型断路器(页面比例,GB S00287 画法含脱扣叉)</name><name lang="en">Single-pole miniature breaker (page-scale, GB S00287 style with trip cross)</name></names>
     <kindInformations><kindInformation name="type">protection</kindInformation><kindInformation name="function">breaker_1p</kindInformation></kindInformations>
-    <informations>单极微断:上下引线、脱扣叉+横杠、斜触头、热磁脱扣盒与线圈弯;几何按源图 p40(-44F3);端子 (0,±25.07);无默认文字;QET 0.90 实测</informations>
+    <informations>单极微断:上下引线、脱扣叉+横杠、斜触头、热磁脱扣盒与线圈弯;几何按页面比例;端子 (0,±25.07);无默认文字;QET 0.90 实测</informations>
     <description>
         <line x1="0" y1="-25.07" x2="0" y2="-14.93" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="2" y1="-20" x2="-2" y2="-16" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>

@@ -2,7 +2,7 @@
 <definition width="52" height="40" hotspot_x="26" hotspot_y="20" type="element" link_type="simple" version="0.100.0">
   <uuid uuid="{d1b43bd0-d983-5f61-b728-bbb1e09c2b1c}" />
   <names><name lang="zh">2极断路器(页面比例 h40,GB S00287 画法)</name><name lang="en">2-pole circuit breaker (page-scale h40, GB S00287 style)</name></names>
-  <informations>GB/T 4728.7-2022 S00287 画法按源图 p31 页面比例:极距30、端子(±15,±20),斜触头跨轴+顶部短横+底部回线;源图两极间无联动线,故不画;适配件非标准尺寸;QET 0.90 实测</informations>
+  <informations>GB/T 4728.7-2022 S00287 画法按页面比例:极距30、端子(±15,±20),斜触头跨轴+顶部短横+底部回线;两极间无联动线;适配件非标准尺寸;QET 0.90 实测</informations>
   <description>
     <line x1="-17" y1="-19" x2="-13" y2="-19" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />
     <line x1="-20" y1="-19.5" x2="-10" y2="10.5" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" />

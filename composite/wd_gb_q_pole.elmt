@@ -2,7 +2,7 @@
     <uuid uuid="{5b1a7c20-3d4e-5f60-8a91-c2d3e4f50617}"/>
     <names><name lang="zh">断路器单极触头(页面比例, GB S00287 画法)</name><name lang="en">Circuit-breaker single pole contact (page-scale, GB S00287 style)</name></names>
     <kindInformations><kindInformation name="type">protection</kindInformation><kindInformation name="function">breaker_pole</kindInformation></kindInformations>
-    <informations>断路器一极:圆形触头+上下引线,几何按源图(圆径3.8pt,总高15pt);一个断路器由多个本件按极位排列,可配 wd_gb_q_trip;无默认文字;QET 0.90 实测</informations>
+    <informations>断路器一极:圆形触头+上下引线,几何(圆径3.8pt,总高15pt);一个断路器由多个本件按极位排列,可配 wd_gb_q_trip;无默认文字;QET 0.90 实测</informations>
     <description>
         <line x1="0" y1="10" x2="0" y2="3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
         <line x1="0" y1="-10" x2="0" y2="-3" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
