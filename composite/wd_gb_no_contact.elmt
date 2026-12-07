@@ -1,0 +1,12 @@
+<definition version="0.100.0" type="element" link_type="simple" width="20" height="40" hotspot_x="10" hotspot_y="5">
+    <uuid uuid="{5c3a7e10-2b4d-5a6f-9d11-0a8e7b6c4d23}"/>
+    <names><name lang="zh">常开触点(单极,页面比例,斜刀片)</name><name lang="en">Normally open contact, single pole (page-scale, slanted blade)</name></names>
+    <kindInformations><kindInformation name="type">contact</kindInformation><kindInformation name="function">no_contact</kindInformation></kindInformations>
+    <informations>常开触点单极 页面比例: 斜刀片 3.75x15pt + 下引线 7.5pt, 原点在刀片上端, 上下端子, 无默认文字</informations>
+    <description>
+        <line x1="0" y1="0" x2="5" y2="20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="5" y1="20" x2="5" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <terminal uuid="{5c3a7e10-2b4d-5a6f-9d11-0a8e7b6c4d24}" name="" x="0" y="0" orientation="n" type="Generic"/>
+        <terminal uuid="{5c3a7e10-2b4d-5a6f-9d11-0a8e7b6c4d25}" name="" x="5" y="30" orientation="s" type="Generic"/>
+    </description>
+</definition>
