@@ -1,0 +1,14 @@
+<definition version="0.100.0" type="element" link_type="simple" width="40" height="30" hotspot_x="20" hotspot_y="15">
+    <uuid uuid="{0e40dae4-833b-5ce7-86ab-5bd0ffb061f6}"/>
+    <names><name lang="zh">线圈(矩形,页面比例)</name><name lang="en">Coil, rectangle (page-scale)</name></names>
+    <kindInformations><kindInformation name="type">coil</kindInformation><kindInformation name="function">relay_coil</kindInformation></kindInformations>
+    <informations>继电器/接触器线圈矩形 21x12pt(页面比例),端子上下居中,无默认文字,标签=位号</informations>
+    <description>
+        <line x1="-14" y1="-8" x2="14" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="14" y1="-8" x2="14" y2="8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="14" y1="8" x2="-14" y2="8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="-14" y1="8" x2="-14" y2="-8" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <terminal uuid="{ab180a2e-beb0-56fb-b0f5-ca55f9026486}" name="" x="0" y="-8" orientation="n" type="Generic"/>
+        <terminal uuid="{ba20c593-30ee-5c1c-9ca4-e30a474776b2}" name="" x="0" y="8" orientation="s" type="Generic"/>
+    </description>
+</definition>
